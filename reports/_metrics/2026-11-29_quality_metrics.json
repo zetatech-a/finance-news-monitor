@@ -1,0 +1,248 @@
+{
+  "clusters": {
+    "cluster_count": 88,
+    "cluster_size_max": 43,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 2,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 192,
+    "displayed_articles": 61,
+    "final_tagged_representatives": 88,
+    "normalized_articles": 276,
+    "raw_items": 276,
+    "relevance_filtered_articles": 142,
+    "rule_filtered_articles": 185,
+    "tagged_before_cluster": 142
+  },
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T09:03:30.203601+09:00",
+  "publishers": {
+    "missing_publisher_count": 88,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 45,
+    "no_topic_ratio": 0.5114,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8929200685365487,
+        "relevance_score": 38,
+        "sector": "대부",
+        "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
+        "url": "https://n.news.naver.com/mnews/article/009/0005770334?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7142929445234312,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "트럼프 코인 WLFI, 하룻밤 새 반토막…상장 후 90% 증발",
+        "url": "https://n.news.naver.com/mnews/article/018/0006416941?sid=104"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6427298134504498,
+        "relevance_score": 12,
+        "sector": "은행",
+        "title": "통신비·쇼핑 이력으로 대출 심사… 금리상승기 은행권 관심",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002017"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7139288091438131,
+        "relevance_score": 17,
+        "sector": "대부",
+        "title": "아직도 연대보증…보증인 세우다 걸린 '공익법인'",
+        "url": "https://n.news.naver.com/mnews/article/003/0014351062?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.698005607287638,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "장발장은행 찾은 美 석학 \"불공정한 빚에 예속되지 않게 해야\"",
+        "url": "https://n.news.naver.com/mnews/article/001/0016469171?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7870426148162218,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "北, 해킹 63억달러 세탁 속도…GDP 6분의 1 규모",
+        "url": "https://n.news.naver.com/mnews/article/374/0000546447?sid=104"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6706810431042446,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "스포츠·게임·코인까지… 팬덤 겨냥 제휴카드 잇따라",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001986"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.803405447691026,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[이주의 상장코인] 아큐라스트·디브릿지·플레어·비트웨이",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000001959"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8373392226599211,
+        "relevance_score": 5,
+        "sector": "저축은행",
+        "title": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축...",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026112904180672617c96e79780_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7554977898449956,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "\"세대별 맞춤 금융교육\"···금감원도 인정한 삼성카드",
+        "url": "https://n.news.naver.com/mnews/article/014/0005611066?sid=101"
+      }
+    ],
+    "sector_counts": {
+      "감독·제재": 3,
+      "거시·시장": 8,
+      "기타": 37,
+      "대부": 3,
+      "디지털자산": 20,
+      "보험": 1,
+      "여전": 3,
+      "은행": 6,
+      "입법·정책": 3,
+      "자산운용·연기금": 1,
+      "저축은행": 3
+    },
+    "topic_counts": {
+      "가계대출·부채": 3,
+      "감독·제재": 2,
+      "건전성·자본규제": 1,
+      "금리·수수료·최고금리": 15,
+      "디지털자산": 14,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 3,
+      "사고·사기·횡령": 2,
+      "상품·영업·예금금리": 5,
+      "서민금융·대환·채무조정": 2,
+      "연체·부실": 1,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 2,
+      "증시·시장시황": 2,
+      "칼럼·오피니언": 3,
+      "해외·글로벌": 4,
+      "환율·외환": 1
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8929200685365487,
+        "relevance_score": 38,
+        "sector": "대부",
+        "title": "“대부업체 일탈 더는 안 돼”…금감원, 지자체 등록 6661곳 직접 살핀다",
+        "url": "https://n.news.naver.com/mnews/article/009/0005770334?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8154153255922119,
+        "relevance_score": 23,
+        "sector": "감독·제재",
+        "title": "금융위, 금감원 검사 5년 제한 원칙 도입...중간결과 발표도 원칙적 금...",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=323334"
+      },
+      {
+        "cluster_size": 5,
+        "relevance_prob": 0.7730925991088383,
+        "relevance_score": 21,
+        "sector": "은행",
+        "title": "정부 '은행권 부동산PF 한도규제' 내년 1월 시행, 금리인상 속 건설업계...",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453128"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7824726280737618,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "금감원 노조, 금융위 구성에 직격탄…공무원 출신 위원 2명 이하로 줄여...",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=328780"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7878049987661151,
+        "relevance_score": 21,
+        "sector": "자산운용·연기금",
+        "title": "[김이코의 시장분석]계속 이어지는 금융권 해킹…어디가 문제일까",
+        "url": "https://www.mediapen.com/news/view/1140810"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5123269042940107,
+        "relevance_score": 17,
+        "sector": "여전",
+        "title": "[마켓+] 곪아가는 카드대출···금리 상승기에 '부실 시한폭탄' 되나",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=644180"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.748578388864858,
+        "relevance_score": 19,
+        "sector": "디지털자산",
+        "title": "디지털자산이 처음 그린 산업의 지도 [크립토 인사이트]",
+        "url": "https://n.news.naver.com/mnews/article/016/0002729743?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7139288091438131,
+        "relevance_score": 17,
+        "sector": "대부",
+        "title": "아직도 연대보증…보증인 세우다 걸린 '공익법인'",
+        "url": "https://n.news.naver.com/mnews/article/003/0014351062?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.764380078508586,
+        "relevance_score": 13,
+        "sector": "여전",
+        "title": "[N2 포커스] 카드사 금리 인상 '직격탄' …내년 만기 31조 육박에 비용 ...",
+        "url": "https://www.news2day.co.kr/article/20261126500289"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8622209667771505,
+        "relevance_score": 16,
+        "sector": "저축은행",
+        "title": "美 전방위 압박에 中 AI ‘급제동’…다시 벌어지는 미중 ‘AI 격차’",
+        "url": "https://n.news.naver.com/mnews/article/011/0004687208?sid=101"
+      }
+    ],
+    "no_topic_count": 3,
+    "sector_counts": {
+      "감독·제재": 2,
+      "대부": 2,
+      "디지털자산": 1,
+      "여전": 2,
+      "은행": 1,
+      "자산운용·연기금": 1,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 4,
+      "디지털자산": 2,
+      "부동산·PF": 1,
+      "상품·영업·예금금리": 1,
+      "자금시장·유동성": 1
+    }
+  }
+}
