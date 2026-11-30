@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 1,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 17,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+  "candidate_hybrid_gray_keep_domain": 36,
+  "candidate_hybrid_gray_rule_drop": 92,
+  "candidate_hybrid_gray_rule_keep": 36,
+  "candidate_hybrid_keep_overseas_global_reference": 5,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 7,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 250,
+  "candidate_hybrid_model_drop": 19,
+  "candidate_hybrid_model_keep": 92,
+  "candidate_hybrid_model_keep_with_domain_anchor": 92,
+  "candidate_hybrid_negative_drop": 1,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 250,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-11-30",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 1,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 17,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 2,
+    "candidate_hybrid_drop_negative_signal": 1,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 92,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 36,
+    "candidate_hybrid_keep_overseas_global_reference": 5,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 7,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 250,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 1,
+    "candidate_hybrid_model_drop_prob_le_threshold": 19,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 92
+  },
+  "dropped_count": 138,
+  "input_count": 529,
+  "kept_count": 391,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 529,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 21,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "카카오뱅크, 3분기 중저신용 대출 5100억원...잔액·신규 비중 목표 넘어",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306063"
+    },
+    {
+      "title": "치솟는 대출금리 불어나는 이자 악소리",
+      "url": "http://www.jjn.co.kr/news/articleView.html?idxno=1058564"
+    },
+    {
+      "title": "인뱅 3사, 중·신용자 대출 목표 초과 달성…신용 개선 효과도",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669020"
+    },
+    {
+      "title": "[마켓 프리뷰] '변동성 고조' 사이드카 수시 발동…코스닥 8%대 급등",
+      "url": "https://biz.sbs.co.kr/article_hub/20000349594?division=NAVER"
+    },
+    {
+      "title": "[이번주 증시] 코스피 5000선 재도전…증안펀드·젠슨 황 '변수'",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102215"
+    },
+    {
+      "title": "퇴직연금 영토 넓히는 손보업계, 생보 앞질러",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110728"
+    },
+    {
+      "title": "이찬진 금감원장 \"금융사 경영진이 경각심 갖고 소비자보호 나서야\"",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447084"
+    },
+    {
+      "title": "중기대출보다 금리 높은 주담대…역전폭 최대",
+      "url": "https://biz.sbs.co.kr/article_hub/20000349598?division=NAVER"
+    },
+    {
+      "title": "막오른 ‘은행장 인선’ 슈퍼위크… 세대교체냐 안정이냐",
+      "url": "https://www.seoul.co.kr/news/economy/finance/2026/11/30/20261130031002?wlog_tag3=naver"
+    },
+    {
+      "title": "전남광주 서남부 8월 몰린 돈, 9월 20%만 빠졌다",
+      "url": "http://www.gjdream.com/news/articleView.html?idxno=674724"
+    }
+  ]
+}
