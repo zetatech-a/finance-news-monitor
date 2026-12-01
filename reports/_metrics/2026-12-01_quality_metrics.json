@@ -1,0 +1,274 @@
+{
+  "clusters": {
+    "cluster_count": 310,
+    "cluster_size_max": 148,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 6,
+    "mega_cluster_count": 2,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 148,
+        "relevance_prob": 0.6657078560409899,
+        "relevance_score": 25,
+        "sector": "거시·시장",
+        "title": "기준금리 인상·가계부채 관리… 은행 주담대, 기업대출보다 더 옥죈다",
+        "url": "https://www.g-enews.com/view.php?ud=202611301547048685cd0bfacc1c_1"
+      },
+      {
+        "cluster_size": 128,
+        "relevance_prob": 0.9379110978803537,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "인터넷우체국 해킹에 개인정보 73만 명 유출…보이스피싱·스미싱 주의",
+        "url": "https://n.news.naver.com/mnews/article/660/0000122554?sid=102"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1110,
+    "displayed_articles": 208,
+    "final_tagged_representatives": 310,
+    "normalized_articles": 1532,
+    "raw_items": 1532,
+    "relevance_filtered_articles": 753,
+    "rule_filtered_articles": 1039,
+    "tagged_before_cluster": 753
+  },
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:09:40.427081+09:00",
+  "publishers": {
+    "missing_publisher_count": 310,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 145,
+    "no_topic_ratio": 0.4677,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4468453716124594,
+        "relevance_score": 6,
+        "sector": "은행",
+        "title": "국민은행 서기원 \"생각과 행동, 미래 준비가 세대교체 중심\"",
+        "url": "https://n.news.naver.com/mnews/article/001/0016472792?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7112425350806648,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "美 기술주 반등에도 힘 못 쓰는 비트코인…8000만원대 등락",
+        "url": "https://n.news.naver.com/mnews/article/003/0014354848?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6871855584522656,
+        "relevance_score": 14,
+        "sector": "기타",
+        "title": "비트코인 5만9000달러대 횡보… 스트래티지 MSCI 지수 퇴출에 투심 위축",
+        "url": "https://n.news.naver.com/mnews/article/366/0001208379?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6924757614200556,
+        "relevance_score": 12,
+        "sector": "입법·정책",
+        "title": "[경제일보] 캐피털사에 빗장 푸는 금융위…중소 렌터카 '생존 비상'",
+        "url": "https://www.ajunews.com/view/20261201081833741"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.716838522705379,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[오늘의 비트코인] 스트래티지, MSCI 지수 퇴출…5만9000달러대 등락",
+        "url": "https://news.dealsitetv.com/articles/179428"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7202618127711994,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[아주경제 코이너스 브리핑] 美 금리인상·자금이탈 우려에…비트코인...",
+        "url": "https://www.ajunews.com/view/20261201081917744"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8028895339813553,
+        "relevance_score": 15,
+        "sector": "보험",
+        "title": "생보사 기본자본비율 22곳 중 20곳 하락…대형사도 기준선 미달",
+        "url": "https://www.raonnews.com/news/article.html?no=63215"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7004160607199017,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "레이어제로, '제로' 메인넷 가동…거래엔진 '아틀라스'도 동시 출격",
+        "url": "https://n.news.naver.com/mnews/article/018/0006417916?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5435494573332764,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "원·달러 NDF 1.5원 상승, 미 PMI 예상상회",
+        "url": "https://www.etoday.co.kr/news/view/2654983"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9046456903446334,
+        "relevance_score": 30,
+        "sector": "감독·제재",
+        "title": "금융위·금감원 엇박, 쇄신안으로 풀릴까…'금융위 구성' 들춘 금감원",
+        "url": "https://n.news.naver.com/mnews/article/648/0000053136?sid=101"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 2,
+      "감독·제재": 3,
+      "거시·시장": 28,
+      "기타": 112,
+      "대부": 18,
+      "디지털자산": 54,
+      "보험": 9,
+      "상호금융": 6,
+      "여전": 14,
+      "은행": 28,
+      "입법·정책": 14,
+      "자산운용·연기금": 6,
+      "저축은행": 14,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 15,
+      "감독·제재": 4,
+      "건전성·자본규제": 9,
+      "규제·가계부채": 3,
+      "금리·수수료·최고금리": 37,
+      "기업금융·익스포저": 9,
+      "디지털자산": 55,
+      "부동산·PF": 7,
+      "불법사금융·불법추심·보이스피싱": 10,
+      "사고·사기·횡령": 3,
+      "상품·영업·예금금리": 11,
+      "서민금융·대환·채무조정": 7,
+      "소비자보호·민원·불완전판매": 3,
+      "업계동정·사회공헌": 5,
+      "연체·부실": 12,
+      "자금시장·유동성": 5,
+      "정책·제도개선": 1,
+      "증시·시장시황": 14,
+      "칼럼·오피니언": 11,
+      "해외·글로벌": 10,
+      "환율·외환": 4
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9213441178719863,
+        "relevance_score": 32,
+        "sector": "디지털자산",
+        "title": "하나증권 \"정기예금에 20조원 몰렸다…KB금융·신한지주 은행주 반등할...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509774"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9046456903446334,
+        "relevance_score": 30,
+        "sector": "감독·제재",
+        "title": "금융위·금감원 엇박, 쇄신안으로 풀릴까…'금융위 구성' 들춘 금감원",
+        "url": "https://n.news.naver.com/mnews/article/648/0000053136?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7853901833655854,
+        "relevance_score": 27,
+        "sector": "대부",
+        "title": "금감원, GA 사이버 위협 주목…고객정보 관리 강화 과제",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110752"
+      },
+      {
+        "cluster_size": 8,
+        "relevance_prob": 0.7848259485760024,
+        "relevance_score": 24,
+        "sector": "대부",
+        "title": "노동진 수협중앙회장 \"금융 취약계층 보호·포용금융 확대\"",
+        "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241931"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8235342927844052,
+        "relevance_score": 24,
+        "sector": "대부",
+        "title": "100만 원 대출 후 7일만에 '180만 원 갚아라'…불법사금융 주의보",
+        "url": "https://www.idomin.com/news/articleView.html?idxno=2020940"
+      },
+      {
+        "cluster_size": 148,
+        "relevance_prob": 0.6657078560409899,
+        "relevance_score": 25,
+        "sector": "거시·시장",
+        "title": "기준금리 인상·가계부채 관리… 은행 주담대, 기업대출보다 더 옥죈다",
+        "url": "https://www.g-enews.com/view.php?ud=202611301547048685cd0bfacc1c_1"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8532583206422929,
+        "relevance_score": 26,
+        "sector": "거시·시장",
+        "title": "민간 주도 자본시장 개혁 닻…증시·코인 규제개혁 기대",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328036"
+      },
+      {
+        "cluster_size": 16,
+        "relevance_prob": 0.8711536926092167,
+        "relevance_score": 25,
+        "sector": "디지털자산",
+        "title": "해외 수수료만 4.8兆…K-거래소 지분 제한에 안방시장마저 내줄라",
+        "url": "https://n.news.naver.com/mnews/article/003/0014352813?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7127132474106544,
+        "relevance_score": 22,
+        "sector": "상호금융",
+        "title": "신협, 사회연대경제기업 금융지원 누적 2376억 공급",
+        "url": "https://n.news.naver.com/mnews/article/003/0014353334?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8015990516436956,
+        "relevance_score": 21,
+        "sector": "감독·제재",
+        "title": "금감원 '저인망식 검사' 없앤다…금융사 자율시정·제재 감면 확대",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733058"
+      }
+    ],
+    "no_topic_count": 2,
+    "sector_counts": {
+      "감독·제재": 2,
+      "거시·시장": 2,
+      "대부": 3,
+      "디지털자산": 2,
+      "상호금융": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 1,
+      "규제·가계부채": 1,
+      "금리·수수료·최고금리": 3,
+      "기업금융·익스포저": 1,
+      "디지털자산": 3,
+      "불법사금융·불법추심·보이스피싱": 1,
+      "서민금융·대환·채무조정": 1,
+      "증시·시장시황": 1
+    }
+  }
+}
