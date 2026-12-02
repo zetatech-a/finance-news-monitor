@@ -1,0 +1,277 @@
+{
+  "clusters": {
+    "cluster_count": 362,
+    "cluster_size_max": 175,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 6,
+    "mega_cluster_count": 2,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 175,
+        "relevance_prob": 0.886001891329893,
+        "relevance_score": 22,
+        "sector": "거시·시장",
+        "title": "순이익 전망 20% 깎아도…“내년 코스피 상단 8500선” [투자360]",
+        "url": "https://n.news.naver.com/mnews/article/016/0002731126?sid=101"
+      },
+      {
+        "cluster_size": 89,
+        "relevance_prob": 0.8609107850611588,
+        "relevance_score": 23,
+        "sector": "은행",
+        "title": "기업은행 연체율 1.04%... 환율이 띄운 호실적 뒤 건전성 경고등",
+        "url": "https://www.pressman.kr/news/articleView.html?idxno=104751"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1265,
+    "displayed_articles": 253,
+    "final_tagged_representatives": 362,
+    "normalized_articles": 1611,
+    "raw_items": 1611,
+    "relevance_filtered_articles": 872,
+    "rule_filtered_articles": 1212,
+    "tagged_before_cluster": 872
+  },
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:11:18.794719+09:00",
+  "publishers": {
+    "missing_publisher_count": 362,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 155,
+    "no_topic_ratio": 0.4282,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9053860670622467,
+        "relevance_score": 21,
+        "sector": "저축은행",
+        "title": "OK저축은행 7026억 손실…최윤 개인회사는 '흑자'(2부)",
+        "url": "https://www.the-today.com/news/articleView.html?idxno=94429"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7676251668840042,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "비트코인, 8000만원선…美 기술주 반등에도 투심 '냉랭'",
+        "url": "https://n.news.naver.com/mnews/article/003/0014357629?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8572319315180381,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "금감원, 해킹 긴급점검반 가동…IT검사국에 전 권역 인력 10명 파견",
+        "url": "https://n.news.naver.com/mnews/article/030/0003492125?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7479977416681659,
+        "relevance_score": 9,
+        "sector": "디지털자산",
+        "title": "비트코인, '4년만에 최악의 달' 딛고 6만달러 안팎 거래",
+        "url": "https://n.news.naver.com/mnews/article/001/0016475313?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.747157789992423,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "금감원 '반쪽' 쇄신안 논란···감독 독립성·실효성 도마",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=644554"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6921151432308617,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[다올證 매각] 자수성가 신화 쓴 이병철…부동산금융서 증권업까지",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447548"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8360620152158287,
+        "relevance_score": 15,
+        "sector": "입법·정책",
+        "title": "금융권 해킹 확산에 금감원 긴급 인력 투입...보안점검 강화",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=230617"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7710803382612303,
+        "relevance_score": 16,
+        "sector": "저축은행",
+        "title": "[다올證 매각] 5년 만에 '저축은행' 되찾는 유진…금융 포트폴리오 복원",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447543"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4500149927076191,
+        "relevance_score": 17,
+        "sector": "은행",
+        "title": "카뱅·토뱅 '속도전', 케뱅 '관망'…애플페이 엇갈린 셈법",
+        "url": "https://dealsite.co.kr/articles/173568"
+      },
+      {
+        "cluster_size": 6,
+        "relevance_prob": 0.7194707000150461,
+        "relevance_score": 12,
+        "sector": "여전",
+        "title": "여신협회, 중소형 여신금융사 '금리인하요구권 신청시스템' 개시",
+        "url": "https://n.news.naver.com/mnews/article/277/0005850572?sid=101"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 4,
+      "감독·제재": 5,
+      "거시·시장": 29,
+      "기타": 119,
+      "대부": 10,
+      "디지털자산": 73,
+      "보험": 15,
+      "상호금융": 6,
+      "여전": 14,
+      "은행": 32,
+      "입법·정책": 27,
+      "자산운용·연기금": 6,
+      "저축은행": 20,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 10,
+      "감독·제재": 5,
+      "건전성·자본규제": 13,
+      "규제·가계부채": 1,
+      "금리·수수료·최고금리": 35,
+      "기업금융·익스포저": 6,
+      "디지털자산": 80,
+      "물가·경기지표": 1,
+      "부동산·PF": 18,
+      "불법사금융·불법추심·보이스피싱": 13,
+      "사고·사기·횡령": 3,
+      "상품·영업·예금금리": 5,
+      "서민금융·대환·채무조정": 6,
+      "소비자보호·민원·불완전판매": 1,
+      "업계동정·사회공헌": 8,
+      "연체·부실": 12,
+      "자금시장·유동성": 8,
+      "정책·제도개선": 5,
+      "증시·시장시황": 13,
+      "칼럼·오피니언": 13,
+      "해외·글로벌": 14,
+      "환율·외환": 7
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 29,
+        "relevance_prob": 0.9521981861529201,
+        "relevance_score": 40,
+        "sector": "디지털자산",
+        "title": "한경협 \"거래소 지분 20% 제한은 사후 규제…디지털자산기본법 신중 검...",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328183"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.861409071980694,
+        "relevance_score": 30,
+        "sector": "감독·제재",
+        "title": "가상자산 추천 수수료 받는 유튜버도 제재…FIU, 신종 영업 단속 강화",
+        "url": "https://n.news.naver.com/mnews/article/374/0000546911?sid=101"
+      },
+      {
+        "cluster_size": 18,
+        "relevance_prob": 0.7962869949370468,
+        "relevance_score": 32,
+        "sector": "디지털자산",
+        "title": "메신저로 ‘코인 거래’…금융당국, 미신고 영업 행위 신고 의무 강화",
+        "url": "https://n.news.naver.com/mnews/article/028/0002834776?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8843120632690135,
+        "relevance_score": 30,
+        "sector": "핀테크·플랫폼",
+        "title": "은행 과반에 핀테크 최대주주 허용…원화 스테이블코인 '51% 룰' 뜯어보니",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=219191"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8477049711644501,
+        "relevance_score": 28,
+        "sector": "감독·제재",
+        "title": "증안펀드에 이어 코인 시세조종에도 칼 빼든 금융당국…2일 수사기관 통...",
+        "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517183"
+      },
+      {
+        "cluster_size": 89,
+        "relevance_prob": 0.8609107850611588,
+        "relevance_score": 23,
+        "sector": "은행",
+        "title": "기업은행 연체율 1.04%... 환율이 띄운 호실적 뒤 건전성 경고등",
+        "url": "https://www.pressman.kr/news/articleView.html?idxno=104751"
+      },
+      {
+        "cluster_size": 40,
+        "relevance_prob": 0.8292616706694076,
+        "relevance_score": 22,
+        "sector": "입법·정책",
+        "title": "금융위, AI·금융 성장 선순환 마련 박차 ··· 매년 10조 이상 지원",
+        "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300766"
+      },
+      {
+        "cluster_size": 6,
+        "relevance_prob": 0.7050716136171589,
+        "relevance_score": 20,
+        "sector": "IB·자본시장",
+        "title": "[다올투자증권 M&A] 경영권 지켜낸 이병철 회장, 왜 매각 카드 만지작거...",
+        "url": "https://www.topdaily.kr/articles/113224"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6860188325796436,
+        "relevance_score": 23,
+        "sector": "입법·정책",
+        "title": "사내대출 규제한다더니 손 놓은 금융위·금감원",
+        "url": "http://www.newstomato.com/ReadNews.aspx?no=1322569&inflow=N"
+      },
+      {
+        "cluster_size": 6,
+        "relevance_prob": 0.7842443423349789,
+        "relevance_score": 20,
+        "sector": "입법·정책",
+        "title": "유진증권, 다올증권 3천억원에 경영권 인수…2년내 합병 추진(종합)",
+        "url": "https://n.news.naver.com/mnews/article/001/0016474558?sid=101"
+      }
+    ],
+    "no_topic_count": 1,
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 2,
+      "디지털자산": 2,
+      "은행": 1,
+      "입법·정책": 3,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 1,
+      "건전성·자본규제": 2,
+      "규제·가계부채": 1,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 5,
+      "부동산·PF": 2,
+      "연체·부실": 1,
+      "자금시장·유동성": 1,
+      "증시·시장시황": 1
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 3,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 40,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 13,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 9,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 0,
+  "candidate_hybrid_gray_keep_domain": 36,
+  "candidate_hybrid_gray_rule_drop": 141,
+  "candidate_hybrid_gray_rule_keep": 36,
+  "candidate_hybrid_keep_overseas_global_reference": 24,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 14,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 652,
+  "candidate_hybrid_model_drop": 113,
+  "candidate_hybrid_model_keep": 144,
+  "candidate_hybrid_model_keep_with_domain_anchor": 144,
+  "candidate_hybrid_negative_drop": 12,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 652,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-02",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 3,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 40,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 13,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 9,
+    "candidate_hybrid_drop_negative_signal": 12,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 9,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 141,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 36,
+    "candidate_hybrid_keep_overseas_global_reference": 24,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 14,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 652,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 2,
+    "candidate_hybrid_model_drop_prob_le_threshold": 113,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 144
+  },
+  "dropped_count": 340,
+  "input_count": 1212,
+  "kept_count": 872,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1212,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 81,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[재미로 보는 오늘의 운세] 12월 2일 (수요일) 68년생, 벗어나지 마라 궤...",
+      "url": "https://www.segye.com/newsView/20261201515254?OutUrl=naver"
+    },
+    {
+      "title": "[금융지주 임원 인사 전망] [농협금융] 강태영 연임 도전…강호동 체제...",
+      "url": "https://dealsite.co.kr/articles/173765"
+    },
+    {
+      "title": "\"이미 한계\"…금리 인상 '시차 충격', 자영업·中企부터 덮친다 [벼랑끝...",
+      "url": "https://www.dailian.co.kr/news/view/1722061/?sc=Naver"
+    },
+    {
+      "title": "29억 차이로 좁혀진 인뱅 2위 경쟁...케이뱅크는 기업대출, 토스뱅크는...",
+      "url": "https://www.insight.co.kr/news/584289"
+    },
+    {
+      "title": "케이뱅크·토스뱅크 연간 순이익 2위 놓고 29억 차 '초접전'",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425443"
+    },
+    {
+      "title": "토스뱅크, 3분기 누적 순이익 992억원 '역대 최대'...비이자손익 흑자 전...",
+      "url": "https://www.insight.co.kr/news/584243"
+    },
+    {
+      "title": "유진투자증권, 다올 지분 50% 확보...3002억원 인수 후 합병 추진",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230614"
+    },
+    {
+      "title": "유진투자증권, 다올투자증권 3천억에 인수…2년 내 합병 추진",
+      "url": "https://www.mt.co.kr/stock/2026/12/02/2026120116204032088"
+    },
+    {
+      "title": "유진투자증권, 다올투자증권 지분 50% 인수…3002억원 규모 계약",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=323395"
+    },
+    {
+      "title": "유진투자증권, 다올투자증권 품는다…'2년 내외 합병' 추진",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=567941"
+    }
+  ]
+}
