@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 4,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 41,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 3,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 6,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+  "candidate_hybrid_gray_keep_domain": 50,
+  "candidate_hybrid_gray_rule_drop": 163,
+  "candidate_hybrid_gray_rule_keep": 50,
+  "candidate_hybrid_keep_overseas_global_reference": 34,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 7,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 499,
+  "candidate_hybrid_model_drop": 46,
+  "candidate_hybrid_model_keep": 218,
+  "candidate_hybrid_model_keep_with_domain_anchor": 218,
+  "candidate_hybrid_negative_drop": 12,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 499,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-03",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 4,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 41,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 3,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 8,
+    "candidate_hybrid_drop_negative_signal": 12,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 6,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 163,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 50,
+    "candidate_hybrid_keep_overseas_global_reference": 34,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 7,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 499,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 1,
+    "candidate_hybrid_model_drop_prob_le_threshold": 46,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 218
+  },
+  "dropped_count": 284,
+  "input_count": 1093,
+  "kept_count": 809,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1093,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 38,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[재미로 보는 오늘의 운세] 12월 3일 (목요일) 66년생, 타인이 꾀하는 말...",
+      "url": "https://www.segye.com/newsView/20261202515690?OutUrl=naver"
+    },
+    {
+      "title": "하나증권 살린 '강성묵 매직'...하나은행에서 풀어야 할 숙제는",
+      "url": "https://www.techm.kr/news/articleView.html?idxno=158008"
+    },
+    {
+      "title": "자영업자 이자 부담 커지는데…대환은 '담보 장벽'",
+      "url": "https://www.cstimes.com/news/articleView.html?idxno=730369"
+    },
+    {
+      "title": "기업 밀고 가계 조이자…주담대 5% 육박, 역대급 금리 역전",
+      "url": "https://www.dailian.co.kr/news/view/1722653/?sc=Naver"
+    },
+    {
+      "title": "하나은행장 후보에 강성묵…하나카드 대표엔 오정택",
+      "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68834"
+    },
+    {
+      "title": "신한금융 연말 인사 본격화…박창훈 신한카드 대표 연임 여부 주목",
+      "url": "https://www.asiatime.co.kr/article/20261202500406"
+    },
+    {
+      "title": "고금리에 쓰러지는 기업들…“은행이 장기 주주로 버틸 시간 벌어줘야”",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04047526645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    },
+    {
+      "title": "장용섭 전 원주시산림조합 전무 ‘대한민국 사회공헌 대상’ 수상",
+      "url": "https://www.kwnews.co.kr/article/20261202501274"
+    },
+    {
+      "title": "장용섭 전 원주시산림조합 전무 '사회공헌 임업부문' 대상",
+      "url": "https://www.newsis.com/view/NISX20261202_0003892851"
+    },
+    {
+      "title": "울산 중앙농협, 임직원 110여 명 공명선거 실천 결의",
+      "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332927"
+    }
+  ]
+}
