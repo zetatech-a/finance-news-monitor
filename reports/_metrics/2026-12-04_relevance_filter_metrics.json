@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 12,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 33,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 26,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 13,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+  "candidate_hybrid_gray_keep_domain": 38,
+  "candidate_hybrid_gray_rule_drop": 288,
+  "candidate_hybrid_gray_rule_keep": 38,
+  "candidate_hybrid_keep_overseas_global_reference": 31,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 5,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 533,
+  "candidate_hybrid_model_drop": 120,
+  "candidate_hybrid_model_keep": 111,
+  "candidate_hybrid_model_keep_with_domain_anchor": 111,
+  "candidate_hybrid_negative_drop": 11,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 533,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-04",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 12,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 33,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 26,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 6,
+    "candidate_hybrid_drop_negative_signal": 11,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 13,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 288,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 38,
+    "candidate_hybrid_keep_overseas_global_reference": 31,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 5,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 533,
+    "candidate_hybrid_model_drop_prob_le_threshold": 120,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 111
+  },
+  "dropped_count": 511,
+  "input_count": 1229,
+  "kept_count": 718,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1229,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 85,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "담보 잡아도 팔기 어렵다…동산금융의 딜레마",
+      "url": "https://www.kukinews.com/article/view/kuk202612030255"
+    },
+    {
+      "title": "신한·우리카드 연임, 하나 교체…KB는 세대교체 변수",
+      "url": "https://www.sidae.com/article/2026120317194710843"
+    },
+    {
+      "title": "강성묵 차기 하나은행장 내정…내년도 경영 과제는?",
+      "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51810"
+    },
+    {
+      "title": "금리상승에 취약층 코너 몰리자 … '신용회복' 긴급처방 나선 정부",
+      "url": "https://www.mk.co.kr/article/12225448"
+    },
+    {
+      "title": "카카오·케이·토스, 어디를 선택할까··· 숫자로 본 인뱅 3사 경쟁력",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308246"
+    },
+    {
+      "title": "[Invest]신한은행장에 김정남 사장, 증권 이선훈·정상혁 각자대표...카...",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/03/2026120380163.html"
+    },
+    {
+      "title": "수장 교체한 하나카드, 실적 반등 이룰까",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026120314375334764"
+    },
+    {
+      "title": "차기 하나은행장에 강성묵…경륜 갖춘 위기관리자 '등판'",
+      "url": "https://www.asiatime.co.kr/article/20261203500271"
+    },
+    {
+      "title": "‘자본시장’에 밝은 강성묵, 하나은행 새 성장동력 찾는다",
+      "url": "https://www.ekn.kr/web/view.php?key=20261203027518297"
+    },
+    {
+      "title": "KB금융, 비은행 대표 9명 임기 만료…누가 연임할까",
+      "url": "http://www.press9.kr/news/articleView.html?idxno=87579"
+    }
+  ]
+}

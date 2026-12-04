@@ -1,0 +1,264 @@
+{
+  "clusters": {
+    "cluster_count": 331,
+    "cluster_size_max": 123,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 6,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 123,
+        "relevance_prob": 0.8399701966595116,
+        "relevance_score": 27,
+        "sector": "거시·시장",
+        "title": "[증권가H] 예탁원, 국채통합계좌 통합정보 플랫폼 개설 등",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889829"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1266,
+    "displayed_articles": 227,
+    "final_tagged_representatives": 331,
+    "normalized_articles": 1622,
+    "raw_items": 1622,
+    "relevance_filtered_articles": 718,
+    "rule_filtered_articles": 1229,
+    "tagged_before_cluster": 718
+  },
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:09:19.806531+09:00",
+  "publishers": {
+    "missing_publisher_count": 331,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 156,
+    "no_topic_ratio": 0.4713,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6452875463636112,
+        "relevance_score": 13,
+        "sector": "상호금융",
+        "title": "[숫자로 읽는 금융 ⑬] 총급여 7천만원 초과 상호금융 세율, 연내 5.9%·내...",
+        "url": "https://www.raonnews.com/news/article.html?no=63331"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7228754770656404,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "\"내 연봉·고민·건강 정보가 노출?\"... '내 AI 비서', 안전한지 지금 확...",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147771"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.65484737014977,
+        "relevance_score": 4,
+        "sector": "상호금융",
+        "title": "[전남농협 소식]'상호금융 스타상' 올해 첫 시상",
+        "url": "https://n.news.naver.com/mnews/article/417/0001166713?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8925207481146445,
+        "relevance_score": 11,
+        "sector": "저축은행",
+        "title": "저축은행 인수 5년…FI와의 분쟁, 유진 인수 이후에도 재무 변수",
+        "url": "https://n.news.naver.com/mnews/article/243/0000106692?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6869304347343567,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "생보·손보협회장 인선 언제쯤?…차기 수장 누가 되나",
+        "url": "https://n.news.naver.com/mnews/article/057/0001981130?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.25404997190246004,
+        "relevance_score": 0,
+        "sector": "기타",
+        "title": "탄력 받은 국제 금값…국내 금시세는?",
+        "url": "https://www.etoday.co.kr/news/view/2656748"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5812213186995009,
+        "relevance_score": 8,
+        "sector": "보험",
+        "title": "보험사 자본관리, 사옥 팔고 후순위채 찍고",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110813"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7300139131278084,
+        "relevance_score": 10,
+        "sector": "저축은행",
+        "title": "[기획] OK저축은행, 3분기 주춤…수익원 다각화 나선다",
+        "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669313"
+      },
+      {
+        "cluster_size": 6,
+        "relevance_prob": 0.7497999125557089,
+        "relevance_score": 13,
+        "sector": "기타",
+        "title": "\"AI가 암호 뚫는다\" 공포에 코인 대폭락…시총 264조원 증발[뉴욕마감]",
+        "url": "https://n.news.naver.com/mnews/article/008/0005450676?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6829621039889349,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[넥스트-샷] '안전한 암호'에 물음표 붙자···비트코인 추락·보안주 ...",
+        "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=261917"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 4,
+      "감독·제재": 6,
+      "거시·시장": 22,
+      "기타": 114,
+      "대부": 5,
+      "디지털자산": 73,
+      "보험": 16,
+      "상호금융": 10,
+      "여전": 14,
+      "은행": 27,
+      "입법·정책": 29,
+      "저축은행": 4,
+      "증권(브로커리지/리테일)": 6,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 5,
+      "감독·제재": 3,
+      "건전성·자본규제": 5,
+      "규제·가계부채": 2,
+      "금리·수수료·최고금리": 32,
+      "디지털자산": 85,
+      "부동산·PF": 17,
+      "불법사금융·불법추심·보이스피싱": 11,
+      "사고·사기·횡령": 5,
+      "상품·영업·예금금리": 6,
+      "서민금융·대환·채무조정": 8,
+      "업계동정·사회공헌": 6,
+      "연체·부실": 5,
+      "자금시장·유동성": 5,
+      "정책·제도개선": 1,
+      "증시·시장시황": 4,
+      "칼럼·오피니언": 6,
+      "해외·글로벌": 13,
+      "환율·외환": 7
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.954990269998091,
+        "relevance_score": 37,
+        "sector": "디지털자산",
+        "title": "'지분 제한' 핵심 쟁점…3일 디지털자산기본법 국회 공청회",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612030958593774179ad43907_18"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.9433221311956951,
+        "relevance_score": 33,
+        "sector": "디지털자산",
+        "title": "코인거래소 대주주 지분 20% 제한 공방…금융위, 34% 예외 기준 검토",
+        "url": "https://n.news.naver.com/mnews/article/009/0005772976?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9245437095638173,
+        "relevance_score": 31,
+        "sector": "입법·정책",
+        "title": "[이슈] 금융위 \"거래소 지분 예외 승인에 공정성 고려…은행 중심 발행...",
+        "url": "http://www.paxetv.com/news/articleView.html?idxno=288609"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.6839004094759142,
+        "relevance_score": 28,
+        "sector": "감독·제재",
+        "title": "가상자산 국경간 이전 모니터링 시스템 구축…국세청·관세청 등과 공유",
+        "url": "https://www.taxtimes.co.kr/news/article.html?no=278077"
+      },
+      {
+        "cluster_size": 30,
+        "relevance_prob": 0.9190719103381216,
+        "relevance_score": 31,
+        "sector": "입법·정책",
+        "title": "9년 만에 허용된 국내 코인발행…파라메타 ICO컨설팅 나선다",
+        "url": "https://n.news.naver.com/mnews/article/018/0006420094?sid=101"
+      },
+      {
+        "cluster_size": 123,
+        "relevance_prob": 0.8399701966595116,
+        "relevance_score": 27,
+        "sector": "거시·시장",
+        "title": "[증권가H] 예탁원, 국채통합계좌 통합정보 플랫폼 개설 등",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889829"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6862773810699865,
+        "relevance_score": 23,
+        "sector": "입법·정책",
+        "title": "유진투자증권, 다올 인수 추진…신평사 “자본 열위 보완할 현실적 대안...",
+        "url": "https://www.news2day.co.kr/article/20261203500216"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8985338841334836,
+        "relevance_score": 22,
+        "sector": "대부",
+        "title": "카드론 막히고 대부업도 퇴짜…불법사금융 내몰리는 저신용자 [벼랑끝 ...",
+        "url": "https://n.news.naver.com/mnews/article/119/0003162754?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.896114846855762,
+        "relevance_score": 23,
+        "sector": "저축은행",
+        "title": "중금리대출 금리 구간별 인센티브 차등화 추진…저축은행 우선 도입",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447812"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7276849084469676,
+        "relevance_score": 22,
+        "sector": "여전",
+        "title": "카드사, 스테이블코인 결제·환불까지 실증…분쟁 책임은 과제",
+        "url": "http://www.segyebiz.com/newsView/20261203521562?OutUrl=naver"
+      }
+    ],
+    "no_topic_count": 0,
+    "sector_counts": {
+      "감독·제재": 1,
+      "거시·시장": 1,
+      "대부": 1,
+      "디지털자산": 2,
+      "여전": 1,
+      "입법·정책": 3,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "건전성·자본규제": 1,
+      "금리·수수료·최고금리": 3,
+      "디지털자산": 6,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 1,
+      "서민금융·대환·채무조정": 1,
+      "자금시장·유동성": 1,
+      "해외·글로벌": 1
+    }
+  }
+}
