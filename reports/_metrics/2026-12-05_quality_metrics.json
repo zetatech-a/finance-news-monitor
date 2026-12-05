@@ -1,0 +1,273 @@
+{
+  "clusters": {
+    "cluster_count": 304,
+    "cluster_size_max": 77,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 4,
+    "mega_cluster_count": 2,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 77,
+        "relevance_prob": 0.7287412679445545,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "삼성증권, 정보유출 고객에 인당 3만원 지급…보이스피싱 보험·수수료...",
+        "url": "https://www.globalepic.co.kr/view.php?ud=2026120415271912767cc35ccc5c_29"
+      },
+      {
+        "cluster_size": 58,
+        "relevance_prob": 0.9048024188906979,
+        "relevance_score": 19,
+        "sector": "거시·시장",
+        "title": "“반도체 호황이라며, 우리 집은 왜?”…한 달 쓰고 남은 돈 작년보다 ...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002732545?sid=101"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 952,
+    "displayed_articles": 203,
+    "final_tagged_representatives": 304,
+    "normalized_articles": 1141,
+    "raw_items": 1141,
+    "relevance_filtered_articles": 552,
+    "rule_filtered_articles": 945,
+    "tagged_before_cluster": 552
+  },
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T09:07:18.025885+09:00",
+  "publishers": {
+    "missing_publisher_count": 304,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 163,
+    "no_topic_ratio": 0.5362,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.704831439052742,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "비트코인 하루 만에 5만달러대로…'양자컴퓨터 공포'에 거래량 두 배",
+        "url": "https://www.kizmom.com/news/articleView.html?idxno=114434"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7356995653457434,
+        "relevance_score": 11,
+        "sector": "기타",
+        "title": "카드·캐피탈도 사잇돌대출…중금리 시장 경쟁 확대",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612040051"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6442356068680911,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "김창민 감독 폭행범, 재범하고도 징역 1년 면제…집행유예의 허점",
+        "url": "https://n.news.naver.com/mnews/article/053/0000063600?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7121801429599356,
+        "relevance_score": 5,
+        "sector": "기타",
+        "title": "[속보] 비트코인 4만 5,000달러대 털썩…하루 새 13% 증발",
+        "url": "http://coinreaders.com/276075"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8180446891425315,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "알뜰폰, 결제도 피해, 프리텔레콤·큰사람커넥트·효성에프엠에스 개인...",
+        "url": "https://www.globale.co.kr/news/articleView.html?idxno=42054"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7734742979848248,
+        "relevance_score": 16,
+        "sector": "기타",
+        "title": "[韓경제 아킬레스건](73) 부동산 신화와 자원 배분의 왜곡 : 기술 투자가...",
+        "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=82813"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7036867460686491,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "바이비트, 톤 네트워크 그램(GRAM) 7일 오후 입출금 점검",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=850062"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6973794349624355,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "자이온(XION), 크라켄서 베로나(VERONA)로 교체…7~11일 1대1 전환",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=850063"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7228101832953727,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "질리카(ZIL), 바이비트 현물 거래 11일 종료…입금은 하루 먼저 중단",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=850060"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7194248513762523,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "비트겟, 비트코인(BTC) 양자보안 연구소 출범…지갑·수탁 체계 점검",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=850058"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 7,
+      "거시·시장": 17,
+      "기타": 111,
+      "대부": 8,
+      "디지털자산": 84,
+      "보험": 5,
+      "상호금융": 11,
+      "여전": 8,
+      "은행": 23,
+      "입법·정책": 9,
+      "자산운용·연기금": 4,
+      "저축은행": 13,
+      "증권(브로커리지/리테일)": 3
+    },
+    "topic_counts": {
+      "가계대출·부채": 5,
+      "감독·제재": 3,
+      "건전성·자본규제": 4,
+      "금리·수수료·최고금리": 20,
+      "기업금융·익스포저": 6,
+      "디지털자산": 64,
+      "부동산·PF": 11,
+      "불법사금융·불법추심·보이스피싱": 14,
+      "사고·사기·횡령": 2,
+      "상품·영업·예금금리": 8,
+      "서민금융·대환·채무조정": 5,
+      "소비자보호·민원·불완전판매": 2,
+      "연체·부실": 4,
+      "일정·브리핑": 3,
+      "자금시장·유동성": 3,
+      "증시·시장시황": 5,
+      "칼럼·오피니언": 8,
+      "해외·글로벌": 9,
+      "환율·외환": 3
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 16,
+        "relevance_prob": 0.930549442323393,
+        "relevance_score": 36,
+        "sector": "은행",
+        "title": "AI가 흔드는 암호체계…비트코인 급락에 글로벌 금융권 긴장",
+        "url": "https://www.ppss.kr/news/articleView.html?idxno=324836"
+      },
+      {
+        "cluster_size": 15,
+        "relevance_prob": 0.8944824054553728,
+        "relevance_score": 31,
+        "sector": "디지털자산",
+        "title": "9년 만에 허용되는 국내 코인발행…파라메타 ICO컨설팅 나선다",
+        "url": "https://n.news.naver.com/mnews/article/018/0006420094?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8823703733840678,
+        "relevance_score": 29,
+        "sector": "감독·제재",
+        "title": "산업은행, 해킹 정황에 긴급 보안조치…고객정보 유출 여부 조사",
+        "url": "https://www.newspim.com/news/view/20261204001108"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8777630445999501,
+        "relevance_score": 34,
+        "sector": "대부",
+        "title": "다음주 금융당국 일정",
+        "url": "https://n.news.naver.com/mnews/article/018/0006420597?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8375628498367276,
+        "relevance_score": 26,
+        "sector": "대부",
+        "title": "“불법사금융 막자” 이혜민 핀다 대표, ‘사람 살리는 금융’ 동참",
+        "url": "https://n.news.naver.com/mnews/article/243/0000106709?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8657224856724884,
+        "relevance_score": 24,
+        "sector": "저축은행",
+        "title": "몸집 줄이던 페퍼저축은행, 다시 대출 확대 … 15분기 적자 고리 끊을까",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450120.html"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.895558134405523,
+        "relevance_score": 27,
+        "sector": "디지털자산",
+        "title": "[위클리크립토] 디지털자산법안 논쟁 확산, 거래소 지분 제한 위헌 공방...",
+        "url": "https://it.donga.com/110082/"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9043237504126785,
+        "relevance_score": 34,
+        "sector": "거시·시장",
+        "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448166"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8515061925947077,
+        "relevance_score": 22,
+        "sector": "증권(브로커리지/리테일)",
+        "title": "나이스신평 \"내년 대형 증권사 실적 둔화…기업금융 수익 점검\"",
+        "url": "https://n.news.naver.com/mnews/article/001/0016481124?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.874045098647296,
+        "relevance_score": 21,
+        "sector": "감독·제재",
+        "title": "보험사 제재보다 피해구제…감독기조 달라지나",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=110823"
+      }
+    ],
+    "no_topic_count": 0,
+    "sector_counts": {
+      "감독·제재": 2,
+      "거시·시장": 1,
+      "대부": 2,
+      "디지털자산": 2,
+      "은행": 1,
+      "저축은행": 1,
+      "증권(브로커리지/리테일)": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 3,
+      "기업금융·익스포저": 1,
+      "디지털자산": 4,
+      "부동산·PF": 2,
+      "불법사금융·불법추심·보이스피싱": 1,
+      "상품·영업·예금금리": 1,
+      "일정·브리핑": 2
+    }
+  }
+}
