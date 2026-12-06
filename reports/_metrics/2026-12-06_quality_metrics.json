@@ -1,0 +1,254 @@
+{
+  "clusters": {
+    "cluster_count": 112,
+    "cluster_size_max": 22,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 4,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 291,
+    "displayed_articles": 77,
+    "final_tagged_representatives": 112,
+    "normalized_articles": 355,
+    "raw_items": 355,
+    "relevance_filtered_articles": 180,
+    "rule_filtered_articles": 289,
+    "tagged_before_cluster": 180
+  },
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T09:04:28.119600+09:00",
+  "publishers": {
+    "missing_publisher_count": 112,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 59,
+    "no_topic_ratio": 0.5268,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7901251340039334,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "삼성증권, 정보유출 1727명 추가 확인…임직원 포함 1만3895명",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=330021"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6273862898982104,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "한 달 만에 반토막…'비트코인 4만달러 붕괴' 공포 덮쳤다",
+        "url": "https://n.news.naver.com/mnews/article/015/0005362373?sid=104"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5918029522366709,
+        "relevance_score": 9,
+        "sector": "여전",
+        "title": "[청년 머니센스] 잠자는 '1포인트'까지 내 계좌로…연말 카드 포인트 정...",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=230811"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5534515735545287,
+        "relevance_score": 8,
+        "sector": "보험",
+        "title": "국내 보험사 해외법인 10년새 28→40곳…한화생명 3배 확대, DB손보 美 확...",
+        "url": "https://www.ceoscoredaily.com/page/view/2026112821254530305"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7035668640012953,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "모나드(MON), 바이낸스 현물 상장…USDT·USDC 등 3개 거래쌍",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=850274"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8316331055361582,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+        "url": "https://n.news.naver.com/mnews/article/001/0016482346?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7917047275105287,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[이주의 상장코인] 리추얼·파이트·스페이스앤드타임",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002553"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8736540698223381,
+        "relevance_score": 5,
+        "sector": "저축은행",
+        "title": "24개월 최고 연 5.80%…엠에스저축은행 '아이사랑 정기적금'[이주의 저축...",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120521540032057c96e79780_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6835337720363905,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "에이프코인(APE) 담보 인정률 조정…쿠코인 7일 오후 5시 적용",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=850264"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6904321682104199,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "OKX, 미국 통화감독청에 신탁은행 인가 신청…사업계획은 비공개, 승인...",
+        "url": "https://www.wikitree.co.kr/articles/1180705"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "거시·시장": 9,
+      "기타": 45,
+      "대부": 3,
+      "디지털자산": 31,
+      "보험": 1,
+      "상호금융": 1,
+      "여전": 5,
+      "은행": 8,
+      "입법·정책": 4,
+      "저축은행": 3,
+      "증권(브로커리지/리테일)": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 5,
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 7,
+      "디지털자산": 21,
+      "부동산·PF": 3,
+      "불법사금융·불법추심·보이스피싱": 6,
+      "사고·사기·횡령": 1,
+      "상품·영업·예금금리": 2,
+      "업계동정·사회공헌": 1,
+      "연체·부실": 2,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 4,
+      "정책·제도개선": 1,
+      "증시·시장시황": 6,
+      "칼럼·오피니언": 1,
+      "해외·글로벌": 4,
+      "환율·외환": 2
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 22,
+        "relevance_prob": 0.8605782845096844,
+        "relevance_score": 35,
+        "sector": "거시·시장",
+        "title": "[N위크] 경상수지 흑자 신기록 이어갈까…美연준 또 금리 오를까",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209498"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8237530400937522,
+        "relevance_score": 23,
+        "sector": "IB·자본시장",
+        "title": "새마을금고중앙회, 정기예금 ABCP 첫 발행 추진…기관자금 유치 나서",
+        "url": "http://sateconomy.co.kr/news/view/1065574675347574"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9035002148207821,
+        "relevance_score": 26,
+        "sector": "디지털자산",
+        "title": "[박진우의 개미수다] 디지털자산기본법 본질 흐리는 ‘지분 20% 제한’",
+        "url": "https://n.news.naver.com/mnews/article/029/0003062887?sid=105"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8686514835855353,
+        "relevance_score": 26,
+        "sector": "기타",
+        "title": "이번주 국내 주요 금융일정(12.7~12.12)",
+        "url": "https://www.newspim.com/news/view/20261204001044"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8065305695592971,
+        "relevance_score": 17,
+        "sector": "입법·정책",
+        "title": "산업은행도 고객정보 유출 가능성...'근원 대책' 시급",
+        "url": "https://n.news.naver.com/mnews/article/052/0002442615?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8030392239850164,
+        "relevance_score": 14,
+        "sector": "대부",
+        "title": "영남이공대학교, 경북여고 3학년 금융 교육 특강...소비·저축부터 범죄...",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773166"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.8488225560334837,
+        "relevance_score": 16,
+        "sector": "은행",
+        "title": "KB금융, AI 환각 통제부터 스테이블코인 정산까지…스타트업과 금융 신...",
+        "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141572"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.7267016882790029,
+        "relevance_score": 16,
+        "sector": "은행",
+        "title": "6거래일 반등 하루 만에 무너졌다…삼전닉스 덮친 '오픈AI 쇼크' [주간 증...",
+        "url": "https://n.news.naver.com/mnews/article/665/0000008715?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7413386799520243,
+        "relevance_score": 14,
+        "sector": "디지털자산",
+        "title": "개인은 반토막 나는데 거래소는 ‘현금 부자’… 재무제표로 본 가상자...",
+        "url": "https://n.news.naver.com/mnews/article/050/0000114181?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8797736866957069,
+        "relevance_score": 8,
+        "sector": "대부",
+        "title": "불법사금융 범죄 32.4% 늘었는데 검거율은 하락…수사 한계",
+        "url": "https://n.news.naver.com/mnews/article/277/0005852357?sid=102"
+      }
+    ],
+    "no_topic_count": 0,
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "거시·시장": 1,
+      "기타": 1,
+      "대부": 2,
+      "디지털자산": 2,
+      "은행": 2,
+      "입법·정책": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 4,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 2,
+      "상품·영업·예금금리": 1,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 1,
+      "정책·제도개선": 1,
+      "해외·글로벌": 1
+    }
+  }
+}
