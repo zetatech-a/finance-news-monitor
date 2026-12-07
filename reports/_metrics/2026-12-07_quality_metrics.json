@@ -1,0 +1,266 @@
+{
+  "clusters": {
+    "cluster_count": 203,
+    "cluster_size_max": 85,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 5,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 85,
+        "relevance_prob": 0.8912120203451851,
+        "relevance_score": 40,
+        "sector": "거시·시장",
+        "title": "[이주의 관전포인트]5% 급락한 코스피, 연준 결정 뒤 되오를까",
+        "url": "http://www.newskr.kr/news/articleView.html?idxno=108594"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 622,
+    "displayed_articles": 147,
+    "final_tagged_representatives": 203,
+    "normalized_articles": 773,
+    "raw_items": 773,
+    "relevance_filtered_articles": 413,
+    "rule_filtered_articles": 612,
+    "tagged_before_cluster": 413
+  },
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T09:06:20.056537+09:00",
+  "publishers": {
+    "missing_publisher_count": 203,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 87,
+    "no_topic_ratio": 0.4286,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5771333211804918,
+        "relevance_score": 9,
+        "sector": "여전",
+        "title": "신한-삼성카드, 개인 신용판매액 1위 경쟁 치열",
+        "url": "http://www.datanews.co.kr/news/article.html?no=147985"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7286309836206887,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "MEXC 송수신 끊긴다…비트플라이어 입금분은 ‘심사’",
+        "url": "http://coinreaders.com/276463"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.5742440505217232,
+        "relevance_score": 14,
+        "sector": "디지털자산",
+        "title": "에버스핀, 무역의 날 '300만 달러 수출의 탑' 수상...AI 보안 소프트웨어...",
+        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55597"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.587073567497436,
+        "relevance_score": 11,
+        "sector": "기타",
+        "title": "나흘간 30% 폭락한 비트코인…10% 반등 후 4만6000달러선",
+        "url": "https://n.news.naver.com/mnews/article/448/0000655698?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7473389478982643,
+        "relevance_score": 19,
+        "sector": "기타",
+        "title": "[김보형의 뷰파인더] 48년 '뱅커' 외길 함영주, 하나금융에 무엇을 남길...",
+        "url": "https://n.news.naver.com/mnews/article/050/0000114207?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.682011209927385,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "비트코인 6%·이더리움 7% 급반등",
+        "url": "https://www.etoday.co.kr/news/view/2657417"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5957464926547201,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "70년대생이 온다…금융당국 지배구조 쇄신에 'KB·신한·하나' 은행장 교...",
+        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197174"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7875416422574434,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[대경초대석] AI 활용한 금융사기, 내 개인정보 지키려면",
+        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612060708256770106"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7372529548011023,
+        "relevance_score": 6,
+        "sector": "저축은행",
+        "title": "유가증권 순익 3500억 대박냈는데…OK저축은행은 자본 줄고, 한투저축은...",
+        "url": "https://www.goodkyung.com/news/articleView.html?idxno=294226"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6081877636755039,
+        "relevance_score": 11,
+        "sector": "보험",
+        "title": "[금융지주 계열 CEO 인사] [하나금융] 동반 적자에도 보험사 CEO 유임…정...",
+        "url": "https://dealsite.co.kr/articles/174178"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "거시·시장": 12,
+      "기타": 66,
+      "대부": 13,
+      "디지털자산": 64,
+      "보험": 3,
+      "상호금융": 2,
+      "여전": 3,
+      "은행": 17,
+      "입법·정책": 8,
+      "자산운용·연기금": 5,
+      "저축은행": 6,
+      "증권(브로커리지/리테일)": 2,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 9,
+      "감독·제재": 6,
+      "건전성·자본규제": 2,
+      "금리·수수료·최고금리": 16,
+      "기업금융·익스포저": 3,
+      "디지털자산": 56,
+      "부동산·PF": 4,
+      "불법사금융·불법추심·보이스피싱": 6,
+      "사고·사기·횡령": 3,
+      "상품·영업·예금금리": 3,
+      "서민금융·대환·채무조정": 2,
+      "업계동정·사회공헌": 2,
+      "연체·부실": 6,
+      "일정·브리핑": 2,
+      "자금시장·유동성": 3,
+      "증시·시장시황": 5,
+      "칼럼·오피니언": 7,
+      "해외·글로벌": 10,
+      "환율·외환": 3
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 85,
+        "relevance_prob": 0.8912120203451851,
+        "relevance_score": 40,
+        "sector": "거시·시장",
+        "title": "[이주의 관전포인트]5% 급락한 코스피, 연준 결정 뒤 되오를까",
+        "url": "http://www.newskr.kr/news/articleView.html?idxno=108594"
+      },
+      {
+        "cluster_size": 5,
+        "relevance_prob": 0.9420363572497423,
+        "relevance_score": 32,
+        "sector": "대부",
+        "title": "대출 문의했더니 불법사금융 전화 폭탄…금감원, 불법 대부업 적발",
+        "url": "https://n.news.naver.com/mnews/article/057/0001981427?sid=102"
+      },
+      {
+        "cluster_size": 12,
+        "relevance_prob": 0.9500576449520014,
+        "relevance_score": 29,
+        "sector": "대부",
+        "title": "금감원·지자체, 불법 대부업 집중 단속...등록증 위조·개인정보 불법...",
+        "url": "https://www.m-economynews.com/news/article.html?no=74051"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8609160562618609,
+        "relevance_score": 26,
+        "sector": "대부",
+        "title": "대출사이트 전화 걸었더니 사채업자가 받아…금감원, 위법행위 적발",
+        "url": "https://n.news.naver.com/mnews/article/032/0003487215?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8010126904024778,
+        "relevance_score": 31,
+        "sector": "기타",
+        "title": "예금자보호한도 1억원…펀드·운용상품은 보호 제외",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=417534"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8842750691867252,
+        "relevance_score": 34,
+        "sector": "거시·시장",
+        "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448227"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.8945760421511239,
+        "relevance_score": 21,
+        "sector": "입법·정책",
+        "title": "금융위, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209509"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7719196082238743,
+        "relevance_score": 25,
+        "sector": "디지털자산",
+        "title": "4대銀 신임행장 승부처는 AX·기업금융",
+        "url": "https://n.news.naver.com/mnews/article/009/0005774014?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8840345737123887,
+        "relevance_score": 18,
+        "sector": "저축은행",
+        "title": "저축은행 부실채권 전담회사 설립법, 여야 잇따라 발의…박민규 의원 개...",
+        "url": "https://sateconomy.co.kr/news/view/1065572722387913"
+      },
+      {
+        "cluster_size": 18,
+        "relevance_prob": 0.9156454739955965,
+        "relevance_score": 20,
+        "sector": "은행",
+        "title": "은행권 정기예금 금리 줄인상…1년 만기 최고 연 4.15%",
+        "url": "https://n.news.naver.com/mnews/article/018/0006420974?sid=101"
+      }
+    ],
+    "no_topic_count": 1,
+    "sector_counts": {
+      "거시·시장": 2,
+      "기타": 1,
+      "대부": 3,
+      "디지털자산": 1,
+      "은행": 1,
+      "입법·정책": 1,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 3,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 2,
+      "불법사금융·불법추심·보이스피싱": 2,
+      "연체·부실": 1,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 1,
+      "증시·시장시황": 1,
+      "해외·글로벌": 1
+    }
+  }
+}
