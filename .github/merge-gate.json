@@ -1,0 +1,23 @@
+{
+  "allowed_authors": [
+    "zetatech-a"
+  ],
+  "protected_paths": [
+    "src/notify_email.py",
+    "models/**",
+    ".env.example"
+  ],
+  "protected_sections": {
+    "AGENTS.md": [
+      "Autonomy",
+      "Hard boundaries"
+    ],
+    ".claude/skills/issue-to-pr/SKILL.md": [
+      "Never"
+    ]
+  },
+  "required_reviewers": [
+    "chatgpt-codex-connector[bot]"
+  ],
+  "review_timeout_hours": 24
+}
