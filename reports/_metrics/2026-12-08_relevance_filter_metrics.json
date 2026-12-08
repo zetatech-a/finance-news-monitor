@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 4,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 50,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 10,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 6,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 4,
+  "candidate_hybrid_gray_keep_domain": 40,
+  "candidate_hybrid_gray_rule_drop": 172,
+  "candidate_hybrid_gray_rule_keep": 40,
+  "candidate_hybrid_keep_overseas_global_reference": 41,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 18,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 512,
+  "candidate_hybrid_model_drop": 29,
+  "candidate_hybrid_model_keep": 146,
+  "candidate_hybrid_model_keep_with_domain_anchor": 146,
+  "candidate_hybrid_negative_drop": 5,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 512,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-08",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 4,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 50,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 10,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 12,
+    "candidate_hybrid_drop_negative_signal": 5,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 6,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 4,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 172,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 40,
+    "candidate_hybrid_keep_overseas_global_reference": 41,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 18,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 512,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 4,
+    "candidate_hybrid_model_drop_prob_le_threshold": 29,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 146
+  },
+  "dropped_count": 292,
+  "input_count": 1053,
+  "kept_count": 761,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1053,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 26,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[NQ기자의 쓴소리] 거친 물살을 거스르는 법: 3곳이 '칼'을 뽑을 때, 우...",
+      "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306651"
+    },
+    {
+      "title": "쇄신이냐 연속성이냐…강태영 NH농협은행장 연임 ‘시험대’",
+      "url": "https://www.viva100.com/article/20261207500789"
+    },
+    {
+      "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때...",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/07/FT424N3UCRCKTDOVRMHMOR34FY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    },
+    {
+      "title": "[사람&스토리]차미연 장성신협 첨단지점장 \"조합원 믿음·고객 감동 이끄...",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=931563"
+    },
+    {
+      "title": "가치금융신협, \"시민의 돈이 삶과 지역으로 흐르게\"",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=97938"
+    },
+    {
+      "title": "[더벨][보험경영분석] 흥국화재, 한 분기 만에 다시 적자",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612031737035760104573"
+    },
+    {
+      "title": "[인선의 계절] 하나금융, 안정 택했지만…남궁원 하나생명 대표 앞길 '험...",
+      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123827"
+    },
+    {
+      "title": "흥국화재, 후순위채로 지급여력 보강…투자손실이 걸림돌",
+      "url": "http://www.metroseoul.co.kr/article/20261207500240"
+    },
+    {
+      "title": "가입한 특약만 담는다…보험약관 1611쪽→190쪽",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110835"
+    },
+    {
+      "title": "카카오뱅크, 담보대출 중심 성장 '본격화'…4분기 대출 증가율 4% 전망",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=758142"
+    }
+  ]
+}
