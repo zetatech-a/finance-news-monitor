@@ -95,6 +95,11 @@ Used by automated pull request reviewers (Codex, Claude). Flag only these; leave
 - Flag logging of API keys, prompts, full article bodies, full responses, or full URLs.
 - Flag per-recipient email loops, older-report fallbacks, or changes to `daily.yml` concurrency.
 
+### Plans (`docs/plans/**`)
+- Flag a plan direction or unit that contradicts the charter quoted in its `## 방향 메모` (mission or non-goals), or a unit whose cited source does not exist or does not say what the plan claims.
+- Flag exit conditions or success lines that cannot be checked: no number, command, or observable state.
+- Flag a plan that lacks `## 방향 메모` or `## 계획 검토` (or `## 이전 계획 회고` when an earlier plan exists), or that drops a 전제 도전 finding without a `## 결정 대기` item (HQ `standards/plans/review-rubric.md`).
+
 ## Definition of done
 
 - `python -m pytest tests/ -q` passes (with full history, see above).
