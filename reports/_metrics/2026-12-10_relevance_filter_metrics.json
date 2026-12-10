@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 5,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 58,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 9,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 3,
+  "candidate_hybrid_gray_keep_domain": 30,
+  "candidate_hybrid_gray_rule_drop": 132,
+  "candidate_hybrid_gray_rule_keep": 30,
+  "candidate_hybrid_keep_overseas_global_reference": 55,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 51,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 394,
+  "candidate_hybrid_model_drop": 23,
+  "candidate_hybrid_model_keep": 148,
+  "candidate_hybrid_model_keep_with_domain_anchor": 148,
+  "candidate_hybrid_negative_drop": 6,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 394,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-10",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 5,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 58,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 9,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 13,
+    "candidate_hybrid_drop_negative_signal": 6,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 3,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 132,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 30,
+    "candidate_hybrid_keep_overseas_global_reference": 55,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 51,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 394,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 4,
+    "candidate_hybrid_model_drop_prob_le_threshold": 23,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 148
+  },
+  "dropped_count": 251,
+  "input_count": 933,
+  "kept_count": 682,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 933,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 29,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "현대캐피탈, 글로벌 IR 개최…\"해외 금융사업 기반 확장\"",
+      "url": "https://view.asiae.co.kr/article/2026121008491806832"
+    },
+    {
+      "title": "이재근號, 호위함장들도 \"새판짜기(?)\"...KB금융지주, 첫 비은행 계열 C...",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231007"
+    },
+    {
+      "title": "\"IMF·코로나 때보다 지금이 더 힘들어\"···광주 골목상권 역대급 불황",
+      "url": "http://www.mdilbo.com/detail/DDAuq0/761281"
+    },
+    {
+      "title": "\"10년 공들여 차린 밥상에 숟가락\" … \"시장 넓힌다\"는 토스에 고개 젓는...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950148.html"
+    },
+    {
+      "title": "사잇돌대출 판 키운 당국...정작 돈 댈 금융사는 ‘역마진’ 걱정",
+      "url": "https://www.ekn.kr/web/view.php?key=20261209022030569"
+    },
+    {
+      "title": "변액보험 잘 나갔지만…메트라이프, 킥스는 1년 새 88%p '뚝'",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026120913585974947"
+    },
+    {
+      "title": "처브라이프, 보장성보험·GA 영업 강화…수익성 반등 과제",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892014"
+    },
+    {
+      "title": "남궁원 하나생명 대표, 향후 건전성 개선·실적 회복에 '승부수' 전망.....",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=356940"
+    },
+    {
+      "title": "신한금융 신규 CEO 절반이 'SBJ 출신'…진옥동 회장의 멈추지 않는 '일본...",
+      "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101614"
+    },
+    {
+      "title": "5연임 앞둔 배재규 한투운용 대표, 스페이스X 제재심 '암초'",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=680877"
+    }
+  ]
+}

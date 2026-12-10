@@ -1,0 +1,261 @@
+{
+  "clusters": {
+    "cluster_count": 332,
+    "cluster_size_max": 155,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 5,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 155,
+        "relevance_prob": 0.8903298707588162,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "美 금리 4%대 진입, 내년 두차례 더 올린다…한은 셈법 복잡",
+        "url": "https://n.news.naver.com/mnews/article/421/0009336562?sid=101"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 939,
+    "displayed_articles": 232,
+    "final_tagged_representatives": 332,
+    "normalized_articles": 1281,
+    "raw_items": 1281,
+    "relevance_filtered_articles": 682,
+    "rule_filtered_articles": 933,
+    "tagged_before_cluster": 682
+  },
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:08:55.395604+09:00",
+  "publishers": {
+    "missing_publisher_count": 332,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 140,
+    "no_topic_ratio": 0.4217,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5998083973035772,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "KDB생명 매각 여덟 번째 시도…산은, IBK연금보험과 합병 검토",
+        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198143"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6962055269506124,
+        "relevance_score": 17,
+        "sector": "은행",
+        "title": "이자이익 늘어도 부실 위험 커진다…4대 금융 회장의 고금리 딜레마",
+        "url": "https://www.peoplewatch.co.kr/article/view/ppw202612100001"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7606882375483366,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "람다256, 기존 금융 시스템에 디지털 자산 위험관리 더한다…‘CLAIR FRAM...",
+        "url": "https://www.venturesquare.net/1135543/"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7657378343455087,
+        "relevance_score": 24,
+        "sector": "감독·제재",
+        "title": "[Special] 2026 금융규제 분야 리그테이블",
+        "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97445"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.40593501640000984,
+        "relevance_score": 10,
+        "sector": "거시·시장",
+        "title": "[KFT 모닝 브리프] 2026.12.10 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612100706363886141825007d_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6690633538543863,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[Invest]주택은 세금에 얼어붙고, 오피스는 공실률 떨어지고…부동산 '돈...",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980082.html"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6049125550719927,
+        "relevance_score": 10,
+        "sector": "상호금융",
+        "title": "[고영철號 신협 과제] 여신 늘고 수신 줄고…신규 고객 확보 관건",
+        "url": "https://news.dealsitetv.com/articles/179696"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.5656569441972552,
+        "relevance_score": 10,
+        "sector": "기타",
+        "title": "[현장] 김성식 예보 사장 \"목표기금 55조~60조원 바람직\"…예보료율 재...",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120916125363761b5a221379_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6745790047561414,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "[현장] 김성식號 예보, 부실 금융사 정리·예금자 보호 '성과'…금융안...",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026120916105450601b5a221379_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.36326978577837565,
+        "relevance_score": 8,
+        "sector": "IB·자본시장",
+        "title": "[Who Is ?] 신원근 카카오페이 대표이사",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=452597"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 7,
+      "거시·시장": 30,
+      "기타": 110,
+      "대부": 27,
+      "디지털자산": 59,
+      "보험": 13,
+      "상호금융": 11,
+      "여전": 15,
+      "은행": 22,
+      "입법·정책": 22,
+      "자산운용·연기금": 2,
+      "저축은행": 6,
+      "증권(브로커리지/리테일)": 4,
+      "핀테크·플랫폼": 3
+    },
+    "topic_counts": {
+      "가계대출·부채": 12,
+      "감독·제재": 7,
+      "건전성·자본규제": 14,
+      "규제·가계부채": 4,
+      "금리·수수료·최고금리": 24,
+      "기업금융·익스포저": 2,
+      "디지털자산": 64,
+      "물가·경기지표": 2,
+      "부동산·PF": 7,
+      "불법사금융·불법추심·보이스피싱": 33,
+      "사고·사기·횡령": 5,
+      "상품·영업·예금금리": 6,
+      "서민금융·대환·채무조정": 6,
+      "소비자보호·민원·불완전판매": 3,
+      "연체·부실": 9,
+      "자금시장·유동성": 8,
+      "정책·제도개선": 5,
+      "증시·시장시황": 15,
+      "칼럼·오피니언": 6,
+      "해외·글로벌": 23,
+      "환율·외환": 6
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8352572867452857,
+        "relevance_score": 33,
+        "sector": "대부",
+        "title": "법사위 통과한 금감원 민생특사경… 이르면 내년 3월 말 출범",
+        "url": "https://n.news.naver.com/mnews/article/366/0001210400?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.9450400662028491,
+        "relevance_score": 33,
+        "sector": "디지털자산",
+        "title": "달러코인, 동대문 침투…상품권도 테더로 결제",
+        "url": "https://n.news.naver.com/mnews/article/011/0004691284?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8876463682481747,
+        "relevance_score": 26,
+        "sector": "감독·제재",
+        "title": "금감원, 민생금융범죄 예방·적발 유공자 첫 시상…기관 3곳·개인 39명",
+        "url": "https://n.news.naver.com/mnews/article/119/0003164423?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8810610628125075,
+        "relevance_score": 25,
+        "sector": "대부",
+        "title": "[금융] 우리자산신탁 발달장애인 자립 지원·조흥저축은행 불법 사금융...",
+        "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2409427"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8214149433592588,
+        "relevance_score": 23,
+        "sector": "대부",
+        "title": "2주간 끈질긴 설득… 고객의 3억 원 지켜낸 은행 직원",
+        "url": "https://m.skyedaily.com/news_view.html?ID=315977"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8994344616808828,
+        "relevance_score": 26,
+        "sector": "디지털자산",
+        "title": "[테크M 이슈] \"산업 키운 선구자들이 규제에 발목\"...디지털자산기본법...",
+        "url": "https://www.techm.kr/news/articleView.html?idxno=158203"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7867412524208386,
+        "relevance_score": 23,
+        "sector": "입법·정책",
+        "title": "[정책포커스] 금융위, 2027회계연도 금융위 소관 예산 9.6조원 수준 확정",
+        "url": "http://www.sisacast.kr/news/articleView.html?idxno=102779"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7657378343455087,
+        "relevance_score": 24,
+        "sector": "감독·제재",
+        "title": "[Special] 2026 금융규제 분야 리그테이블",
+        "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97445"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.680772359483076,
+        "relevance_score": 25,
+        "sector": "은행",
+        "title": "우리은행, 1월에만 지점 19곳 줄인다…은행권 점포 축소 가속",
+        "url": "https://n.news.naver.com/mnews/article/374/0000548358?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7967031615735609,
+        "relevance_score": 19,
+        "sector": "입법·정책",
+        "title": "[경기 의원 법안·처리 중간점검] ② 4선 이상 다선 의원 입법 성적표",
+        "url": "https://www.kgnews.co.kr/news/article.html?no=923112"
+      }
+    ],
+    "no_topic_count": 3,
+    "sector_counts": {
+      "감독·제재": 2,
+      "대부": 3,
+      "디지털자산": 2,
+      "은행": 1,
+      "입법·정책": 2
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "디지털자산": 2,
+      "불법사금융·불법추심·보이스피싱": 5,
+      "정책·제도개선": 1
+    }
+  }
+}
