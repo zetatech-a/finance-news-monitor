@@ -636,9 +636,12 @@ the script default of 180); `_candidates`/`_metrics`/`_sent` files 90 days
 | `reports/YYYY-MM-DD.md` / `.html` | Daily reports (HTML has theme/sort/filter/favorites UI) |
 | `reports/index.html` | Index of the 14 most recent reports |
 | `reports/_cache/summary_cache.json` | Persistent URL→summary cache (max 5000 entries) |
+| `reports/_cache/gemini_summary_cache.json` | Display-only Gemini 3-line summary cache (separate from `summary_cache.json`) |
 | `reports/_candidates/YYYY-MM-DD_candidates.csv` | All stage-2 inputs with scores/probs/decisions |
 | `reports/_metrics/…` | Relevance-filter, quality, and candidate-model metrics |
 | `reports/_sent/YYYY-MM-DD_email_sent.json` | Email sent markers (dedup across cron triggers) |
+
+Storage options (keep in `main` vs. separate branch/repository/artifacts) and the state the next run reads back from git: [report-storage.md](report-storage.md).
 
 ---
 
