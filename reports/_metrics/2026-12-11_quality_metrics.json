@@ -1,0 +1,270 @@
+{
+  "clusters": {
+    "cluster_count": 396,
+    "cluster_size_max": 349,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 7,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 349,
+        "relevance_prob": 0.9369042214268826,
+        "relevance_score": 35,
+        "sector": "거시·시장",
+        "title": "경제부총리 이형일 \"미 연준 내년 기준금리 추가 인상 시사, 증안펀드 ...",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454230"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1427,
+    "displayed_articles": 275,
+    "final_tagged_representatives": 396,
+    "normalized_articles": 2141,
+    "raw_items": 2141,
+    "relevance_filtered_articles": 1083,
+    "rule_filtered_articles": 1404,
+    "tagged_before_cluster": 1083
+  },
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:10:42.601878+09:00",
+  "publishers": {
+    "missing_publisher_count": 396,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 126,
+    "no_topic_ratio": 0.3182,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6831162430560623,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "중소 금융사에 24시간 무상 보안관제…해킹 징후 실시간 공유",
+        "url": "https://www.cstimes.com/news/articleView.html?idxno=731573"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.712003959178954,
+        "relevance_score": 7,
+        "sector": "대부",
+        "title": "[테크메이트 금융사태] 대부업 못 끊은 OK금융…최윤 회장 미련에 110억...",
+        "url": "https://dealsite.co.kr/articles/174329"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.44430050059393955,
+        "relevance_score": 9,
+        "sector": "은행",
+        "title": "신한금융 '임팩트북' 발간…은행권, 기업금융 패러다임 바뀌나",
+        "url": "https://www.cstimes.com/news/articleView.html?idxno=731487"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6703569281693824,
+        "relevance_score": 12,
+        "sector": "입법·정책",
+        "title": "전금·온투업 해킹 피해 60억원…금융당국 보안규제 강화",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892946"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7238200416665582,
+        "relevance_score": 10,
+        "sector": "보험",
+        "title": "[보험 트렌드] 정종표 DB손해보험 대표, ‘사람 살리는 금융’ 릴레이 ...",
+        "url": "https://www.ibabynews.com/news/articleView.html?idxno=158027"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6709508789484756,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "블록체인 생존 경쟁 격화에...헥토이노베이션·헥토파이낸셜이 '알짜 수...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513197"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6012497541431162,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "[오늘의 경제뉴스] \"세대교체냐 내실이냐\"…4대 금융 연말 인사에 담긴...",
+        "url": "https://www.newsverse.kr/news/articleView.html?idxno=12214"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.561209391091997,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[경제일보] 삼성증권, 자산관리·기업금융 부문 앞세워 3분기 선방… 4분...",
+        "url": "https://www.ajunews.com/view/20261210144748341"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7136526738587122,
+        "relevance_score": 17,
+        "sector": "은행",
+        "title": "iM증권 \"기업은행, KDB생명 합병 추진해도 배당 부담 제한적…산은 지원...",
+        "url": "http://www.popcornnews.net/news/articleView.html?idxno=143711"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6262134562721713,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[개인정보, 안전지대가 없다③] 보상 없이 사과문만?…개인정보 유출 보...",
+        "url": "https://www.ekn.kr/web/view.php?key=20261210023369750"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 2,
+      "감독·제재": 11,
+      "거시·시장": 41,
+      "기타": 131,
+      "대부": 13,
+      "디지털자산": 54,
+      "보험": 20,
+      "상호금융": 8,
+      "여전": 15,
+      "은행": 51,
+      "입법·정책": 35,
+      "자산운용·연기금": 5,
+      "저축은행": 8,
+      "증권(브로커리지/리테일)": 2
+    },
+    "topic_counts": {
+      "가계대출·부채": 61,
+      "감독·제재": 9,
+      "건전성·자본규제": 29,
+      "규제·가계부채": 31,
+      "금리·수수료·최고금리": 45,
+      "기업금융·익스포저": 10,
+      "디지털자산": 60,
+      "물가·경기지표": 3,
+      "부동산·PF": 4,
+      "불법사금융·불법추심·보이스피싱": 35,
+      "사고·사기·횡령": 1,
+      "상품·영업·예금금리": 18,
+      "서민금융·대환·채무조정": 4,
+      "소비자보호·민원·불완전판매": 5,
+      "업계동정·사회공헌": 5,
+      "연체·부실": 9,
+      "일정·브리핑": 2,
+      "자금시장·유동성": 8,
+      "정책·제도개선": 6,
+      "증시·시장시황": 12,
+      "칼럼·오피니언": 15,
+      "해외·글로벌": 32,
+      "환율·외환": 9
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7334771918301398,
+        "relevance_score": 35,
+        "sector": "상호금융",
+        "title": "특별관리 끝나는 새마을금고, 연체율 반등·기업대출 3.3%↓…'지역금융...",
+        "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196110"
+      },
+      {
+        "cluster_size": 349,
+        "relevance_prob": 0.9369042214268826,
+        "relevance_score": 35,
+        "sector": "거시·시장",
+        "title": "경제부총리 이형일 \"미 연준 내년 기준금리 추가 인상 시사, 증안펀드 ...",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454230"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8331711139200032,
+        "relevance_score": 27,
+        "sector": "대부",
+        "title": "2.4조 털어도 남은 부실 7.7조…저축은행 '공동 AMC' 승부수",
+        "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371753"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.9236654215195982,
+        "relevance_score": 29,
+        "sector": "은행",
+        "title": "산업은행 고객 216명 정보 유출…해킹에 국내외 17개국 IP 동원",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612100034"
+      },
+      {
+        "cluster_size": 7,
+        "relevance_prob": 0.8278325340951167,
+        "relevance_score": 28,
+        "sector": "입법·정책",
+        "title": "\"4억 넘는 주담대 더 깐깐해진다\"…은행 위험가중치 최대 4배",
+        "url": "https://n.news.naver.com/mnews/article/018/0006423352?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.805068888171039,
+        "relevance_score": 28,
+        "sector": "감독·제재",
+        "title": "공정위, 카드·캐피탈 불공정 약관 30개 적발…일방적 책임 면제·연회비...",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231038"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7792655919480643,
+        "relevance_score": 32,
+        "sector": "은행",
+        "title": "은행 주담대 문턱 높인다··· 고가 주택·고액 위험가중치 최대 4배",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=645447"
+      },
+      {
+        "cluster_size": 9,
+        "relevance_prob": 0.834625830557346,
+        "relevance_score": 25,
+        "sector": "입법·정책",
+        "title": "25억 초과·LTV 40% 초과 주담대, 은행 위험가중치 4배 적용",
+        "url": "https://www.smarttoday.co.kr/ko-kr/articles/114503"
+      },
+      {
+        "cluster_size": 10,
+        "relevance_prob": 0.6237540564573141,
+        "relevance_score": 23,
+        "sector": "보험",
+        "title": "3분기 보험사 지급여력비율 0.3%p 하락…주가 하락에 '건전성 후퇴'",
+        "url": "https://n.news.naver.com/mnews/article/123/0002395852?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8820662854692924,
+        "relevance_score": 24,
+        "sector": "입법·정책",
+        "title": "정부, AI로 해킹 위협 조기 탐지…국가사이버안보전략 발표",
+        "url": "https://www.kukinews.com/article/view/kuk202612100037?mtm_campaign=naver"
+      }
+    ],
+    "no_topic_count": 2,
+    "sector_counts": {
+      "감독·제재": 1,
+      "거시·시장": 1,
+      "대부": 1,
+      "보험": 1,
+      "상호금융": 1,
+      "은행": 2,
+      "입법·정책": 3
+    },
+    "topic_counts": {
+      "가계대출·부채": 3,
+      "감독·제재": 1,
+      "건전성·자본규제": 1,
+      "규제·가계부채": 3,
+      "금리·수수료·최고금리": 1,
+      "기업금융·익스포저": 1,
+      "상품·영업·예금금리": 1,
+      "연체·부실": 2,
+      "해외·글로벌": 1,
+      "환율·외환": 1
+    }
+  }
+}
