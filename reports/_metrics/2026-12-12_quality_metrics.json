@@ -1,0 +1,276 @@
+{
+  "clusters": {
+    "cluster_count": 200,
+    "cluster_size_max": 88,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 4,
+    "mega_cluster_count": 2,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 88,
+        "relevance_prob": 0.9109076427506659,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "[증시 프리즘] AI 인프라 '돈맥경화'에 코스피 5.36% 급락…외국인 2.7조...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9485"
+      },
+      {
+        "cluster_size": 82,
+        "relevance_prob": 0.701321093807157,
+        "relevance_score": 20,
+        "sector": "거시·시장",
+        "title": "외국인, 올들어 11월까지 한국 주식·채권 1760억달러(약 233조원) 빼갔다",
+        "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126673"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 633,
+    "displayed_articles": 141,
+    "final_tagged_representatives": 200,
+    "normalized_articles": 817,
+    "raw_items": 817,
+    "relevance_filtered_articles": 440,
+    "rule_filtered_articles": 631,
+    "tagged_before_cluster": 440
+  },
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:06:41.259931+09:00",
+  "publishers": {
+    "missing_publisher_count": 200,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 60,
+    "no_topic_ratio": 0.3,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5178495208178402,
+        "relevance_score": 9,
+        "sector": "은행",
+        "title": "'141.8조원' 신탁 공룡 된 하나은행…KB국민·우리도 급팽창",
+        "url": "https://www.jasm.co.kr/news/view/328043/?sc=Naver"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7539495784944666,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "일상이 털린다…더 큰 공포는 '유출 정보의 결합'",
+        "url": "https://n.news.naver.com/mnews/article/003/0014379218?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7746542065627136,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[N2 포커스] 코인 과세 2년 유예됐지만…거래소 웃지 못하는 이유",
+        "url": "https://www.news2day.co.kr/article/20261210500139"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8051125639965326,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "법원행정처, 사법정보공개포털 판례 검색 비공개 대상 데이터 열람 유출",
+        "url": "https://www.globale.co.kr/news/articleView.html?idxno=42202"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7085125266410239,
+        "relevance_score": 5,
+        "sector": "기타",
+        "title": "‘보험업 첫발’ 한국투자금융, 카디프생명 품는다",
+        "url": "https://www.ekn.kr/web/view.php?key=20261211020042260"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5663122937443624,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "[위클리오늘] 의왕시, 지방보조금 전용계좌 취급처 확대…신협·새마을...",
+        "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805339"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6876812986500827,
+        "relevance_score": 11,
+        "sector": "대부",
+        "title": "기획3보] 의정부 A시의원, 남편과 대부업 등록 없이 조합 측에 빌려준 돈...",
+        "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406416"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8135981832893268,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "CU 고객센터 서버 뚫렸다…BGF리테일, 이름·연락처 등 개인정보 497건 해...",
+        "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306997"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8572102790599774,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "편의점 CU도 개인정보 유출...고객센터 이용 고객 성명·연락처 등 497건",
+        "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322028"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5881647484298815,
+        "relevance_score": 6,
+        "sector": "보험",
+        "title": "KDB 접은 김남구의 계산…적자 카디프생명 면허값 인수",
+        "url": "https://dealsite.co.kr/articles/174521"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 2,
+      "거시·시장": 22,
+      "기타": 69,
+      "대부": 11,
+      "디지털자산": 37,
+      "보험": 16,
+      "상호금융": 3,
+      "여전": 8,
+      "은행": 13,
+      "입법·정책": 13,
+      "자산운용·연기금": 2,
+      "저축은행": 2,
+      "증권(브로커리지/리테일)": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 10,
+      "감독·제재": 3,
+      "건전성·자본규제": 11,
+      "규제·가계부채": 4,
+      "금리·수수료·최고금리": 27,
+      "기업금융·익스포저": 3,
+      "디지털자산": 43,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 23,
+      "상품·영업·예금금리": 1,
+      "서민금융·대환·채무조정": 9,
+      "소비자보호·민원·불완전판매": 5,
+      "업계동정·사회공헌": 7,
+      "연체·부실": 3,
+      "일정·브리핑": 5,
+      "자금시장·유동성": 3,
+      "정책·제도개선": 3,
+      "증시·시장시황": 10,
+      "칼럼·오피니언": 2,
+      "해외·글로벌": 16,
+      "환율·외환": 9
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9413189720899202,
+        "relevance_score": 28,
+        "sector": "저축은행",
+        "title": "중앙회 저축은행 67곳 공동 전산망 직접 감시···금융위도 보안 지원",
+        "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262234"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.857149577741621,
+        "relevance_score": 30,
+        "sector": "기타",
+        "title": "[다음주 경제] 11월 고용 성적표 나온다…물가지수도 개편",
+        "url": "https://n.news.naver.com/mnews/article/001/0016495139?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7658268429548624,
+        "relevance_score": 25,
+        "sector": "상호금융",
+        "title": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
+        "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142378"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.940366347935254,
+        "relevance_score": 25,
+        "sector": "디지털자산",
+        "title": "\"금융위원회는 심도있는 논의와 검토 거쳐 디지털자산법 입법 추진방안...",
+        "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000894"
+      },
+      {
+        "cluster_size": 8,
+        "relevance_prob": 0.7592118889037212,
+        "relevance_score": 26,
+        "sector": "디지털자산",
+        "title": "업비트·빗썸, 비트코인 공개키 노출안된 새 콜드월렛 주소로 이전",
+        "url": "https://www.livebiz.today/news/articleView.html?idxno=207540"
+      },
+      {
+        "cluster_size": 88,
+        "relevance_prob": 0.9109076427506659,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "[증시 프리즘] AI 인프라 '돈맥경화'에 코스피 5.36% 급락…외국인 2.7조...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9485"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8509673933356955,
+        "relevance_score": 18,
+        "sector": "입법·정책",
+        "title": "전북경찰, 금감원 전북지원과 피싱피해 예방 합동점검",
+        "url": "https://n.news.naver.com/mnews/article/003/0014378042?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8692297539131544,
+        "relevance_score": 19,
+        "sector": "대부",
+        "title": "웰컴저축은행, 전 임직원 참여 소비자보호 실천 캠페인 실시",
+        "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212960"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.9014594719937414,
+        "relevance_score": 18,
+        "sector": "은행",
+        "title": "수협은행, 보이스피싱 추가 피해 3억원 막았다…금감원 우수사례 포상",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=330953"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8729656080150632,
+        "relevance_score": 25,
+        "sector": "거시·시장",
+        "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449282"
+      }
+    ],
+    "no_topic_count": 1,
+    "sector_counts": {
+      "거시·시장": 2,
+      "기타": 1,
+      "대부": 1,
+      "디지털자산": 2,
+      "상호금융": 1,
+      "은행": 1,
+      "입법·정책": 1,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 2,
+      "불법사금융·불법추심·보이스피싱": 3,
+      "소비자보호·민원·불완전판매": 1,
+      "업계동정·사회공헌": 2,
+      "일정·브리핑": 2,
+      "정책·제도개선": 1,
+      "증시·시장시황": 1,
+      "환율·외환": 1
+    }
+  }
+}

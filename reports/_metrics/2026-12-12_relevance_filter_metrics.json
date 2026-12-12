@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 4,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 48,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 4,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+  "candidate_hybrid_gray_keep_domain": 15,
+  "candidate_hybrid_gray_rule_drop": 90,
+  "candidate_hybrid_gray_rule_keep": 15,
+  "candidate_hybrid_keep_overseas_global_reference": 42,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 21,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 271,
+  "candidate_hybrid_model_drop": 30,
+  "candidate_hybrid_model_keep": 90,
+  "candidate_hybrid_model_keep_with_domain_anchor": 90,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 271,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-12",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 4,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 48,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 10,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 4,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 90,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 15,
+    "candidate_hybrid_keep_overseas_global_reference": 42,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 21,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 271,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 1,
+    "candidate_hybrid_model_drop_prob_le_threshold": 30,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 90
+  },
+  "dropped_count": 191,
+  "input_count": 631,
+  "kept_count": 440,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 631,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 34,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "청년·서민 벼랑 끝 내모는 불법금융광고",
+      "url": "https://www.fntimes.com/html/view.php?ud=2026121110401839379bdb80fab5_18"
+    },
+    {
+      "title": "대출 대신 장기채권 늘린 토스뱅크, 자산운용 전략 '부메랑' 될까",
+      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261171"
+    },
+    {
+      "title": "연임 성공한 김재관 KB국민카드 대표…내실 넘어 외형 성장 '과제'",
+      "url": "https://www.asiatime.co.kr/article/20261211500204"
+    },
+    {
+      "title": "조달금리 1%포인트 오른 해에...현대캐피탈, 사잇돌대출 가장 먼저 꺼냈...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=357209"
+    },
+    {
+      "title": "AI 투자 불안에 주식 팔고 채권 사고…국고채 3·10년물 금리차 2년 4개...",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889315&plink=ORI&cooper=NAVER"
+    },
+    {
+      "title": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261211142451008?input=1195m"
+    },
+    {
+      "title": "롯데손보, 후순위채 이어 4백억 신종자본증권도 조기상환 중단",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003220"
+    },
+    {
+      "title": "이문화 삼성화재 대표, 금리 100bp 변화 시 지급여력비율 변동 폭 10%p 이...",
+      "url": "https://www.fntimes.com/html/view.php?ud=202612101615214328ed56b8e1f8_18"
+    },
+    {
+      "title": "보험료 인상·보장 축소 내세워…연말 보험시장 ‘절판마케팅’ 한창",
+      "url": "https://www.kukinews.com/article/view/kuk202612110157?mtm_campaign=naver"
+    },
+    {
+      "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진",
+      "url": "http://www.seouleconews.com/news/articleView.html?idxno=95604"
+    }
+  ]
+}
