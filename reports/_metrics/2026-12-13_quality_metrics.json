@@ -1,0 +1,262 @@
+{
+  "clusters": {
+    "cluster_count": 99,
+    "cluster_size_max": 77,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 2,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 77,
+        "relevance_prob": 0.7355249625253512,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "샵풀무원 57만 명 정보 유출, 39만 명이 휴면 회원…공동현관 비밀번호...",
+        "url": "https://www.wikitree.co.kr/articles/1182732"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 272,
+    "displayed_articles": 74,
+    "final_tagged_representatives": 99,
+    "normalized_articles": 348,
+    "raw_items": 348,
+    "relevance_filtered_articles": 203,
+    "rule_filtered_articles": 269,
+    "tagged_before_cluster": 203
+  },
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:04:21.089371+09:00",
+  "publishers": {
+    "missing_publisher_count": 99,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 55,
+    "no_topic_ratio": 0.5556,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6820139361680604,
+        "relevance_score": 9,
+        "sector": "여전",
+        "title": "4대 금융지주 카드사 인선, 은행장 교체와 엇갈린 '쇄신의 폭'",
+        "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315240"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8444633384735336,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "안 쓰던 엄마 계정까지 털렸다…풀무원 57만명 정보 유출, 현관 비번도",
+        "url": "https://n.news.naver.com/mnews/article/022/0004182601?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.527016385664513,
+        "relevance_score": 6,
+        "sector": "여전",
+        "title": "[청년 머니센스] \"출국 전에 차단하세요\"...해외 원화결제 땐 3~8% 추가 ...",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231129"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7621812547643464,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "비트코인 시세·리플 반등에도 거래대금 급감…상승세 지속될까",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16299748"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6698328130396938,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[인사이트 뉴스] 3만달러 경고에도 비트코인 줍는 개미들…스트래티지...",
+        "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9508"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.5092657284187672,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+        "url": "https://n.news.naver.com/mnews/article/001/0016495647?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7264284140517793,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "비트코인 폭락에 저가매수?…'대량보유' 스트래티지 등에 자금유입",
+        "url": "https://n.news.naver.com/mnews/article/001/0016495642?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7953799356700134,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들",
+        "url": "https://n.news.naver.com/mnews/article/030/0003496209?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.875302901425247,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[이주의 상장코인] 사피엔·베로나·조·마인드네트워크·새턴",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002879"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.729627937526803,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "늦어지는 법인 코인 투자… 금융위 말 믿었던 기업들 줄폐업",
+        "url": "https://n.news.naver.com/mnews/article/366/0001211224?sid=101"
+      }
+    ],
+    "sector_counts": {
+      "감독·제재": 1,
+      "거시·시장": 10,
+      "기타": 35,
+      "대부": 6,
+      "디지털자산": 24,
+      "보험": 3,
+      "상호금융": 2,
+      "여전": 6,
+      "은행": 6,
+      "입법·정책": 1,
+      "자산운용·연기금": 2,
+      "저축은행": 1,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 4,
+      "감독·제재": 2,
+      "건전성·자본규제": 3,
+      "금리·수수료·최고금리": 14,
+      "기업금융·익스포저": 2,
+      "디지털자산": 12,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 5,
+      "상품·영업·예금금리": 2,
+      "서민금융·대환·채무조정": 1,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 1,
+      "증시·시장시황": 5,
+      "칼럼·오피니언": 1,
+      "해외·글로벌": 12,
+      "환율·외환": 1
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 13,
+        "relevance_prob": 0.8523843255653432,
+        "relevance_score": 30,
+        "sector": "거시·시장",
+        "title": "[N위크] 李대통령 페루行 K방산 들썩...국산 잠수함 첫 남미수출 눈앞",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209696"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8422880024083625,
+        "relevance_score": 20,
+        "sector": "대부",
+        "title": "'손목치기'부터 '뒤쿵 알바'까지…보험사기 절반은 車보험[영화in 보험산...",
+        "url": "https://n.news.naver.com/mnews/article/421/0009341290?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8847106480975963,
+        "relevance_score": 23,
+        "sector": "은행",
+        "title": "저축은행보다 이자 더 주는 시중은행 … 6개월만 맡겨도 연 4%",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150133.html"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7264679006987305,
+        "relevance_score": 19,
+        "sector": "대부",
+        "title": "불법사금융 4년 새 4배…국회서 '위장 수사 도입' 논의",
+        "url": "https://n.news.naver.com/mnews/article/055/0001410099?sid=100"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7772563027154762,
+        "relevance_score": 19,
+        "sector": "대부",
+        "title": "저신용자 대출한다더니 부동산PF 손 댄 대부업체…포용금융 '흔들'",
+        "url": "https://n.news.naver.com/mnews/article/008/0005454472?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8142745361148993,
+        "relevance_score": 19,
+        "sector": "기타",
+        "title": "ABL생명, 우리금융 편입 효과…후순위채 흥행에도 기본자본 과제",
+        "url": "https://sateconomy.co.kr/news/view/1065617548576186"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.5092657284187672,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+        "url": "https://n.news.naver.com/mnews/article/001/0016495647?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7224291627992218,
+        "relevance_score": 22,
+        "sector": "보험",
+        "title": "신용회복위원회-금융권, '사랑의 온기나눔' 활동 전개… '사람 살리는 금...",
+        "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46276"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8062802014742019,
+        "relevance_score": 19,
+        "sector": "입법·정책",
+        "title": "[주간브리핑] 헌정사 첫 대법원장 탄핵안 국회 통과…美 금리 인상·물가...",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=220111"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7342168459226849,
+        "relevance_score": 18,
+        "sector": "거시·시장",
+        "title": "‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002736185?sid=101"
+      }
+    ],
+    "no_topic_count": 1,
+    "sector_counts": {
+      "감독·제재": 1,
+      "거시·시장": 2,
+      "기타": 1,
+      "대부": 3,
+      "보험": 1,
+      "은행": 1,
+      "입법·정책": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "건전성·자본규제": 1,
+      "금리·수수료·최고금리": 4,
+      "기업금융·익스포저": 1,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 2,
+      "서민금융·대환·채무조정": 1,
+      "증시·시장시황": 1,
+      "해외·글로벌": 2
+    }
+  }
+}

@@ -1,822 +1,6 @@
 {
   "version": 1,
   "entries": {
-    "6e8f33e8a0c2c39b506b613882b3b551": {
-      "url": "https://n.news.naver.com/mnews/article/052/0002419227?sid=102",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청은 연 2만%의 이자로 돈을 빌려주고 협박을 일삼은 불법 사금융 일당 16명을 붙잡았다.",
-        "이들은 텔레그램을 통해 20만 원에서 500만 원을 빌려주고 법정 이율 상한선을 초과하는 이자를 받아냈다.",
-        "경찰은 일당 가운데 10명을 구속하고 불법 대부업에 사용된 계좌를 분석해 범죄 수익 환수에 나섰다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430676+09:00"
-    },
-    "5c629ddc52e95442845c2454a9d8670f": {
-      "url": "https://www.joongangenews.com/news/articleView.html?idxno=555407",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "OK금융그룹은 지주회사 사명에서 대부를 떼어내고 OK홀딩스로 변경하는 안건을 의결했다.",
-        "가교손해보험사인 예별손해보험 인수 본계약을 체결하며 보험업 진출을 눈앞에 두고 있다.",
-        "풍부한 자금을 바탕으로 증권업과 저축은행 등 추가 인수합병 가능성이 제기되고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430679+09:00"
-    },
-    "3f2d329b81b344a662d88979713ab511": {
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=881505",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청 광역범죄수사대는 연 이자율 2만%의 조건으로 불법 대출을 제공한 조직원 16명을 체포했다.",
-        "이들은 대출 상담 데이터베이스를 불법 이용하여 76억 원 규모의 대출을 진행하고 허위 사실을 유포했다.",
-        "경찰은 10명을 구속하고 압수물 확보와 함께 범죄 수익 환수를 위한 수사를 지속하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430682+09:00"
-    },
-    "65937ff10ad14e5b75e5c24b41e4a42c": {
-      "url": "https://www.newsgn.com/news/articleView.html?idxno=579326",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰은 텔레그램 등으로 불법 획득한 DB를 활용해 연 이자 2만%의 고금리 대출을 한 불법 사금융 조직을 검거했다.",
-        "이들은 상환을 못 할 경우 허위 사실을 유포하거나 보이스피싱 피해금을 언급하며 악질적인 추심을 했다.",
-        "경찰은 총책 등 피의자들을 검거하고 범죄수익 환수를 위한 몰수 추징 보전 수사와 피해자 회복 지원을 진행 중이다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430684+09:00"
-    },
-    "f7548ed23221b3aeba0da7f3b5287b64": {
-      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1552885",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청 광역범죄수사대는 최고 연 2만%의 고금리로 불법 대부를 한 조직원 16명을 검거했다.",
-        "이들은 텔레그램을 통해 확보한 대출 상담 정보를 이용해 2000여 명에게 돈을 빌려주고 부당이득을 챙겼다.",
-        "경찰은 이들 중 10명을 구속 송치하고 범죄수익 환수를 위한 몰수·추징보전 수사를 이어가고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430688+09:00"
-    },
-    "f74718a0a4af3090b0911a0c73765d97": {
-      "url": "https://n.news.naver.com/mnews/article/449/0000364154?sid=102",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청은 최고 연 2%의 이자를 요구하고 채무자와 지인까지 협박한 불법 사금융 조직을 적발했다.",
-        "경찰은 대부업법 위반 혐의로 조직원 30대 A 씨 등 16명을 붙잡아 이 중 10명을 구속했다.",
-        "이들이 불법으로 대출한 금액은 76억 원이며 피해자 332명이 파악되었다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430691+09:00"
-    },
-    "2a1d8b8c4dc12424571fb0d1212d269a": {
-      "url": "https://n.news.naver.com/mnews/article/658/0000158533?sid=102",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청 광역범죄수사대는 연 이자율 최대 2만%의 불법 대부업을 벌인 조직원 16명을 송치했다.",
-        "이들은 텔레그램 등에서 획득한 대출 상담 DB를 이용해 돈을 빌려주고 제때 갚지 못하면 허위 사실을 유포했다.",
-        "경찰은 범죄 수익 환수를 위해 몰수·추징 보전을 신청하는 한편 구속된 8명을 추가 송치할 계획이다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430693+09:00"
-    },
-    "5435544a2ba235386ba076e2d7b9859a": {
-      "url": "https://n.news.naver.com/mnews/article/052/0002419010?sid=102",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청은 연 최고 2만%의 이율로 불법 사금융을 일삼은 혐의로 16명을 공소청에 넘겼다.",
-        "이들은 채무자들에게 돈을 빌려주며 법정 이율 20%를 초과하는 이자를 적용해 25억 원을 챙겼다.",
-        "경찰은 피해자들이 돈을 갚지 못하면 불법 추심을 한 혐의를 조사하며 추가 피해자를 확인하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430696+09:00"
-    },
-    "cf365e35fc4e71a1bbc3f7fa517d4f6d": {
-      "url": "https://n.news.naver.com/mnews/article/021/0002825439?sid=102",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "광주경찰청 광역범죄수사대는 법정 최고금리를 초과하는 이자를 받아 챙긴 불법 사채업자 2명을 구속했다.",
-        "피해자인 50대 자영업자는 수개월 동안 고액의 이자를 갚고 괴롭힘에 시달리다 지난 4월 숨졌다.",
-        "경찰은 유서를 토대로 수사에 착수해 불법 대부업체 관계자 총 20명의 혐의를 확인해 입건했다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430698+09:00"
-    },
-    "4319b443a625f047dbc3ec94dbefcfe1": {
-      "url": "https://bizhankook.com/articles/ok-financial-chairman-office-move.html",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "최윤 OK금융그룹 회장의 개인 회사인 씨앤피컴퍼니가 최근 본점 주소를 서울시 중구 빌딩 내 사무실로 변경했다.",
-        "씨앤피컴퍼니는 유가증권 투자를 영위하는 금융사로 최 회장의 개인 자산을 관리하는 것으로 알려졌다.",
-        "OK금융이 예별손해보험 인수 계약을 체결하고 지주사 사명에서 대부를 떼어내는 등 종합금융그룹 도약을 추진하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:23.430701+09:00"
-    },
-    "322ffffe1eaa6f070841ba2386d2f175": {
-      "url": "https://n.news.naver.com/mnews/article/003/0014256926?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "캠코와 주금공, 신보를 대상으로 한 국정감사에서 정책금융의 실효성과 사후관리 문제가 쟁점으로 떠올랐다.",
-        "캠코의 DIP금융 연체원금과 주금공의 청년미래보금자리론 실효성 및 지방 우대금리 0.4퍼센트포인트 적용 계획이 다뤄졌다.",
-        "금융공공기관들은 지원 대상 심사와 사후관리 체계를 개선하고, 연대보증 의무를 추가로 검토하겠다고 밝혔다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052679+09:00"
-    },
-    "f4f57d74159ca530af5359bd5cb07a7b": {
-      "url": "https://n.news.naver.com/mnews/article/081/0003689212?sid=102",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경남경찰청 광역범죄수사대는 서민들을 상대로 고금리 불법 대출과 협박을 일삼은 조직을 검거했다.",
-        "총책 A씨 등 16명을 검거하고 10명을 구속했으며 1년 8개월간 76억원을 대출하고 부당이자 25억원을 챙겼다.",
-        "경찰은 범죄수익 추적과 몰수추징보전을 진행하고 피해자들에게 채무조정 등을 지원할 방침이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052697+09:00"
-    },
-    "1662ec708dddd49bfe555f9bfd85c385": {
-      "url": "https://www.ilovepc.co.kr/news/articleView.html?idxno=60993",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "국정감사에서 캠코가 18년 전 폐지된 제3자 연대보증 채권의 소멸시효를 법원 제소로 연장해온 관행이 지적됐다.",
-        "조정훈 의원은 캠코가 국가기관으로서 연대보증 채권을 끝까지 추적하고 있다고 비판했다.",
-        "정정훈 캠코 사장은 지적에 공감하며 지난해 관련 제도를 전면 개편했다고 설명했다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052702+09:00"
-    },
-    "aae9367bd9c63bac37c5e6c9a62b7de0": {
-      "url": "https://n.news.naver.com/mnews/article/366/0001198158?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "최근 해킹 사고로 개인정보가 유출된 은행들이 정신적 피해 등을 보상하기 위한 방안을 검토하고 있다.",
-        "금융사들은 보이스피싱 등 정보 유출에 따른 2차 피해를 전액 보상한다는 원칙을 세웠다.",
-        "금융 당국은 소비자경보 주의를 발령하고 이상금융거래탐지시스템 모니터링을 강화하기로 했다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052706+09:00"
-    },
-    "1158cad76d6cff3100bd961f2883f70c": {
-      "url": "http://www.weeklytoday.com/news/articleView.html?idxno=798141",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "신한은행과 하나금융, 새마을금고재단이 각각 신진작가 전시와 중장년 취업박람회, 아동 영양꾸러미 지원에 나섰다.",
-        "하나금융은 인천 송도컨벤시아에서 지역 강소기업 20곳이 참여한 채용박람회를 개최했다.",
-        "새마을금고재단은 전국 아동 3100명에게 지역 농산물 9종으로 구성된 영양꾸러미를 전달할 예정이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052710+09:00"
-    },
-    "c8e6f92fd85a6d8f856ead1a20b401ca": {
-      "url": "https://n.news.naver.com/mnews/article/666/0000127632?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경기지역 농협은행의 농지담보대출 연체액이 3년 만에 4배 이상 폭증하며 농가 경제에 경고등이 켜졌다.",
-        "경기도내 농지담보대출 연체 잔액은 2021년 33억4천200만원에서 2024년 143억5천900만원으로 증가했다.",
-        "담보 농지의 경매 신청 대출금액도 2년 만에 9.7배 증가하여 농업 기반이 흔들릴 우려가 제기된다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052717+09:00"
-    },
-    "30893110c1a97b98b171ae4d3f97ec8f": {
-      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1019487",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경북신용보증재단은 경북도 및 5개 시중은행과 소상공인 경영안정을 위한 업무협약을 체결했다.",
-        "경북도는 2030년까지 융자지원 규모를 3,000억 원으로 확대하고 이차보전 사업비를 증액하기로 했다.",
-        "이번 협약은 소상공인의 금융 접근성을 높이고 대출 이자 부담을 경감하는 버팀목이 될 전망이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052721+09:00"
-    },
-    "ca84aefec9c4f4f3639ee807889d5d05": {
-      "url": "https://www.news2day.co.kr/article/20261015500075",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "IBK기업은행의 중소기업대출 중 1년 이상 연체된 금액이 5600억원을 넘어섰다.",
-        "올해 7월 말 기준 1년 이상 연체 금액은 2022년말 대비 약 6배 증가한 5678억원을 기록했다.",
-        "중소기업의 장기 부실화에 대응해 채무조정과 맞춤형 관리 체계를 강화해야 한다는 지적이 나온다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052725+09:00"
-    },
-    "10db9ce70dc3955fd4d6b9993c2a2986": {
-      "url": "https://it.chosun.com/news/articleView.html?idxno=2023092172088",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "최근 금융권 해킹 사고가 잇따르면서 보안업계의 컨설팅 수요가 빠르게 늘고 있다.",
-        "주요 은행들이 내년 정보보호 예산 확대를 추진하면서 보안업계의 매출 증가가 기대된다.",
-        "KB국민은행은 내년 보안 예산을 1000억원 이상으로 늘릴 계획이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052729+09:00"
-    },
-    "8228e7e379bd5755ac0c99a5207664aa": {
-      "url": "https://n.news.naver.com/mnews/article/025/0003558287?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지난달 전 금융권 가계대출 잔액이 전월 말보다 2조2000억원 감소하며 9개월 만에 순감했다.",
-        "개인 주식 투자가 감소하고 주택담보대출 수요가 주춤하면서 대출 증가세가 한풀 꺾였다.",
-        "반면 9월 신규취급액 기준 코픽스는 3.43%로 오르며 변동형 주담대 금리 상승 압력으로 작용하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052733+09:00"
-    },
-    "b341d32b323e07db9b2b43d8994c5bc6": {
-      "url": "https://www.ekn.kr/web/view.php?key=20261015022406831",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "한국수출입은행은 HJ중공업의 컨테이너선 수출에 총 1억3467만 달러 규모의 선박금융을 제공한다.",
-        "NH농협은행은 미국 텍사스주 천연가스 파이프라인 건설 사업에 6000만 달러 대출을 실행했다.",
-        "뱅크샐러드는 금융 AI 에이전트의 거래 안정성과 오류를 제어하는 기술을 개발하고 특허를 출원했다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052736+09:00"
-    },
-    "950e5dcbd64175b4f540aa1191ac9616": {
-      "url": "http://www.00news.co.kr/news/articleView.html?idxno=107184",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지난 9월 신규취급액 기준 코픽스가 전월보다 0.25%포인트 오른 연 3.43%를 기록했다.",
-        "이는 2022년 11월 이후 3년 10개월 만에 가장 큰 상승폭이다.",
-        "주요 시중은행의 주택담보대출 변동금리 상단이 연 6%대를 넘어설 전망이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052740+09:00"
-    },
-    "98731ae4ddadd731d5a1ae4643be4a9b": {
-      "url": "https://www.ajunews.com/view/20261015151618512",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "시중은행의 정기예금 금리가 상승하면서 인터넷은행 및 저축은행과의 금리 격차가 좁혀지고 있다.",
-        "신한은행은 최고 연 4.0퍼센트 금리를 제공하는 정기예금 상품을 한정 판매하고 있다.",
-        "저축은행은 추가 예금금리 인상에 신중한 모습을 보이고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052744+09:00"
-    },
-    "1537bfa4f057fa730cb652ad9f5a63d9": {
-      "url": "https://n.news.naver.com/mnews/article/009/0005749102?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지난 9월 신규 취급액 기준 코픽스가 전월 대비 0.25%포인트 급등한 연 3.43%로 집계됐다.",
-        "이는 3년 10개월 만에 최대 상승폭으로 은행권 자금조달 비용이 높아진 결과다.",
-        "변동형 주담대 금리 상단이 높아지면서 고정형 주담대를 선택하는 차주 비중이 늘고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052748+09:00"
-    },
-    "db470d4125a0a3039799e7c8708c93e5": {
-      "url": "https://news.mtn.co.kr/article/2026101513252932708",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지난달 전 금융권 가계대출이 전월 말보다 2조2000억원 줄어 9개월 만에 감소세로 돌아섰다.",
-        "주택담보대출 증가폭이 축소되고 신용대출을 포함한 기타대출이 5조5000억원 감소했다.",
-        "금융당국은 연말 대출절벽 우려가 제한적일 것으로 보면서도 가계부채 관리를 당부했다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052752+09:00"
-    },
-    "b74f1fb40dcbfe72d6536b439fd9aae5": {
-      "url": "http://www.popcornnews.net/news/articleView.html?idxno=136180",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "한국기업평판연구소의 10월 은행 브랜드 평판 조사에서 하나은행이 1위를 차지했다.",
-        "아이엠뱅크는 30% 이상 급등하며 단숨에 2위에 올랐고 신한은행이 3위를 기록했다.",
-        "디지털 실수요 이용 습관이 확산되면서 모바일 뱅킹 관련 지표가 상승세를 보였다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052756+09:00"
-    },
-    "9e413092aedac9db8585199bd76f4a66": {
-      "url": "https://n.news.naver.com/mnews/article/119/0003143375?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "주택담보대출 한도를 현행 6억원에서 4억원 수준으로 낮추어야 한다는 주장이 제기되었다.",
-        "시중은행들은 가계대출 총량 관리를 위해 모기지보험 가입 제한 등 대출 조이기를 이어가고 있다.",
-        "금융당국은 주담대 위험가중치 추가 상향을 검토하고 있어 실수요자들의 부담이 커지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052759+09:00"
-    },
-    "a9b62b818f25e6e91f419ee76920efcf": {
-      "url": "https://www.g-enews.com/view.php?ud=202610151437235439a6e8311f64_1",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지난달 전 금융권 가계대출이 전월보다 2조2000억 원 감소하며 9개월 만에 줄어들었다.",
-        "주택담보대출 증가 폭이 축소되고 신용대출이 3조 원 줄어든 영향을 받았다.",
-        "은행권 주택담보대출 잔액은 955조5000억 원으로 집계되었다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052764+09:00"
-    },
-    "0aa39cd5ac8450de5c5475d3dc304dfb": {
-      "url": "https://n.news.naver.com/mnews/article/003/0014256478?sid=104",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "중국의 9월 신규 위안화 대출이 1조800억 위안으로 급증하며 시장 예상을 웃돌았다.",
-        "중국 정부의 경기부양책과 정책성 금융 수단이 대출 증가에 영향을 미쳤다.",
-        "9월 사회융자총량 증가액도 전월보다 크게 늘어난 3조5500억 위안을 기록했다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052768+09:00"
-    },
-    "5167fe505cc37155a2d208d3f77cd0ed": {
-      "url": "https://www.m-i.kr/news/articleView.html?idxno=2006393",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "은행권의 가계대출 증가폭 둔화로 시중은행의 가계대출 취급 여력이 늘어날 전망이다.",
-        "일부 은행들은 모기지신용보험 및 모기지신용보증 가입을 재개하며 대출 문턱을 낮추었다.",
-        "다만 은행들은 규정 한도 초과를 우려해 가계대출 완화에 신중한 태도를 유지하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052772+09:00"
-    },
-    "90ed32f8878692002e13ee43b18674de": {
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4439406",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "금융권 가계대출이 주택 거래 감소와 추석 상여금 등의 요인으로 올해 들어 처음으로 감소했다.",
-        "금융당국은 연말 대출절벽 우려가 제한적이라고 판단하면서 집단대출 실수요자 관리를 당부했다.",
-        "신규 입주단지를 중심으로 실수요자들이 차질 없이 대출을 받을 수 있도록 점검할 방침이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052779+09:00"
-    },
-    "be98d05c858fbb31184331784d033aeb": {
-      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=707513",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "인터넷전문은행과 지방은행의 공동대출이 개인 신용대출을 넘어 기업금융으로 확대되고 있다.",
-        "금융위원회는 토스뱅크와 광주은행이 신청한 기업 공동대출 서비스를 혁신금융서비스로 지정했다.",
-        "금융당국은 규제 완화를 통해 지방은행과 인터넷은행의 협업을 제도적으로 뒷받침하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052783+09:00"
-    },
-    "6f00175bbaedd6861f427e768974a9bb": {
-      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=745858",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "국회 산업통상자원중소벤처기업위원회의 국정감사에서 소상공인시장진흥공단 이사장의 태도가 도마에 올랐다.",
-        "여야 의원들은 인태연 이사장의 부실한 업무 파악과 불성실한 수감 태도를 강하게 질타했다.",
-        "소진공은 홈플러스 회생절차로 위기에 빠진 입점업체들을 위해 대출금리 추가 인하를 검토 중이다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052786+09:00"
-    },
-    "624011d319e5575832d2281ff6c062c5": {
-      "url": "http://www.intn.co.kr/news/articleView.html?idxno=2054083",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "IBK기업은행의 중소기업대출 중 1년 이상 장기연체된 대출금이 5600억원을 넘어섰다.",
-        "올해 7월 기준 1년 이상 연체 기업 수는 2022년 대비 8배 이상 급증했다.",
-        "장기연체 차주의 증가로 인해 대손충당금 적립과 건전성 부담이 커지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:34.052790+09:00"
-    },
-    "5682133c399e5be51a7a12268c66de34": {
-      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=210953",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "카카오뱅크가 최근 3년여간 매각한 부실채권의 81% 이상을 민간 추심업체에 매각했다.",
-        "해당 기간 카카오뱅크가 매각한 부실채권은 총 3250억4900만원 규모로 집계됐다.",
-        "민간 매각 이후 장기추심과 신용 불이익 등 채무자 보호를 위한 관리 체계가 필요하다는 지적이 제기됐다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068003+09:00"
-    },
-    "52a1d27d422d6f3a263af38a68382943": {
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/10/15/2026101500240.html",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "IBK기업은행의 중소기업대출 연체액이 3년 반 만에 크게 불어났다.",
-        "올해 7월 말 기준 중소기업대출 연체액은 2조9590억원으로 2022년 말보다 4배 증가했다.",
-        "1년 이상 장기연체액과 해당 기업 수가 급증하면서 정책금융의 건전성 관리 부담이 커지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068018+09:00"
-    },
-    "f20b3aded69d147152dcc294549ee37d": {
-      "url": "http://www.press9.kr/news/articleView.html?idxno=84321",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "IBK기업은행의 중소기업대출 연체액이 3조원에 육박하는 것으로 나타났다.",
-        "올해 7월 말 기준 중소기업대출 연체액은 2조9590억원으로 2022년 말 대비 약 4배 늘었다.",
-        "1년 이상 연체 기업 수도 3년 7개월 만에 8배로 증가해 건전성 관리 부담이 커지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068022+09:00"
-    },
-    "b4e954db2937e06727a4d0037843e9fe": {
-      "url": "http://www.newsian.co.kr/news/articleView.html?idxno=97132",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "소상공인시장진흥공단이 홈플러스 피해 입점업체를 위한 정책자금의 대출금리를 추가로 낮추는 방안을 협의하고 있다.",
-        "조지연 의원은 500억원 규모의 긴급경영안정자금 중 9월 말까지의 집행률이 25%에 그쳤다고 지적했다.",
-        "중기부는 앞서 지난 7월 대출금리를 내렸으나 최근 예탁금리 상승으로 이자 부담이 다시 커진 상태다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068025+09:00"
-    },
-    "fb3cf1763786151d1320e6b25fcf41d9": {
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=856587",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "기업은행의 지난해 소상공인 대출 증가분 중 80% 이상이 부동산업에 집중된 것으로 나타났다.",
-        "지난해 말 소상공인 대출잔액은 106조3971억원으로 전년보다 4조4102억원 증가했다.",
-        "중소기업대출에서는 1년 이상 장기연체액이 3년 반 만에 6배로 불어나 건전성 관리 과제가 제기됐다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068064+09:00"
-    },
-    "67ba8e3b131aaa35d759aad2c453f90a": {
-      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=364676",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "IBK기업은행의 1년 이상 중소기업 대출 연체액이 4년 사이 약 6배 증가했다.",
-        "2022년 말 942억원이던 1년 이상 연체액은 2026년 7월 말 5678억원으로 늘었다.",
-        "정책금융기관으로서 일률적 지원에서 벗어나 회생 가능성을 가려내는 구조조정 맞춤 처방이 시급하다는 지적이다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068067+09:00"
-    },
-    "ed2ebb6e0e2177f15be19644330498b4": {
-      "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=81746",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "IBK기업은행의 중소기업 대출 중 1년 이상 연체된 금액이 5600억원을 넘어섰다.",
-        "올해 7월 말 기준 1년 이상 연체액은 5678억원으로 2022년 말보다 약 6배 늘었다.",
-        "장기연체액이 전체 연체액보다 빠르게 늘어나며 중소기업의 채무 상환 부담이 가중되고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068070+09:00"
-    },
-    "6a6d254384067fa7191ac72e02e5aaed": {
-      "url": "http://www.nongaek.com/news/articleView.html?idxno=97140",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "OK저축은행의 대출신청 웹페이지가 해킹 공격을 받아 고객 정보가 유출됐다.",
-        "외부 전문업체 조사 결과 대출신청서비스를 이용한 고객 250명의 이름과 연락처를 비롯해 계좌번호와 연소득 등이 유출됐다.",
-        "OK저축은행은 의심 IP와 접속경로를 즉시 차단하고 유출된 고객에게 개별 통지했다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068073+09:00"
-    },
-    "e17bda94484914159c9adabd76bfd4b9": {
-      "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=508818",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "우리금융저축은행의 상반기 총자산이 크게 늘었으나 순이익은 제자리걸음을 보였다.",
-        "올해 6월 말 총자산은 전년 동기보다 27.8% 증가했으나 순이익은 0.9% 늘어나는 데 그쳤다.",
-        "건설업 연체율이 29.94%까지 높아지면서 수익성과 건전성 관리 과제가 남았다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068076+09:00"
-    },
-    "74445abb846d39a350329802bbaf0d93": {
-      "url": "http://www.metroseoul.co.kr/article/20261015500345",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "애큐온캐피탈과 애큐온저축은행의 상반기 협업 금융 취급액이 2조원을 돌파했다.",
-        "올해 상반기 양사의 협업 금융 취급액은 2조2580억원으로 집계됐다.",
-        "기업금융과 투자금융에서의 가파른 성장세에 힘입어 양사는 자본적정성과 건전성 관리에도 주력하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068079+09:00"
-    },
-    "62fa28fdfe786540b59dc843a38979b3": {
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5072023",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "애큐온저축은행의 올 상반기 당기순이익이 전년 동기 대비 85% 가까이 감소했다.",
-        "올 상반기 순이익은 13억원으로 총여신과 이자수익이 모두 줄어들었다.",
-        "한화생명이 애큐온캐피탈 지분을 인수한 가운데 향후 한화금융 계열 편입이 돌파구가 될지 주목된다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068082+09:00"
-    },
-    "55eafeb3b85b5739f7dbed1ac63d0390": {
-      "url": "https://www.greened.kr/news/articleView.html?idxno=352117",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "금융권 연쇄 해킹으로 개인 고객 정보가 가장 많이 유출된 곳은 저축은행으로 나타났다.",
-        "확인된 유출 규모 가운데 예가람저축은행이 4만명으로 가장 많았고 웰컴저축은행 등이 뒤를 이었다.",
-        "금융당국이 제2금융권에 대한 현장점검에 착수한 반면 다가오는 국감 증언대에는 시중은행장 다섯 명만 채택됐다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068088+09:00"
-    },
-    "954c86733e074b16dfb740eba7a86e77": {
-      "url": "https://sateconomy.co.kr/news/view/1065573299889160",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "저축은행과 농협·신협 등 중소금융권의 금융사고 제보 포상금 한도가 최대 10억원으로 상향된다.",
-        "신고 대상이 퇴직자와 외부인까지 확대되고 익명 신고 및 변호사 대리 제보가 허용된다.",
-        "금감원은 중소금융권의 내부통제를 강화하기 위해 업권별로 순차적으로 이 제도를 시행할 예정이다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068091+09:00"
-    },
-    "b3bc07c6fcd4209aab81375c711de743": {
-      "url": "http://www.press9.kr/news/articleView.html?idxno=84330",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "신한은행과 부산은행 등 시중은행권에서 최고 연 4%대 정기예금 상품이 등장하고 있다.",
-        "신한은행의 슈퍼SOL 웰컴 정기예금과 부산은행의 더 특판 정기예금 등이 최고 연 4% 이상의 금리를 제공한다.",
-        "저축은행업계는 조달 비용 부담을 고려해 추가 금리 인상에 신중한 태도를 보이고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068094+09:00"
-    },
-    "0be05b497a21cab2d1c9da00489f9979": {
-      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=322450",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "국내 저축은행 인수합병 시장에서 대형사 쏠림 현상이 심화되고 있다.",
-        "보험사와 핀테크 기업들이 대형 저축은행 인수를 추진하며 활기를 띠고 있다.",
-        "부동산 PF 부실과 지역 경기 침체에 직면한 지방 및 중소형사들은 매각에 난항을 겪고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068097+09:00"
-    },
-    "3fbaab2878447c816fc0fa67131ef939": {
-      "url": "https://n.news.naver.com/mnews/article/666/0000127649?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "경기도 내 지역 농·축협 상호금융의 부실채권 매각 규모가 2년 사이에 8배 이상 폭증했다.",
-        "부실채권을 원금보다 낮게 헐값 매각하면서 경기도 상호금융의 매각 손실액도 대폭 증가했다.",
-        "대규모 손실은 조합의 당기순이익 감소와 조합원 배당 축소로 이어지는 악순환을 낳고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068099+09:00"
-    },
-    "a307fb337739238be54b4f3deb540547": {
-      "url": "https://sateconomy.co.kr/news/view/1065593527691261",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "새마을금고가 집단대출 영업을 재개했음에도 9월 가계대출 잔액은 오히려 감소했다.",
-        "전국 새마을금고의 9월 가계대출은 전월보다 3000억원 줄어들며 증가세가 꺾였다.",
-        "상반기 2조원이었던 누적 증가액에 비해 3분기 들어 대출잔액이 조정되는 흐름을 보였다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068102+09:00"
-    },
-    "93fa19b53015bf27eb81fcc08154065d": {
-      "url": "https://n.news.naver.com/mnews/article/011/0004671651?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "농협 상호금융이 부실채권을 매각하는 과정에서 부담하는 손실이 매년 커지고 있다.",
-        "올해 상반기 농협 상호금융의 부실채권 매각손실은 723억원으로 매각액 대비 손실 비율은 6.3%에 달했다.",
-        "고정이하여신 잔액과 연체율이 모두 상승하면서 조합의 건전성 관리 부담이 커지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068105+09:00"
-    },
-    "c518becde3b05a65af0c3058542af104": {
-      "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=448627",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "농·수협 상호금융의 전체 대출 중 80% 이상이 부동산 담보대출에 쏠려 있는 것으로 나타났다.",
-        "지난 8월 말 기준 전체 대출잔액 434조1177억원 중 부동산 담보대출은 363조2329억원을 차지했다.",
-        "전체 연체대출의 90% 이상이 부동산 담보대출에서 발생해 건전성 위기를 자초했다는 지적이 제기됐다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068108+09:00"
-    },
-    "88faf866916064f05df355d3a7d0d0ea": {
-      "url": "https://n.news.naver.com/mnews/article/001/0016378285?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지역 농축협의 대출 연체액이 21조원에 육박하고 적자를 기록한 조합도 5곳 중 1곳에 달했다.",
-        "올해 8월 말 기준 지역 농축협의 대출 연체액은 20조9584억원으로 집계됐다.",
-        "농지담보대출 부실채권 매각 손실도 증가하면서 지역조합의 건전성 관리 문제가 도마에 올랐다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068111+09:00"
-    },
-    "10a75aecbc18748f528e68b83d4b3aec": {
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=495706",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "저축은행과 카드·캐피탈 등 제2금융권의 가계대출이 한 달 동안 2조8000억원 감소했다.",
-        "저축은행 가계대출이 순감으로 전환됐고 보험사와 여전사 및 상호금융의 감소폭도 확대됐다.",
-        "반면 제2금융권 주택담보대출은 4000억원 늘어나며 전체 가계대출 흐름과 엇갈린 모습을 보였다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068113+09:00"
-    },
-    "5520e2e90c9f2bd67334f14bef8fe7f5": {
-      "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=319168",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "한국은행 기준금리 인상과 당국 규제 여파로 전 금융권 가계대출이 2조원 넘게 줄었다.",
-        "전 금융권 가계대출이 전월 대비 감소세를 기록한 것은 지난해 12월 이후 처음이다.",
-        "주식시장 위축으로 신용대출이 대폭 감소하고 주담대 증가폭이 둔화된 영향을 받았다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068116+09:00"
-    },
-    "aa7a03e9d2a9751f996f7126cb0a4af9": {
-      "url": "https://n.news.naver.com/mnews/article/008/0005426898?sid=105",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "총자산 711조원 규모의 농협이 빅데이터 구축에 나선 지 9년이 지났으나 통합 데이터 체계가 미비하다.",
-        "중앙회와 경제지주, 금융지주, 지역 농축협 등 조직별로 데이터가 나뉘어 관리되는 단절 현상이 심각하다.",
-        "이로 인해 농산물 수급과 가격 변동성을 미리 예측하고 대응하는 데 한계가 있다는 지적이 제기됐다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068119+09:00"
-    },
-    "5febefb855e439eef31e6763e4433998": {
-      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=856577",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "농협 금융창구에서 판매되는 장기보험의 고령층 가입 비중이 가파르게 높아졌다.",
-        "농협손해보험의 만기 10년 이상 장기보험에 가입한 80세 이상 고객은 3년 새 5배 넘게 늘었다.",
-        "지역 농·축협이 방카슈랑스 판매 규제 특례를 적용받는 가운데 고령자 보호 사각지대를 점검해야 한다는 지적이 나왔다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068122+09:00"
-    },
-    "82120c759a5a69c5eae6cf78d43d727c": {
-      "url": "https://www.smartbizn.com/news/articleView.html?idxno=156559",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "여신전문금융회사채 금리가 연초 대비 1%포인트 이상 상승하며 4% 중반을 기록하고 있다.",
-        "자금조달 비용 상승에 직면한 카드사들은 장기채 활용과 만기 분산으로 차환 위험을 관리하고 있다.",
-        "조달비용 증가와 본업 수익 제약이 겹치면서 하반기 카드사들의 실적 방어 부담이 커지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:44.068124+09:00"
-    },
-    "8468f21f56c047c912012b69ef40c2d4": {
-      "url": "https://n.news.naver.com/mnews/article/008/0005427167?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "지난달 전금융권 가계대출 잔액이 전월 대비 2조2000억원 줄어 올들어 첫 순감을 기록했다.",
-        "주택담보대출 증가폭이 둔화되고 신용대출을 포함한 기타대출이 5조5000억원 감소한 영향에 기인한다.",
-        "금융당국은 연말 대출절벽 우려가 제한적이라며 신축 입주단지 집단대출의 총량규제 예외적용을 당부했다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882773+09:00"
-    },
-    "c21911f0ed577903080bdc600630e3d1": {
-      "url": "https://n.news.naver.com/mnews/article/119/0003143376?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "올해 상반기 8개 전업 카드사의 연회비 수익이 8026억원을 기록하며 역대 최대치를 경신했다.",
-        "카드사들은 가맹점 수수료 인하에 대응해 프리미엄카드와 상업자표시신용카드 등 충성 고객 공략을 강화하고 있다.",
-        "폭넓은 혜택을 제공하던 기존 알짜카드는 단종되면서 고객별 소비 성향에 맞춘 상품 운영이 확산하고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882789+09:00"
-    },
-    "598935dce96555911738c714fc3e01bc": {
-      "url": "https://www.consumuch.com/news/articleView.html?idxno=79286",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "올해 상반기 8개 전업카드사의 금리인하요구권 수용률은 63.46%를 기록했다.",
-        "수용 건당 이자감면 추정액은 카드사별로 최소 9221원에서 최대 5만5469원까지 격차를 보였다.",
-        "여신금융협회는 수용률 외에도 인하금리와 이자감면액 등의 정보를 함께 비교할 것을 당부했다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882793+09:00"
-    },
-    "6dfd9e52a9403958ad8455e01c1ba57a": {
-      "url": "https://n.news.naver.com/mnews/article/293/0000091639?sid=101",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "하나카드의 올해 8월 누적 법인 신용판매 실적이 전년 동기 대비 14.6% 증가하며 업계 2위를 기록했다.",
-        "하나카드는 법인 신용판매 시장에서 업계 1위인 KB국민과의 격차를 좁히며 선두 경쟁에 뛰어들었다.",
-        "세금 납부 등 저마진 항목 대신 일반결제 비중을 높여 수익성을 강화하는 성장 경로를 택했다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882796+09:00"
-    },
-    "c271508c4b1f47fdffcd11097a2ca1fc": {
-      "url": "https://www.etoday.co.kr/news/view/2636195",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "카드사들의 신용카드사회공헌재단 출연금이 연 160억원대로 확대되었으나 실제 재단 사업비는 감소했다.",
-        "영세가맹점 단말기 지원사업이 종료된 이후 이를 대체할 대규모 후속 사업을 아직 찾지 못한 상태다.",
-        "재단은 확보한 재원을 실제 사회공헌 효과로 연결하기 위해 새로운 사업 모색에 나서고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882799+09:00"
-    },
-    "aacb745e9883092857281d285284f3ce": {
-      "url": "http://www.dailypop.kr/news/articleView.html?idxno=103383",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "중고거래 플랫폼들이 신용카드 결제 도입과 방문 수거 서비스를 확대하며 쇼핑몰 유사 형태로 진화하고 있다.",
-        "금융위원회는 네이버파이낸셜의 개인 간 중고거래 신용카드 안전결제 서비스를 혁신금융서비스로 신규 지정했다.",
-        "당근과 중고나라 등은 물품 수거부터 검수와 보관, 할인 프로모션까지 서비스 영역을 넓히고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882802+09:00"
-    },
-    "3f4e5751fec56cb0ff4aa158d4b8fa3b": {
-      "url": "https://lawtalknews.co.kr/article/PF2BZ2M1Q1X0",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "키오스크에 꽂혀 있던 타인의 카드로 착각해 물품을 결제한 사례가 발생해 경찰 조사가 진행 중이다.",
-        "고의성 여부가 쟁점이 되는 가운데 피해자가 사용 금액의 25배에 달하는 합의금을 요구하고 있다.",
-        "법률 전문가들은 실제 피해액을 기준으로 적정 금액을 협의하거나 공탁 제도를 검토하라고 조언했다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882804+09:00"
-    },
-    "62fdef66f192bfb1fa658afe85e59c6c": {
-      "url": "https://www.dailyt.co.kr/newsView/dlt202610150009",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "금융당국이 전 금융권 보안점검을 실시한 결과 16개 금융회사에서 침해사고와 약 10만건의 정보유출이 확인됐다.",
-        "주요 취약점으로는 최신 보안패치 미적용과 24시간 실시간 관제체계 미구축 등이 지적됐다.",
-        "금융당국은 대형 금융사부터 보안점검 주기를 확대하고 사고 방지 대책을 전면 추진하기로 했다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882807+09:00"
-    },
-    "fb8e0ddb49415b12845b02bc50a970bc": {
-      "url": "https://www.ajunews.com/view/20261015154357644",
-      "model": "gemini-3.5-flash-lite",
-      "prompt_version": 4,
-      "schema_version": 3,
-      "lines": [
-        "신한카드가 수익성 정체와 조달비용 부담에 대응해 올해 두 번째 희망퇴직을 실시한다.",
-        "이번 희망퇴직은 근속 15년 이상 정규직 직원을 대상으로 오는 21일까지 신청을 받는다.",
-        "고금리 장기화로 업계 전반의 긴축 경영과 인력구조 재정비 기조가 이어지고 있다."
-      ],
-      "created_at": "2026-10-16T09:15:55.882811+09:00"
-    },
     "73502b5d26ef028cb0becb5a68c68ef8": {
       "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202610151458528070762",
       "model": "gemini-3.5-flash-lite",
@@ -120000,6 +119184,822 @@
         "BGF리테일은 침해 경로를 차단하고 사과문을 통해 재발 방지 대책을 수립하겠다고 밝혔다."
       ],
       "created_at": "2026-12-12T09:06:41.144557+09:00"
+    },
+    "0f03fb13579bcffa3c49554843bdf165": {
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209696",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "이재명 대통령이 페루를 공식 방문해 방산협력을 논의할 예정이다.",
+        "HD현대중공업은 페루 해군조선소에서 2조원 규모의 잠수함 수주의향서 서명행사에 참여한다.",
+        "이번 방문을 통해 양국 간 교역과 투자 및 핵심광물 공급망 협력이 확대될 전망이다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094482+09:00"
+    },
+    "17609d3c7db1e4d527d82b7de7cf399e": {
+      "url": "https://n.news.naver.com/mnews/article/421/0009341290?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "올해 상반기 보험사기 적발액이 전년 동기보다 9.1% 증가했다.",
+        "자동차보험 사기 적발액은 2880억원으로 전체의 46.5%를 차지했다.",
+        "금융감독원은 민생금융범죄 예방과 적발에 기여한 유공자를 포상했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094498+09:00"
+    },
+    "b8b1705cb4249f33abc0f8860443b4d7": {
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150133.html",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "시중은행의 정기예금 금리가 상승하면서 우리은행이 연 4.0% 특판 상품을 출시했다.",
+        "6개월 만기 정기예금 금리는 일부 시중은행이 저축은행 평균을 웃돌았다.",
+        "은행권 수신 경쟁은 기준금리 인상과 연말 자금 확보 수요에 따라 본격화됐다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094503+09:00"
+    },
+    "c923285d1a64dbca6126f9f08081290c": {
+      "url": "https://n.news.naver.com/mnews/article/055/0001410099?sid=100",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "국회에서 불법사채 근절을 위한 토론회가 열려 위장수사 도입이 논의됐다.",
+        "경찰청에 따르면 불법사금융 발생 건수는 2021년 1362건에서 2025년 5519건으로 늘었다.",
+        "천준호 의원은 위장수사 도입 법안의 국회 통과와 후속 입법을 추진할 계획이다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094508+09:00"
+    },
+    "cb2ba63d56c36118cf91094d41658d25": {
+      "url": "https://n.news.naver.com/mnews/article/008/0005454472?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "대형 대부업체들이 부동산 프로젝트파이낸싱 투자 손실로 차입금 상환을 연체했다.",
+        "테크메이트대부와 유미캐피탈대부는 금융회사 차입금 중 약 4000억원을 연체하고 있다.",
+        "대부업권의 자금조달 차질로 저신용자의 불법사금융 유입 우려가 제기된다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094511+09:00"
+    },
+    "7d988879b420fb8268549dd513b9557e": {
+      "url": "https://sateconomy.co.kr/news/view/1065617548576186",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "ABL생명이 우리금융그룹 편입 이후 첫 공모 후순위채 수요예측에서 흥행을 기록했다.",
+        "이번 후순위채 수요예측에는 700억원 모집에 2000억원의 주문이 몰렸다.",
+        "우리금융지주는 내년 하반기 동양생명과 ABL생명을 통합해 생명보험사를 출범시킬 계획이다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094515+09:00"
+    },
+    "b79609c85fbc504a68343fd661183cc2": {
+      "url": "https://n.news.naver.com/mnews/article/001/0016495647?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "차기 농협금융지주 회장 최종 후보군에 금융감독원 현직 임원이 포함됐다.",
+        "이찬우 현 회장과 이세훈 수석부원장이 후보군에 이름을 올렸다.",
+        "농협금융은 이달 하순 후보군 심사를 거쳐 내달 중순 차기 회장을 최종 결정한다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094519+09:00"
+    },
+    "c1d35511c57f602b16998fd8be5df93a": {
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46276",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "신용회복위원회와 11개 금융기관이 취약계층을 위한 사회공헌 활동을 펼쳤다.",
+        "임직원 150여 명은 서울 서대문구 개미마을에서 연탄과 난방유를 직접 배달했다.",
+        "신복위는 지난 7년간 총 10억2000만원 상당의 지원을 전국 취약계층에 전달했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094526+09:00"
+    },
+    "32dfe779e6d8a217de202f4b5208732a": {
+      "url": "https://n.news.naver.com/mnews/article/016/0002736185?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "베냐민 네타냐후 이스라엘 총리가 장기 집권 끝에 실각했다.",
+        "이스라엘 의회는 가디 아이젠코트 야샤르당 대표가 이끄는 새 연립정부 구성안을 가결했다.",
+        "중동 정세 안도감에 따라 11일 국제유가는 하락세를 나타냈다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094530+09:00"
+    },
+    "7893bd178e9e18350b48b6870b5989a8": {
+      "url": "https://n.news.naver.com/mnews/article/586/0000144225?sid=102",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "대전에서 30대 여성을 살해한 혐의를 받는 피의자가 경찰에 구속됐다.",
+        "피의자 지성오는 2000만원의 채무 압박 속에서 범행 대상을 물색했다.",
+        "경찰은 피의자의 사전 검색 기록 등을 토대로 계획범죄로 판단했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094533+09:00"
+    },
+    "a7d05487df8c356e38e0ba6543ce9bd9": {
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093984",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "상품권 거래로 위장해 고금리 불법 대부를 일삼은 미등록 대부업자가 구속됐다.",
+        "피의자 A씨는 피해자 20명을 상대로 최고 연 4866%의 이자를 챙겼다.",
+        "상주경찰서는 계좌 추적을 통해 범행을 규명하고 피의자를 검거했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094536+09:00"
+    },
+    "6becc24b491ebd0a134165eadd5ef6c8": {
+      "url": "https://www.bzeronews.com/news/articleView.html?idxno=826688",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "청주의 한 소상공인이 보이스피싱으로 입은 피해액 중 상당액을 보험금으로 보전받았다.",
+        "충북도와 충북기업진흥원은 소상공인 상생보험 지원사업을 시행하고 있다.",
+        "사이버금융범죄안심보험은 도내 사업장을 둔 소상공인에게 자동으로 가입된다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094540+09:00"
+    },
+    "34fcd364d009063e6dc4c2034774b297": {
+      "url": "https://n.news.naver.com/mnews/article/009/0005776905?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "올해 들어 5대 시중은행의 신용대출이 5년 만에 가장 큰 폭으로 증가했다.",
+        "5대 은행의 신용대출 잔액은 109조6865억원으로 지난해말보다 4조7180억원 늘었다.",
+        "늘어난 신용대출의 대부분은 마이너스통장 수요로 나타났다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094543+09:00"
+    },
+    "88a033974f661ddd1af907df4b71fa62": {
+      "url": "http://www.segyebiz.com/newsView/20261212504634?OutUrl=naver",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "정부의 2차 공공기관 지방 이전 계획 발표가 임박했다.",
+        "금융감독원과 국책은행은 서울에 잔류할 가능성이 높은 것으로 전해졌다.",
+        "최종 이전안은 이르면 이달 중순 이후 공개될 것으로 전망된다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094546+09:00"
+    },
+    "e42b997c1530884fa0beb9a6ac920658": {
+      "url": "http://www.segyebiz.com/newsView/20261212502964?OutUrl=naver",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "우리은행이 연말까지 가계대출 중도상환수수료를 전액 면제하기로 했다.",
+        "주택담보대출과 전세자금대출 금리는 최대 0.36%포인트 낮아진다.",
+        "이번 조치는 금리 상승기 차주들의 이자 부담을 완화하기 위한 목적이다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094549+09:00"
+    },
+    "3e615677e8703362c7a2204203a41f69": {
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513466",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "올해 1~11월 은행권 기업대출 증가액이 100조원에 육박했다.",
+        "대기업대출 증가액은 51조2000억원으로 지난해 동기의 2.3배에 달했다.",
+        "시장금리 상승으로 회사채 발행 부담이 커지면서 은행대출 활용이 확대됐다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094553+09:00"
+    },
+    "da8bed8fd9c05e0942d67eeba83baaa0": {
+      "url": "https://www.g-enews.com/view.php?ud=202612120915275987fda4f5ab74_1",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "브라질 의회가 내년 정부 수입을 늘리는 재정 조율 법안을 처리했다.",
+        "이 법안에는 은행권 합산 소득세율을 5%포인트 높이는 내용이 포함됐다.",
+        "대출 부실에 따른 세제 조정이 맞물리면서 은행별 자본 여력에 영향이 예상된다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094555+09:00"
+    },
+    "5b0177696f22c78213bda7ea119a9c11": {
+      "url": "https://www.fntimes.com/html/view.php?ud=2026121222562585537c96e79780_18",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "저축은행 24개월 정기적금 중 최고 금리는 연 5.80%로 나타났다.",
+        "저축은행중앙회 소비자포털에 따르면 엠에스저축은행의 아이사랑 정기적금이 가장 높은 금리를 제공한다.",
+        "청주저축은행의 단비 정기적금은 연 5.00%의 금리를 기록했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094558+09:00"
+    },
+    "2e54a2ed13d2768429817c8e09493df6": {
+      "url": "https://www.asiatime.co.kr/article/20261208500422",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "금융당국이 상호금융정책협의회를 개최해 적기시정조치 기준 개선을 논의한다.",
+        "이번 협의회에서는 업권별로 제각각인 적기시정조치 규제를 일치시키는 방안이 다뤄진다.",
+        "상호금융권의 부동산 기업대출 연체율이 상승하면서 건전성 관리 기준이 강화될 전망이다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094561+09:00"
+    },
+    "7ca503f612912bc4b8b1eae7b88e9860": {
+      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315240",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "4대 금융지주가 은행장 인사에서는 쇄신에 나섰지만 카드사 CEO는 대부분 재신임했다.",
+        "신한과 KB금융은 은행장 교체에도 카드사 경영진을 유임시켰다.",
+        "우리금융은 외부 출신 대표를 재신임하며 카드사업 성장 전략을 이어가기로 했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094565+09:00"
+    },
+    "83acf47889be1b77720194560269179e": {
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=231129",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "올해 3분기 국내 거주자의 카드 해외 사용액이 분기 기준 역대 최대를 기록했다.",
+        "해외원화결제를 이용할 경우 현지통화 결제보다 3~8%의 추가 수수료가 발생한다.",
+        "금융당국과 카드업계는 출국 전 해외원화결제 차단 서비스 신청을 당부했다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094567+09:00"
+    },
+    "5ed8efd7c8c9ff224dc5b8274f0936be": {
+      "url": "https://www.news2day.co.kr/article/20261210500287",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "금융당국이 내년 상반기 신용카드 가맹점수수료의 적격비용 재산정을 점검할 예정이다.",
+        "여신전문금융회사채 금리가 상승하면서 카드사의 자금 조달 부담이 커지고 있다.",
+        "카드업계는 수수료율 인하와 조달비용 증가로 수익성 저하 우려를 제기하고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094570+09:00"
+    },
+    "9ef2915866a7086688a83ae8935f007f": {
+      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434773",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "카드사들이 연말을 맞아 무이자 할부 기간을 단축하고 혜택을 축소하고 있다.",
+        "주요 카드사들은 대부분 최대 무이자 할부 기간을 3~4개월로 줄였다.",
+        "여전채 금리 상승과 가맹점 수수료 수입 감소로 카드사들이 수익성 방어에 나섰다."
+      ],
+      "created_at": "2026-12-13T09:04:00.094573+09:00"
+    },
+    "00f5941c0de889b2b27260bba0b16574": {
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110932",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "롯데손해보험이 재무건전성 부담을 이유로 오는 17일 도래하는 400억원 규모의 신종자본증권 조기상환권을 행사하지 않기로 했다.",
+        "롯데손보의 올해 3분기 말 지급여력비율은 152.49%로 전분기 대비 하락했고 3분기 누적 당기순손실은 1121억원을 기록했다.",
+        "자본성증권의 조기상환 미행사는 향후 자금조달 여건에 부정적인 영향을 미쳐 투자자들이 추가 위험 프리미엄을 요구할 수 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933087+09:00"
+    },
+    "14126f4875548a5f080db8369748630f": {
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131606",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "한국투자금융지주가 BNP파리바카디프생명 인수를 위한 주식매매계약을 체결하며 첫 보험사 자회사 편입을 추진하고 있다.",
+        "이번 인수 대상은 지분 100%이며 거래 규모는 약 850억원으로, 카디프생명의 3분기 말 킥스비율은 196.5%다.",
+        "한투는 대규모 자본 투입 부담이 큰 KDB생명 대신 재무건전성이 양호한 카디프생명을 통해 보험업 진출을 이뤄냈다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933100+09:00"
+    },
+    "ca9fdcfd5827d7a0d9574c3c06790668": {
+      "url": "https://n.news.naver.com/mnews/article/001/0016495349?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "디지털자산기본법 제도화를 앞두고 핀테크와 은행, 증권사 등 전통 금융회사들이 가상자산 시장 진출을 본격적으로 준비하고 있다.",
+        "오픈에셋과 KG파이낸셜은 가상자산사업자 신규 신고서를 제출하고 금융당국의 심사를 받고 있는 것으로 파악됐다.",
+        "기존 금융회사들은 스테이블코인 결제 및 가상자산 보관·중개 등 다양한 사업 모델을 검토하며 법 시행에 대비하고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933104+09:00"
+    },
+    "5228b442636aa23fdb6bdfac1fe53689": {
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003212",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "내년 2월 토큰증권 제도 시행을 앞두고 금융투자업계가 조각투자를 넘어 전통 금융상품으로 시장 선점 경쟁을 확대하고 있다.",
+        "한화투자증권은 아랍에미리트 핀스트리트 및 시큐리타이즈와 3자 업무협약을 체결하고 토큰화 투자상품 출시에 나섰다.",
+        "한국투자증권과 NH투자증권 등 주요 증권사들도 사모 MMF와 사모사채 등 허용 대상 전 유형에서 토큰 발행을 추진한다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933107+09:00"
+    },
+    "c761f413ac43631f45935cfe2260ce5f": {
+      "url": "https://n.news.naver.com/mnews/article/079/0004219588?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "최근 금융권 해킹 사태 중 전자금융업체와 온투업체에서 관리자 계정 탈취를 통해 회사 자금이 무단 이체되는 금전 피해가 발생했다.",
+        "총 35개 전금업자와 5개 온투업자에서 침해사고가 신고되었으며 이 중 8건의 사고로 약 60억원의 자금이 무단 이체됐다.",
+        "금융당국은 관리자 계정 이중인증 의무화와 오픈뱅킹 정산계좌 제한 등 전용 보안 가이드라인을 적용해 차단막을 치기로 했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933110+09:00"
+    },
+    "f2e9d288828342334d0216139c4b7838": {
+      "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206882",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "위믹스 상장폐지 및 재상장 사태를 계기로 가상자산거래소의 독점적 권한을 분리해야 한다는 목소리가 커지고 있다.",
+        "금융위원회가 공개한 디지털자산기본법 정부안에는 거래소가 상장과 매매 중개를 모두 맡는 구조를 개선하는 내용이 담겼다.",
+        "정부안에 포함된 거래소 대주주 지분 20% 제한 조치를 두고는 공공성 확보와 재산권 침해 우려 사이에서 의견이 엇갈리고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933113+09:00"
+    },
+    "bd9624362c749a6032aa735a43e97cdf": {
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9508",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "비트코인 가격이 3만달러 초반까지 하락할 수 있다는 경고에도 국내 투자자들이 관련 종목과 레버리지 ETF를 집중 매수했다.",
+        "한국예탁결제원에 따르면 국내 투자자들은 마이크로스트래티지를 8거래일 연속 순매수하고 2배 레버리지 ETF에도 자금을 투입했다.",
+        "AI와 양자컴퓨터의 보안 위협 우려로 비트코인 가격이 급락하자 단기 반등을 노린 저가매수세와 추가 하락 경계감이 엇갈리고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933116+09:00"
+    },
+    "d7532036b461e0e5037412deb5d7649e": {
+      "url": "https://n.news.naver.com/mnews/article/001/0016495642?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "보안 위협 우려로 비트코인 가격이 폭락한 시기에 국내 투자자들이 관련 종목과 레버리지 상장지수펀드를 대거 매수한 것으로 집계됐다.",
+        "국내 투자자들은 비트코인 대량 보유업체인 마이크로스트래티지를 8거래일 연속 순매수하고 2배 레버리지 ETF 등에 자금을 투입했다.",
+        "전문가들은 최근의 매수세가 장기 가치 판단보다는 단기 가격 방향성에 대한 기대와 저가매수 심리가 반영된 결과라고 분석했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933119+09:00"
+    },
+    "fd794d958fddcc5d50b849cebe74928e": {
+      "url": "https://n.news.naver.com/mnews/article/005/0001890827?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "인공지능과 양자컴퓨터의 발전으로 기존 암호 체계가 무력화될 수 있다는 우려가 제기되면서 이달 초 비트코인 가격이 급락했다.",
+        "미국 국가안보국이 양자내성암호 도입을 권고한 가운데 블랙록과 코인베이스 등 9개사가 비트코인 보안 컨소시엄에 참여했다.",
+        "컨소시엄은 양자 공격에 대응할 전자서명 개발비를 지원하고 거래소 접속 보안뿐만 아니라 지갑의 공개키 노출 점검을 추진하고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933122+09:00"
+    },
+    "b466a13324a9ba039c17d5e7ebd408e3": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851485",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "레브다오가 레이브 코인의 커뮤니티와 생태계 등 4개 부문에 배정한 물량을 12일부터 36개월에 걸쳐 순차적으로 풀기 시작했다.",
+        "이번 해제 일정에 포함된 항목은 커뮤니티와 생태계 미해제분 및 재단과 초기 후원자 물량으로 총 공급량의 56.97%에 해당한다.",
+        "반면 개발팀과 공동 개발자 몫으로 배정된 전체 공급량의 20%는 잠금 기간이 1년 연장되어 2027년 12월에 해제가 시작된다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933125+09:00"
+    },
+    "5555f75e181da106d519406fb1c29113": {
+      "url": "https://www.theguru.co.kr/news/article.html?no=110981",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "비피엠지의 미국 자회사 아라코어가 튀르키예·중동 기반의 디지털 금융 인프라 기업 루딕과 실물자산 토큰화 협약을 체결했다.",
+        "양사는 실물자산 토큰화와 디지털자산 수탁 및 기관용 결제·정산 인프라 간 연계 방안을 검토하기로 했다.",
+        "또한 원스토어는 싱가포르 DCS와 협력해 글로벌 앱마켓에 테더 및 USDC 등 스테이블코인 결제 시스템을 도입했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933127+09:00"
+    },
+    "0c9a08b3160c9219bd99fbb1b9f7340d": {
+      "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35559",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "참여연대와 경제정의실천시민연합이 각종 의혹이 해소되지 않은 한준호 행정안전부 장관 후보자의 자진 사퇴를 촉구했다.",
+        "두 시민단체는 후보자의 학력 및 경력 허위 기재 논란과 언론 보도 무마 청탁 의혹 등을 강하게 비판했다.",
+        "아울러 현역 국회의원 출신 장관 후보자들의 잇따른 논란에 대해 최종적인 인사검증 실패의 책임은 대통령에게 있다고 지적했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933130+09:00"
+    },
+    "00ed9f1f342610791f656b7b644b9c55": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851469",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 쿠코인이 12일 프리딕트의 토큰인 PREDICT를 즉시 교환 서비스인 컨버트에 추가했다.",
+        "이번 즉시 교환 서비스는 별도의 거래 수수료 없이 견적을 확정하는 방식으로 진행되며 입출금 네트워크는 BNB 스마트체인을 지원한다.",
+        "쿠코인은 현물시장 거래 지원과 함께 무기한 계약의 정규 계약 전환 일정도 함께 공지했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933132+09:00"
+    },
+    "3bc17146bbcab5d600bbd622cd46be4d": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851468",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 비트겟이 12일 아스터의 BNB 스마트체인 네트워크 출금을 일시 중단한다고 공지했다.",
+        "이번 출금 중단은 해당 네트워크의 지갑 점검을 위한 조치로 입금과 현물 주문은 계속 유지된다.",
+        "비트겟은 점검이 완료되는 대로 아스터의 외부 출금 기능을 재개할 예정이며 구체적인 시점은 추후 공지할 계획이다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933137+09:00"
+    },
+    "6d2be28ebf1033c7ce8486c0f4b39251": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851467",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 비트겟이 베스티스와 뉴퍼시픽메탈스 주식 연계 토큰 2종을 현물 복제 매매에 추가했다.",
+        "새로 추가된 종목의 거래쌍은 각각 rVSTS/USDT와 rNEWP/USDT로 테더 기반 거래를 지원한다.",
+        "복제 매매는 다른 거래자의 주문에 맞춰 이용자의 계정에 자동으로 현물 주문을 실행해 주는 기능이다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933142+09:00"
+    },
+    "e79b743f3edcd66545942941f5c8ea26": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851466",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 게이트가 스페이스X 연계 상품인 SPCX의 다섯 번째 주식 전환 일정을 공지했다.",
+        "이번에 전환되는 물량은 최초 배정량의 24%에 해당하는 4만 680 SPCX로 전환 비율은 1대 1이다.",
+        "게이트는 전환 처리가 완료된 물량에 해당하는 주식을 이용자의 주식 계좌로 입고할 예정이라고 밝혔다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933144+09:00"
+    },
+    "eee48b1d3a0717344584c4290a46b7c4": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851452",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 MEXC가 비트웨이의 테더 결제 무기한 선물 펀딩비 정산 간격을 1시간으로 변경했다.",
+        "이번 조치는 만기가 없는 선물 가격과 현물 가격의 격차를 줄이기 위한 것으로 12일 오후 5시 7분부터 적용됐다.",
+        "비트겟 역시 같은 날 비트웨이 선물 정산 간격을 4시간에서 1시간으로 단축 운영하기로 했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933147+09:00"
+    },
+    "0def670dfbebb66f8cc8015eef6f8821": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851453",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 비트겟이 12일 현물 카피트레이딩 대상에 rHLIT와 rMBX를 추가했다.",
+        "새로 포함된 거래쌍은 테더로 가격이 표시되는 rHLIT/USDT와 rMBX/USDT이다.",
+        "카피트레이딩은 등록된 거래자의 현물 주문을 다른 이용자가 설정에 따라 자동으로 따라갈 수 있는 기능이다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933150+09:00"
+    },
+    "5cee8f9295b1d23b93d36475002bc748": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851439",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 쿠코인이 12일 퓨저니스트의 테더 현물 거래를 중단하고 상장폐지 절차에 착수했다.",
+        "쿠코인은 보안 사고 발생 전 체인 기록을 바탕으로 적격 잔고를 새 토큰으로 1대 1 교체하기로 했다.",
+        "교체 작업이 마무리되면 기존 토큰과 새 토큰 모두 출금만 허용될 예정이며 최종 상장폐지 시점은 추후 공지된다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933153+09:00"
+    },
+    "bd06b85e1bb1ffe7feed5527386953e4": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851438",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 쿠코인이 메타플랫폼스 주식 연계 토큰인 METAX와 METAON의 현물 계정 잔고 조정을 진행한다.",
+        "기초 주식의 기업 조치에 따른 배수를 반영하기 위해 METAON은 오는 14일 오전 9시 22분부터 거래가 정지된다.",
+        "잔고 변경 작업이 마무리되면 쿠코인은 14일 오후 5시부터 METAON의 현물 거래와 입출금을 재개할 예정이다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933156+09:00"
+    },
+    "a941816288fadbcce2fecad7ef5f13df": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851425",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 비트겟이 보안장비 기업 내프코 시큐리티 주식 연계 토큰 rNSSC를 현물 카피트레이딩에 추가했다.",
+        "비트겟은 12일 테더로 거래되는 rNSSC/USDT 거래쌍에 주문 복제 기능을 적용했다고 공지했다.",
+        "이 기능은 이용자가 지정한 거래자의 매매에 맞춰 계정 설정에 따라 자동으로 주문을 실행하는 서비스다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933159+09:00"
+    },
+    "3a746ab5143259ff4ddf394f2637e7c4": {
+      "url": "https://n.news.naver.com/mnews/article/052/0002445781?sid=104",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "미국 대체투자 자산운용사 스카이브리지캐피털이 과거 가격 패턴을 근거로 비트코인이 3만 달러 초반까지 하락할 수 있다고 전망했다.",
+        "비트코인은 지난해 최고점 대비 절반 이하로 하락했으며 최근 바이낸스 해킹과 AI 및 양자컴퓨터의 보안 위협이 악재로 작용했다.",
+        "다만 운용사 측은 이번 하락세가 공포와 불확실성에 따른 단기적 현상이라며 장기적인 회복 가능성에는 낙관적인 입장을 유지했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933161+09:00"
+    },
+    "453b5668e01350936ae1f225081b670f": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851390",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 게이트가 미국 상장 주식에 연동되는 테더 결제 무기한 선물 9종의 배당 정산 일정을 공개했다.",
+        "이번 정산은 14일부터 18일까지 매일 오후 5시에 순매수 및 순매도 포지션을 기준으로 진행된다.",
+        "게이트는 달러 기준 배당액을 테더로 환산하며 선물 보유자에게 기초 주식의 주주 권리가 직접 부여되지는 않는다고 설명했다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933163+09:00"
+    },
+    "6d3c6a6211f439778f064fd625985652": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851367",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 크라켄이 오는 14일 오후 7시부터 한 시간 동안 주문 접수 시스템 점검을 실시한다.",
+        "이번 점검은 웹사이트와 앱, 현물 웹소켓 및 REST 연결 서비스를 대상으로 진행된다.",
+        "점검 시간 동안 새 주문 제출이나 기존 주문 변경 요청의 처리가 지연되거나 일부 거절될 가능성이 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933166+09:00"
+    },
+    "2e3aca2fe88371646d87b8f62153171c": {
+      "url": "https://www.jemin.com/news/articleView.html?idxno=851362",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "가상자산 거래소 MEXC가 해시플로우와 토코크립토의 현물 거래를 12일 밤에 종료할 예정이라고 공지했다.",
+        "거래 종료와 함께 두 토큰의 입금과 간편 교환 서비스 지원도 함께 제한될 예정이다.",
+        "출금 기능은 원칙적으로 거래 종료 후 30일 동안 유지되며 네트워크 상황에 따라 테더로의 정산이 진행될 수 있다."
+      ],
+      "created_at": "2026-12-13T09:04:11.933168+09:00"
+    },
+    "d8a259b51e89db7b507446da5e274877": {
+      "url": "https://n.news.naver.com/mnews/article/018/0006424321?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "경찰이 코인 다단계 사기 혐의로 수사의뢰된 A 디지털자산거래소 사건을 증거 불충분으로 불송치했다.",
+        "A 거래소는 무허가 업체로 스테이킹을 통한 576% 수익과 다단계 모집을 내세워 투자금을 끌어모았다.",
+        "금융당국은 디지털자산기본법이 통과되면 비상장 코인 투자사기를 직접 처벌할 수 있을 것으로 보고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975199+09:00"
+    },
+    "d1b8fa8dd05314570348d0600215a704": {
+      "url": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250031.html",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "최승호 뉴스타파 PD가 한준호 행정안전부 장관 후보자의 보도 무마 청탁 부인 주장을 정면으로 반박했다.",
+        "최 PD는 한 후보자가 김병기 전 원내대표의 부탁으로 취재 자제를 요청하며 보도 타격을 언급했다고 밝혔다.",
+        "일각에서는 경찰이 뇌물 혐의로 송치한 사건의 취재를 막으려 한 인물이 경찰을 지휘하는 자리에 적절한지 의문을 제기했다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975212+09:00"
+    },
+    "8ae7f3327a0c95b587415d419d6707f5": {
+      "url": "http://coinreaders.com/278162",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "빗썸이 암호 기술 변화에 대비해 오프라인 지갑에 보관 중인 비트코인을 새로운 주소로 이전한다.",
+        "이전 작업은 2027년 1월 말까지 여러 차례에 걸쳐 진행되며 이용자 계정 잔고와 입금 주소는 유지된다.",
+        "작업 기간에도 비트코인 거래와 입출금은 정상적으로 이용할 수 있다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975216+09:00"
+    },
+    "4bbe4fba891455a14c2b7c92eb647924": {
+      "url": "https://n.news.naver.com/mnews/article/001/0016495154?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "고수익과 상장을 미끼로 비상장 코인을 판매하고 다단계로 투자자를 모은 업체들이 잇따라 불송치 처분을 받았다.",
+        "A 거래소는 가상자산사업자 신고 없이 무허가로 코인을 팔며 지인 초대 수당을 지급하는 방식을 사용했다.",
+        "디지털자산기본법이 시행되면 백서 제출 의무와 허위 기재 처벌을 통해 비상장 코인 사기를 규제할 수 있게 된다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975219+09:00"
+    },
+    "fed35e61019cb03c8c35b91e7ee4caa7": {
+      "url": "https://www.theguru.co.kr/news/article.html?no=110854",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "대출 금리 상승과 매수 심리 위축으로 인해 12월 전국 아파트 분양전망지수가 전월보다 하락했다.",
+        "10월 예금은행의 주택담보대출 가중평균금리는 4.98%로 14년 7개월 만에 최고치를 기록했다.",
+        "청약 수요 둔화 우려로 건설사들이 분양가 인상과 공급 확대에 신중해지면서 분양 시장 침체가 우려된다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975222+09:00"
+    },
+    "3622d90e1095177e977cb138defa34e1": {
+      "url": "http://www.segyebiz.com/newsView/20261212504859?OutUrl=naver",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "다음주 원달러 환율은 연준의 추가 긴축 경계감과 수출기업의 달러 매도 물량이 맞서며 등락할 전망이다.",
+        "연준은 FOMC에서 기준금리를 0.25%포인트 인상하고 내년 중 추가 인상을 예고했다.",
+        "반도체 수출 호조에 따른 네고 물량이 환율 상단을 제한하는 요인으로 꼽힌다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975226+09:00"
+    },
+    "c3c19f4e410d9fa03041a6878c7db1ea": {
+      "url": "https://n.news.naver.com/mnews/article/003/0014379610?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "전쟁 종식 기대감에 유가가 하락하면서 미국 증시에서 반도체주가 큰 폭으로 반등했다.",
+        "미국 연방준비제도는 연방공개시장위원회 정례회의에서 기준금리를 0.25%포인트 인상했다.",
+        "전문가는 금리 인하 기대와 추가 긴축 우려가 맞서는 가운데 네오클라우드 등 신생 기업은 타격을 입을 수 있다고 진단했다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975228+09:00"
+    },
+    "20282c3177c858c939efd0ff6c907bb0": {
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893340",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "미국 증시가 하루 23시간 거래 체제에 돌입한 가운데 야간거래 개장 첫 주에 53조원 이상의 거래대금이 발생했다.",
+        "거래는 반도체 관련 종목과 레버리지 및 인버스 상장지수펀드에 집중되는 모습을 보였다.",
+        "기관투자자들은 아직 관망세를 유지하고 있으나 향후 돌발 변수에 따라 참여가 확대될 수 있다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975231+09:00"
+    },
+    "30c19d687636f6bc15aecee61fb3e5f2": {
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97416",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "미국 뉴욕증시는 국제유가 급락과 인공지능 관련주 반등에 힘입어 혼조세로 마감했다.",
+        "나스닥종합지수는 기술주 매도세 진정과 국채금리 하락으로 상승세를 기록했다.",
+        "연준의 금리 인상과 물가 상승 부담이 이어지면서 주요 지수는 주간 기준으로 하락세를 벗어나지 못했다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975234+09:00"
+    },
+    "d64c2b26771e6a67c8647e9aada04eb4": {
+      "url": "http://coinreaders.com/278295",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "연방준비제도의 금리 인상과 양자컴퓨터발 보안 우려가 겹치면서 코인베이스 주가가 하락했다.",
+        "비트코인 개발자들은 양자 내성 서명 제안 초안을 마련할 계획이나 업그레이드 적용에는 시간이 소요될 전망이다.",
+        "코인베이스 주가는 52주 저점권에 인접해 있어 95달러 지지선 방어 여부가 단기 분수령이 되고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975237+09:00"
+    },
+    "2f0506262b92b5575dcb32728b2a177a": {
+      "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173983",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "미국 나스닥 지수의 반등과 투자심리 회복에 힘입어 가상자산 시장에서 비트코인과 알트코인이 소폭 상승했다.",
+        "비트코인 주요 개발자들은 2027년 1월 말까지 양자내성암호 체계 도입을 위한 업그레이드안을 제시할 예정이다.",
+        "전문가들은 해킹 위험 대응과 현물 ETF 매수세의 지속 여부가 향후 가격 흐름의 관건이라고 분석했다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975239+09:00"
+    },
+    "33f87c3631cb438c4e56cd40e492ebf4": {
+      "url": "https://n.news.naver.com/mnews/article/022/0004182601?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "풀무원의 공식 온라인몰에서 외부 불법 접근으로 인해 고객 약 57만명의 개인정보가 유출됐다.",
+        "이번 유출 항목에는 이름과 연락처뿐만 아니라 공동현관 비밀번호까지 포함되어 주거 보안 우려가 커지고 있다.",
+        "유출 대상의 다수는 오랜 기간 쇼핑몰을 이용하지 않은 휴면 회원인 것으로 확인됐다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975242+09:00"
+    },
+    "42f50ec5b36a0cc6a960aeafe50b4457": {
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002879",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "12월 둘째 주 국내 가상자산 거래소에는 AI와 블록체인 인프라 등의 분야를 다루는 프로젝트 5종이 신규 상장됐다.",
+        "업비트에는 사피엔, 베로나, 조가 상장되었으며 빗썸에는 마인드네트워크와 새턴이 거래를 시작했다.",
+        "신규 상장된 자산들은 데이터 검증, 탈중앙화 거래, 실물자산 토큰화 등 다양한 기능을 제공한다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975245+09:00"
+    },
+    "5d876bafa476eb487cceec5d5941f922": {
+      "url": "https://n.news.naver.com/mnews/article/366/0001211236?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "서울 강남권 초고가 아파트가 법원 경매에서 최근 실거래가보다 수억원 낮은 값에 낙찰됐다.",
+        "시가 25억원을 초과하는 주택의 대출 한도가 묶이고 기준금리가 인상되면서 입찰 경쟁이 크게 약화됐다.",
+        "전문가들은 고점에 매겨진 감정가와 자금 조달 여건 악화가 맞물려 실거래가를 밑도는 낙찰 결과로 이어졌다고 분석했다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975248+09:00"
+    },
+    "4b0cbae336f68084db23655fedcca62c": {
+      "url": "https://n.news.naver.com/mnews/article/374/0000549011?sid=101",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "우리투자증권을 비롯한 주요 증권사들이 개인용 인공지능 비서를 통한 고객센터 상담 요청을 제한하고 있다.",
+        "금융사는 AI 비서의 본인확인 한계와 개인정보 유출 및 보이스피싱 악용 우려에 난색을 표하고 있다.",
+        "정부와 유관기관도 AI 비서 민원 전화에 대응하기 위한 가이드라인 마련에 나서고 있다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975252+09:00"
+    },
+    "960167be65ed22ad3e784828c3f1e9b4": {
+      "url": "https://n.news.naver.com/mnews/article/001/0016495605?sid=100",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "식품의약품안전처가 운영하는 포털의 오픈API를 통해 불법 리베이트에 연루된 의료인 118명의 개인정보가 유출됐다.",
+        "정보 공개 과정에서 비식별 조치가 누락되면서 의료인의 실명과 상세 근무지 주소 등이 민간 플랫폼으로 흘러 들어갔다.",
+        "식약처는 노출된 정보를 삭제 조치했으나 이미 확산된 데이터의 전량 회수는 사실상 어려운 상황이다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975256+09:00"
+    },
+    "86a3454759ad63fd53a7c26466c7ddde": {
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210203",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "세종로컬푸드의 시스템을 위탁 운영하는 행복ICT가 해킹 피해를 입어 농가의 개인정보와 정산계좌가 유출됐다.",
+        "유출된 정보에는 농가 대표자 정보와 은행 계좌번호 및 사업자번호 등이 포함된 것으로 공식 확인됐다.",
+        "양측은 유출된 계좌 정보를 악용한 금융사기 피해를 방지하기 위해 농가에 주의를 당부했다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975259+09:00"
+    },
+    "db043fc8a667c1a49f0226f3258496bc": {
+      "url": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200550",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "식품의약품안전처가 공공데이터 오픈API를 통해 리베이트 연루 의사 등 최소 118건의 개인정보를 노출했다.",
+        "식약처는 사과문을 통해 관련 데이터의 비공개 조치와 2차 피해 예방 요령을 안내했다.",
+        "다만 구체적인 유출 경위와 책임 소재에 대한 설명이 빠져 있어 '책임 없는 사후 봉합'이라는 지적이 제기된다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975262+09:00"
+    },
+    "1666a5cb53b6a3f9624c1e10340268ea": {
+      "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452167",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "군산경찰서가 관내 주요 금융기관 지점장들과 간담회를 열고 지능화되는 피싱범죄 예방을 위한 협력을 강화했다.",
+        "창구 직원의 세심한 관찰을 통해 고액 인출 등 이상 징후를 조기에 포착하고 112에 신고하는 방안이 강조됐다.",
+        "경찰은 금융범죄예방관 제도를 중심으로 신고부터 출동까지 이어지는 원스톱 대응 체계를 구축할 방침이다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975265+09:00"
+    },
+    "b9fa5ce9650f46aca3adb6e8c70ffd73": {
+      "url": "https://www.econovill.com/news/articleView.html?idxno=760585",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": 4,
+      "schema_version": 3,
+      "lines": [
+        "풀무원의 공식 온라인몰에서 외부의 불법 시스템 접근으로 인해 약 57만명의 고객 개인정보가 유출됐다.",
+        "이번 사고로 아이디와 비밀번호뿐만 아니라 주소와 공동현관 비밀번호까지 유출된 것으로 확인됐다.",
+        "풀무원은 대표 명의의 사과문을 통해 재발 방지 대책을 마련하고 관계당국 조사에 협조하겠다고 밝혔다."
+      ],
+      "created_at": "2026-12-13T09:04:20.975268+09:00"
     }
   }
 }
