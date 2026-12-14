@@ -1,0 +1,94 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 1,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 20,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 1,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+  "candidate_hybrid_gray_keep_domain": 34,
+  "candidate_hybrid_gray_rule_drop": 93,
+  "candidate_hybrid_gray_rule_keep": 34,
+  "candidate_hybrid_keep_overseas_global_reference": 17,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 4,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 215,
+  "candidate_hybrid_model_drop": 17,
+  "candidate_hybrid_model_keep": 95,
+  "candidate_hybrid_model_keep_with_domain_anchor": 95,
+  "candidate_hybrid_negative_drop": 0,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 215,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-14",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 1,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 20,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 1,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 3,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 93,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 34,
+    "candidate_hybrid_keep_overseas_global_reference": 17,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 4,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 215,
+    "candidate_hybrid_model_drop_prob_le_threshold": 17,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 95
+  },
+  "dropped_count": 139,
+  "input_count": 504,
+  "kept_count": 365,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 504,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 14,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[Special] 2026 조세 분야 리그테이블",
+      "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97497"
+    },
+    {
+      "title": "[Who Is ?] 박재호 중소벤처기업진흥공단 사장",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454342"
+    },
+    {
+      "title": "등급사회 대한민국, 피지컬 AI로 기득권 재생산 구조 바꿔야",
+      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086734"
+    },
+    {
+      "title": "산림조합·강원대 업무협약",
+      "url": "https://www.kado.net/news/articleView.html?idxno=2091070"
+    },
+    {
+      "title": "‘겨울 장마’ 함안 곶감 피해 농가에 13억 긴급 지원",
+      "url": "https://www.khan.co.kr/article/202612131216001"
+    },
+    {
+      "title": "[포토뉴스]삼척동해태백산림조합·강원대 업무협약",
+      "url": "https://www.kwnews.co.kr/article/20261211500339"
+    },
+    {
+      "title": "더 서울의사포럼 \"관리급여는 보험사만 유리한 구조ㆍ수가협상은 강요...",
+      "url": "http://www.newsmp.com/news/articleView.html?idxno=259893"
+    },
+    {
+      "title": "50만원짜리 수술, 2천만원 ‘뻥튀기’…양심불량에 실손 줄줄 샌다",
+      "url": "https://www.mk.co.kr/article/12233086"
+    },
+    {
+      "title": "하지정맥류 치료 2천만원…줄줄 새는 실손",
+      "url": "https://www.mk.co.kr/article/12232989"
+    },
+    {
+      "title": "[르포]알리페이 대신 '네·카·삼성월렛' 썼더니 커피 5잔값 뽑았다",
+      "url": "https://news.bizwatch.co.kr/article/finance/2026/12/11/0012"
+    }
+  ]
+}

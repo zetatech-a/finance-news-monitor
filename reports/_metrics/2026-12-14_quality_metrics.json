@@ -1,0 +1,255 @@
+{
+  "clusters": {
+    "cluster_count": 202,
+    "cluster_size_max": 48,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 5,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 510,
+    "displayed_articles": 139,
+    "final_tagged_representatives": 202,
+    "normalized_articles": 644,
+    "raw_items": 644,
+    "relevance_filtered_articles": 365,
+    "rule_filtered_articles": 504,
+    "tagged_before_cluster": 365
+  },
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:08:20.560349+09:00",
+  "publishers": {
+    "missing_publisher_count": 202,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 82,
+    "no_topic_ratio": 0.4059,
+    "no_topic_samples": [
+      {
+        "cluster_size": 9,
+        "relevance_prob": 0.4960113144111643,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "\"재배송비 4000원 결제했더니 270만원 빠져나가\"…금감원 스미싱 경보 '...",
+        "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89243"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5234056656396441,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "전·현직 금감원 수석부원장의 경쟁…농협금융 회장의 자격은",
+        "url": "https://www.peoplewatch.co.kr/article/view/ppw202612140001"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7474684335675573,
+        "relevance_score": 5,
+        "sector": "기타",
+        "title": "[초점] 치솟는 금리에 꺾인 서울 집값···하락장 진입은 미지수",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=645378"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5693833466236672,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "국장급 5~7명 민간行 전망…금감원 연말 인사판 '들썩'",
+        "url": "https://n.news.naver.com/mnews/article/629/0000561211?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5758312019730338,
+        "relevance_score": 11,
+        "sector": "은행",
+        "title": "[김보형의 뷰파인더] 은행장 뽑았는데 지주회장만 보인다는 KB·신한·하...",
+        "url": "https://n.news.naver.com/mnews/article/050/0000114478?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.7895997277584555,
+        "relevance_score": 19,
+        "sector": "기타",
+        "title": "“주식 투자로 16억 자산가 됐는데”…두 달 만에 노후자금 날린 70세 남...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002736408?sid=104"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6970936470818307,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "콘플럭스·슈퍼폼·데이터네트워크 급등… 코인시장 뜨거워지네",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513657"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7430978037028985,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "\"급증하는 해킹, 방어를 넘어 잘 버티고 '회복'해야\"",
+        "url": "https://n.news.naver.com/mnews/article/018/0006424688?sid=105"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5999899044548634,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "신영부동산신탁, 책준사업장 준공에도 1500억 묶여 '발동동'",
+        "url": "https://dealsite.co.kr/articles/174472"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7246259029841695,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[인터뷰]세무시장 포화라는데…그들이 본 시장은 달랐다",
+        "url": "https://www.taxwatch.co.kr/article/tax/2026/12/03/0003/naver"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 3,
+      "감독·제재": 11,
+      "거시·시장": 17,
+      "기타": 73,
+      "대부": 7,
+      "디지털자산": 43,
+      "보험": 8,
+      "상호금융": 3,
+      "여전": 4,
+      "은행": 17,
+      "입법·정책": 6,
+      "자산운용·연기금": 6,
+      "저축은행": 2,
+      "핀테크·플랫폼": 2
+    },
+    "topic_counts": {
+      "가계대출·부채": 14,
+      "감독·제재": 2,
+      "건전성·자본규제": 4,
+      "규제·가계부채": 7,
+      "금리·수수료·최고금리": 24,
+      "기업금융·익스포저": 1,
+      "디지털자산": 40,
+      "물가·경기지표": 2,
+      "부동산·PF": 5,
+      "불법사금융·불법추심·보이스피싱": 15,
+      "사고·사기·횡령": 3,
+      "상품·영업·예금금리": 5,
+      "서민금융·대환·채무조정": 3,
+      "소비자보호·민원·불완전판매": 2,
+      "업계동정·사회공헌": 2,
+      "연체·부실": 3,
+      "일정·브리핑": 3,
+      "자금시장·유동성": 4,
+      "증시·시장시황": 7,
+      "칼럼·오피니언": 6,
+      "해외·글로벌": 16,
+      "환율·외환": 3
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 30,
+        "relevance_prob": 0.7219298797009515,
+        "relevance_score": 31,
+        "sector": "디지털자산",
+        "title": "FIU, KDAC 가상자산 장외거래 중개 승인…미신고 영업 단속 강화",
+        "url": "https://n.news.naver.com/mnews/article/123/0002396046?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8422351738483453,
+        "relevance_score": 26,
+        "sector": "은행",
+        "title": "엇갈리는 은행권 대면 전략…시중은행 창구 줄이고 인터넷은행은 대면...",
+        "url": "https://www.viva100.com/article/20261211500468"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8377588941066382,
+        "relevance_score": 20,
+        "sector": "대부",
+        "title": "[금융권 말말말] 이찬진 \"민생특사경 도입해 서민 약탈 금융범죄 단속\"",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094299"
+      },
+      {
+        "cluster_size": 48,
+        "relevance_prob": 0.8878687235438214,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "가계부채 비율 목표 조기 달성… 하지만 GDP 증가 80%가 반도체",
+        "url": "https://n.news.naver.com/mnews/article/366/0001211307?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9315663416043827,
+        "relevance_score": 26,
+        "sector": "거시·시장",
+        "title": "[데스크칼럼] “올해는 마음만 나누자”…성장률 3.9%의 그늘",
+        "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588033434455"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7747827363195348,
+        "relevance_score": 21,
+        "sector": "감독·제재",
+        "title": "계좌번호 유출, 신정법·개보법 '제각각'⋯금융권 '중첩규제' 혼선",
+        "url": "https://n.news.naver.com/mnews/article/031/0001083473?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8066356900569429,
+        "relevance_score": 17,
+        "sector": "감독·제재",
+        "title": "저금리 대출 미끼에 금감원·검찰 사칭까지…하루 새 5250만원 뜯었다[사...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005618491?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8389141164339861,
+        "relevance_score": 25,
+        "sector": "자산운용·연기금",
+        "title": "국내 코인시장 기관 투자 문턱 낮추려면⋯법인 거래ㆍ현물 ETF 정비",
+        "url": "https://www.etoday.co.kr/news/view/2659949"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7182834372825513,
+        "relevance_score": 20,
+        "sector": "대부",
+        "title": "임윤택 무안군의회 의장 ‘사람 살리는 금융 캠페인’ 참여",
+        "url": "https://gj.newdaily.co.kr/site/data/html/2026/12/12/2026121250025.html"
+      },
+      {
+        "cluster_size": 25,
+        "relevance_prob": 0.6400607379306896,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "농협금융 차기 회장 후보 3명 압축…금감원 인사 포함에 ‘이해충돌’ ...",
+        "url": "https://n.news.naver.com/mnews/article/119/0003165832?sid=101"
+      }
+    ],
+    "no_topic_count": 3,
+    "sector_counts": {
+      "감독·제재": 3,
+      "거시·시장": 2,
+      "대부": 2,
+      "디지털자산": 1,
+      "은행": 1,
+      "자산운용·연기금": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 2,
+      "규제·가계부채": 1,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 2,
+      "불법사금융·불법추심·보이스피싱": 2
+    }
+  }
+}
