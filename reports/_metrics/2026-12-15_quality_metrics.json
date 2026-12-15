@@ -1,0 +1,268 @@
+{
+  "clusters": {
+    "cluster_count": 388,
+    "cluster_size_max": 69,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 3,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 69,
+        "relevance_prob": 0.6716199410303865,
+        "relevance_score": 31,
+        "sector": "거시·시장",
+        "title": "[외환] 코스피 오르고 환율 내리고…4.30원↓",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449427"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1106,
+    "displayed_articles": 286,
+    "final_tagged_representatives": 388,
+    "normalized_articles": 1432,
+    "raw_items": 1432,
+    "relevance_filtered_articles": 602,
+    "rule_filtered_articles": 1076,
+    "tagged_before_cluster": 602
+  },
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T09:14:37.573220+09:00",
+  "publishers": {
+    "missing_publisher_count": 388,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 156,
+    "no_topic_ratio": 0.4021,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4848445585441538,
+        "relevance_score": 6,
+        "sector": "여전",
+        "title": "흥행 검증된 배민 PLCC... 우리카드, 생활 결제시장 공략",
+        "url": "http://www.lkp.news/news/articleView.html?idxno=87096"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7996529370072336,
+        "relevance_score": 22,
+        "sector": "감독·제재",
+        "title": "[이슈체크] 금감원 또 B등급…노조는 왜 금융위를 사용자로 봤나",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209754"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6687711959116619,
+        "relevance_score": 4,
+        "sector": "입법·정책",
+        "title": "BTQ, 양자내성 블록체인 외부검증 마쳐…내년 1분기 메인넷 출시",
+        "url": "https://n.news.naver.com/mnews/article/018/0006425397?sid=105"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.8169526111785744,
+        "relevance_score": 11,
+        "sector": "입법·정책",
+        "title": "금감원 '디지털금융보안국' 신설 추진…잇단 해킹 정면 대응",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093418"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5799177859179342,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "좋아하던 취미 멀리하고 화도 잦아진 부모님⋯치매 초기 신호일 수도",
+        "url": "https://n.news.naver.com/mnews/article/296/0000108599?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7136344505568946,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[아주경제 코이너스 브리핑] 美 긴축·AI 불안 겹악재에…비트코인 4만...",
+        "url": "https://www.ajunews.com/view/20261215075526673"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.72543687907363,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "과제 산적한 '노용우號' 디지털X…양자위협·수익관리 '고심'",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449550"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7141341873896794,
+        "relevance_score": 14,
+        "sector": "입법·정책",
+        "title": "금감원, 해킹 전담조직 신설 추진...보안 사각지대 해소",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894009"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5671610197958117,
+        "relevance_score": 8,
+        "sector": "자산운용·연기금",
+        "title": "650억 달러 안전판…연장할까 종료할까[국민연금 외환스와프 1년]①",
+        "url": "https://www.etoday.co.kr/news/view/2660215"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7652498504483027,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "집 주소에 공동현관 비번까지 '줄줄'…유통가 보안 '빨간불'",
+        "url": "https://www.cstimes.com/news/articleView.html?idxno=731868"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 5,
+      "감독·제재": 19,
+      "거시·시장": 28,
+      "기타": 112,
+      "대부": 8,
+      "디지털자산": 102,
+      "보험": 20,
+      "상호금융": 4,
+      "여전": 16,
+      "은행": 34,
+      "입법·정책": 23,
+      "자산운용·연기금": 9,
+      "저축은행": 6,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 13,
+      "감독·제재": 9,
+      "건전성·자본규제": 15,
+      "규제·가계부채": 5,
+      "금리·수수료·최고금리": 27,
+      "기업금융·익스포저": 6,
+      "디지털자산": 106,
+      "물가·경기지표": 1,
+      "부동산·PF": 7,
+      "불법사금융·불법추심·보이스피싱": 12,
+      "사고·사기·횡령": 13,
+      "상품·영업·예금금리": 11,
+      "서민금융·대환·채무조정": 3,
+      "소비자보호·민원·불완전판매": 5,
+      "업계동정·사회공헌": 1,
+      "연체·부실": 8,
+      "자금시장·유동성": 16,
+      "정책·제도개선": 3,
+      "증시·시장시황": 12,
+      "칼럼·오피니언": 12,
+      "해외·글로벌": 24,
+      "환율·외환": 8
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9183629758956227,
+        "relevance_score": 32,
+        "sector": "자산운용·연기금",
+        "title": "비트코인, 바닥 다지기 시작됐나…크립토닷컴, 온체인 지표 저점·ETF 유...",
+        "url": "https://www.tokenpost.kr/news/insights/454731"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.7887372164073145,
+        "relevance_score": 28,
+        "sector": "감독·제재",
+        "title": "금감원, 3년 연속 경영평가 B등급…'실세' 이찬진 체제에도 A등급 불발",
+        "url": "https://n.news.naver.com/mnews/article/277/0005856042?sid=101"
+      },
+      {
+        "cluster_size": 69,
+        "relevance_prob": 0.6716199410303865,
+        "relevance_score": 31,
+        "sector": "거시·시장",
+        "title": "[외환] 코스피 오르고 환율 내리고…4.30원↓",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449427"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.934408555476186,
+        "relevance_score": 26,
+        "sector": "디지털자산",
+        "title": "'디지털자산법'에 \"재산권 침해·혁신 저하\"…\"입법 지연 안돼\" 우려도",
+        "url": "https://n.news.naver.com/mnews/article/008/0005455053?sid=100"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8069978618773861,
+        "relevance_score": 22,
+        "sector": "보험",
+        "title": "보험사 지급여력비율 뒷걸음질…건전성 관리 온도차",
+        "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206903"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7320809015787509,
+        "relevance_score": 23,
+        "sector": "입법·정책",
+        "title": "이세훈 수석부원장, 산업금융 경험 '강점'···자본규제 완화·기간산업...",
+        "url": "https://www.fntimes.com/html/view.php?ud=202612141839109262b4a7c6999c_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8063520749919841,
+        "relevance_score": 22,
+        "sector": "감독·제재",
+        "title": "[론오딧 7Y] 한푼이 아까운데…대출금리 개선 얼마나",
+        "url": "https://www.the-today.com/news/articleView.html?idxno=95075"
+      },
+      {
+        "cluster_size": 16,
+        "relevance_prob": 0.8013958428634042,
+        "relevance_score": 21,
+        "sector": "감독·제재",
+        "title": "'부패한 이너서클' 질타했는데, 농협금융 회장 후보에 금감원 2인자 [사...",
+        "url": "https://n.news.naver.com/mnews/article/009/0005777690?sid=110"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6676398366135442,
+        "relevance_score": 22,
+        "sector": "상호금융",
+        "title": "상호금융, 취약계층 연체도 '정상' 인정…건전성 부담 던다",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449556"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8976794097186203,
+        "relevance_score": 25,
+        "sector": "디지털자산",
+        "title": "﻿네이버파이낸셜·두나무 주식교환 1년째 표류…투자자 회수 일정도 지...",
+        "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631391"
+      }
+    ],
+    "no_topic_count": 2,
+    "sector_counts": {
+      "감독·제재": 3,
+      "거시·시장": 1,
+      "디지털자산": 2,
+      "보험": 1,
+      "상호금융": 1,
+      "입법·정책": 1,
+      "자산운용·연기금": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "건전성·자본규제": 3,
+      "금리·수수료·최고금리": 1,
+      "디지털자산": 3,
+      "상품·영업·예금금리": 1,
+      "증시·시장시황": 1,
+      "해외·글로벌": 1,
+      "환율·외환": 1
+    }
+  }
+}

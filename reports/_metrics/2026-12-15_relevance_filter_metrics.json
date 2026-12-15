@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 4,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 61,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 12,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 4,
+  "candidate_hybrid_gray_keep_domain": 45,
+  "candidate_hybrid_gray_rule_drop": 297,
+  "candidate_hybrid_gray_rule_keep": 45,
+  "candidate_hybrid_keep_overseas_global_reference": 33,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 10,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 388,
+  "candidate_hybrid_model_drop": 74,
+  "candidate_hybrid_model_keep": 126,
+  "candidate_hybrid_model_keep_with_domain_anchor": 126,
+  "candidate_hybrid_negative_drop": 1,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 388,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-15",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 4,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 61,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 19,
+    "candidate_hybrid_drop_negative_signal": 1,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 12,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 4,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 297,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 45,
+    "candidate_hybrid_keep_overseas_global_reference": 33,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 10,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 388,
+    "candidate_hybrid_model_drop_prob_le_threshold": 74,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 126
+  },
+  "dropped_count": 474,
+  "input_count": 1076,
+  "kept_count": 602,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1076,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 120,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[Special] 2026 조세 분야 리그테이블",
+      "url": "http://www.legaltimes.co.kr/news/articleView.html?idxno=97497"
+    },
+    {
+      "title": "최대 실적 낸 농협금융, 연말 인사 '단임 관행' 깰까",
+      "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148313"
+    },
+    {
+      "title": "금융지주 카드 CEO 4인, 수익성 회복·건전성 관리 시험대",
+      "url": "http://www.srtimes.kr/news/articleView.html?idxno=220316"
+    },
+    {
+      "title": "양주시선관위, 전국동시조합장선거 입후보자 사직기한 안내",
+      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028243"
+    },
+    {
+      "title": "세종시 조치원읍, '나눔으로 하나되는 기부챌린지' 전개",
+      "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419441"
+    },
+    {
+      "title": "한은도 다시 산 금…1g 27만→15만원, 바닥은 어디",
+      "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103218"
+    },
+    {
+      "title": "연말 얇은 장세 가운데 코스피·외국인 주시…국고 10년 0.4bp↓",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449449"
+    },
+    {
+      "title": "ABL생명, 1000억 원 후순위채 확정…기본자본 해법은",
+      "url": "http://www.fins.co.kr/news/articleView.html?idxno=110964"
+    },
+    {
+      "title": "한국금융지주, 카디프생명 인수…중장기 WM 시너지",
+      "url": "https://www.consumuch.com/news/articleView.html?idxno=79821"
+    },
+    {
+      "title": "KB손보 새 수장 오병주…수익성 회복·글로벌 사업 확장 시험대",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893711"
+    }
+  ]
+}
