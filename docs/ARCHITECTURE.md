@@ -615,6 +615,13 @@ One guard test inspects the **uncommitted git diff** and fails while
 editing those intentionally, run with `ALLOW_DELIVERY_SCHEDULE_CHANGES=1`
 to skip it (it passes again after commit).
 
+Replay tests that read a historical commit carry `@pytest.mark.git_history(<sha>)`
+(`tests/conftest.py`). They are skipped only when the clone is shallow
+(`git rev-parse --is-shallow-repository` is `true`) and the commit object is
+missing; the skip reason says to run `git fetch --unshallow`. In a full-history
+clone they always run, and a missing commit fails the test. CI checks out with
+`fetch-depth: 0`, so CI always runs them. Check skips with `pytest -rs`.
+
 Additional quality checks: CI smoke test (`smoke.yml`), manual review of
 `reports/_candidates/*.csv` and `reports/_metrics/*.json`.
 

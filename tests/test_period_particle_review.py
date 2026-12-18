@@ -100,6 +100,7 @@ def test_named_companies_and_different_industries_stay_distinct(left: str, right
                                tagged(f'{right} 킥스비율 215.2% 자본여력 감소'))
 
 
+@pytest.mark.git_history(evaluation.BASE)
 def test_cli_base_compared_to_itself_is_identical(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     # Exercise actual main() preparation dispatch without retaining large CSVs.
     original_load = evaluation.replay.load_rows
