@@ -9,11 +9,14 @@ import shutil
 import subprocess
 import sys
 
+import pytest
+
 from scripts.evaluate_cluster_review import BASE
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
+@pytest.mark.git_history(BASE)
 def test_replay_runs_in_fresh_clone_without_unsquashed_pr_objects(tmp_path: Path) -> None:
     # Keep linked-worktree environment overrides out of the isolated repositories.
     env = {k: v for k, v in os.environ.items()

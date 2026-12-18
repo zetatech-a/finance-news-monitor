@@ -14,7 +14,7 @@ python -m pytest tests/ -q
 python -m src.run_daily --dry_run          # verify window calculation only
 ```
 
-- Some replay tests read historical commits. In a shallow clone run `git fetch --unshallow` (or a deep `--depth`) first, otherwise 4 replay tests fail for reasons unrelated to your change.
+- Some replay tests read historical commits (`@pytest.mark.git_history`, `tests/conftest.py`). In a shallow clone that lacks the commit they are skipped with a `git fetch --unshallow` hint; a full-history clone without the commit still fails. A PR that changes `src/pipeline/issue_cluster.py` or `text_matcher.py` must run `git fetch --unshallow` and the suite locally so the replay checks run (CI uses `fetch-depth: 0`).
 - A guard test fails while `.github/workflows/daily.yml` or `src/ml/` have uncommitted edits. When editing them intentionally, run with `ALLOW_DELIVERY_SCHEDULE_CHANGES=1`.
 - Tests must not touch the network (SMTP/HTTP are faked via monkeypatch).
 

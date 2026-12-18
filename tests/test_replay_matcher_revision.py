@@ -14,6 +14,7 @@ def row(title: str) -> dict:
             'keep': 1, 'score': 6, 'prob': .8}
 
 
+@pytest.mark.git_history(evaluation.BASE)
 def test_base_state_is_historical_and_restored() -> None:
     before = deepcopy((text_matcher._TERM_ALIASES, text_matcher._ALIAS_MATCH_MODES))
     config = evaluation.matcher_configuration(evaluation.BASE)
@@ -57,6 +58,7 @@ def test_revision_state_restores_after_exception(monkeypatch: pytest.MonkeyPatch
     assert (text_matcher._TERM_ALIASES, text_matcher._ALIAS_MATCH_MODES) == before
 
 
+@pytest.mark.git_history(evaluation.BASE)
 def test_base_vs_base_has_identical_tags_clusters_and_pairs() -> None:
     rows = [row('불법 대부 피해'), row('미등록 대부 영업'), row('대부업권 채권 매입')]
     a = evaluation.prepare(rows, revision=evaluation.BASE)
