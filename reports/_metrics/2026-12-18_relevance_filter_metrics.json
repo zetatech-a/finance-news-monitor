@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 12,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 41,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 6,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 8,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+  "candidate_hybrid_gray_keep_domain": 39,
+  "candidate_hybrid_gray_rule_drop": 152,
+  "candidate_hybrid_gray_rule_keep": 39,
+  "candidate_hybrid_keep_overseas_global_reference": 18,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 10,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 389,
+  "candidate_hybrid_model_drop": 47,
+  "candidate_hybrid_model_keep": 93,
+  "candidate_hybrid_model_keep_with_domain_anchor": 93,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 389,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-18",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 12,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 41,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 6,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 10,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 8,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 152,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 39,
+    "candidate_hybrid_keep_overseas_global_reference": 18,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 10,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 389,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 1,
+    "candidate_hybrid_model_drop_prob_le_threshold": 47,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 93
+  },
+  "dropped_count": 279,
+  "input_count": 829,
+  "kept_count": 550,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 829,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 61,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[재미로 보는 오늘의 운세] 12월 18일 (금요일) 67년생, 큰 것을 얻기에...",
+      "url": "https://www.segye.com/newsView/20261217516448?OutUrl=naver"
+    },
+    {
+      "title": "[지방은행, 어디로①] 수도권 진입했으나 마진 줄고 텃밭도 '흔들'",
+      "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261629"
+    },
+    {
+      "title": "골드만삭스 출신 'IB맨'의 안방 한 수…중고 그랜저 月 22만원",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2032345"
+    },
+    {
+      "title": "중소법인·자영업자 빚 상환능력 악화",
+      "url": "https://www.naeil.com/news/read/612789?ref=naver"
+    },
+    {
+      "title": "2026년 파라과이 투자환경 변화 및 2027년 투자진출 전망",
+      "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=100&CONTENTS_NO=1&bbsGbn=322&bbsSn=322&pNttSn=245632"
+    },
+    {
+      "title": "부실징후기업 308곳, 금융위기 이후 최다···부동산·대기업 부실 급증",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=646040"
+    },
+    {
+      "title": "“20일까지입니다”…‘조합장 선거’ 출마 공무원·조합 임직원 사직 ...",
+      "url": "https://www.nongmin.com/article/20261216500622"
+    },
+    {
+      "title": "전남광주 의원 6명, 민주당 '2026 국정감사 우수의원' 선정",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094728"
+    },
+    {
+      "title": "군산산림조합, 지역인재 육성에 장학금 2,000만 원 '쾌척'",
+      "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820152"
+    },
+    {
+      "title": "마통 금리 토스뱅크 7.53%·우리은행 5.45%··· 5000만원 이자 104만원 ...",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308398"
+    }
+  ]
+}
