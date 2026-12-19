@@ -1,0 +1,275 @@
+{
+  "clusters": {
+    "cluster_count": 234,
+    "cluster_size_max": 72,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 3,
+    "mega_cluster_count": 2,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 72,
+        "relevance_prob": 0.8267718417569628,
+        "relevance_score": 26,
+        "sector": "거시·시장",
+        "title": "이창용 전 한은 총재, 지방 이전에 우려…\"한은, 금융 중심지에 있어야...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751145"
+      },
+      {
+        "cluster_size": 59,
+        "relevance_prob": 0.9180737000630147,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "KT, 대구서 국가유공자 어르신 대상 보이스피싱 예방·AI 활용 교육",
+        "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256141"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 666,
+    "displayed_articles": 148,
+    "final_tagged_representatives": 234,
+    "normalized_articles": 822,
+    "raw_items": 822,
+    "relevance_filtered_articles": 441,
+    "rule_filtered_articles": 658,
+    "tagged_before_cluster": 441
+  },
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:07:32.945933+09:00",
+  "publishers": {
+    "missing_publisher_count": 234,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 127,
+    "no_topic_ratio": 0.5427,
+    "no_topic_samples": [
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8898579459506909,
+        "relevance_score": 19,
+        "sector": "은행",
+        "title": "줄줄이 뚫린 4대 시중은행···금융위, 5대 금융지주·은행 긴급 소집",
+        "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425894"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.700489251519938,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "\"대기업 공사 맡길게, 자재비 먼저\" 시공업자까지…더 과감해지는 '노쇼...",
+        "url": "https://n.news.naver.com/mnews/article/003/0014393656?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8084932957982573,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "양자컴퓨터 공포 속 일주일새 19% 오른 카이아…양자내성암호 선제 대응...",
+        "url": "https://n.news.naver.com/mnews/article/421/0009354065?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.554517919094945,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "반도체만 웃는 'K자 경제'…이자도 못 버는 기업이 절반[고금리 경고등...",
+        "url": "https://n.news.naver.com/mnews/article/421/0009354060?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7831854662894518,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "EDX 마켓츠·소파이, 기관 디지털 달러 손잡았다…이자 주는 토큰화 예...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853117"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6598929680341398,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "비앤비(BNB) 체인, 홍콩금거래소 실물 금 온체인 품는다…24시간 거래·...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853107"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6131647752608329,
+        "relevance_score": 19,
+        "sector": "기타",
+        "title": "[르포] 수출은 웃는데 골목은 운다…팔면 손해, 접으면 빚",
+        "url": "https://n.news.naver.com/mnews/article/262/0000019936?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5978332071244828,
+        "relevance_score": 12,
+        "sector": "입법·정책",
+        "title": "[2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8570692828078373,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "은행은 수탁, 수탁사는 OTC…‘나 홀로 규제’ 묶인 토종 거래소",
+        "url": "https://www.kukinews.com/article/view/kuk202612180143?mtm_campaign=naver"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6992532877007102,
+        "relevance_score": 5,
+        "sector": "디지털자산",
+        "title": "바이낸스 홍콩 주식 주문, 19일 오후 8시 50분부터 일시 중단",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853084"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 2,
+      "감독·제재": 4,
+      "거시·시장": 26,
+      "기타": 96,
+      "대부": 5,
+      "디지털자산": 34,
+      "보험": 1,
+      "상호금융": 7,
+      "여전": 14,
+      "은행": 26,
+      "입법·정책": 8,
+      "자산운용·연기금": 2,
+      "저축은행": 6,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 2
+    },
+    "topic_counts": {
+      "가계대출·부채": 3,
+      "감독·제재": 2,
+      "건전성·자본규제": 2,
+      "금리·수수료·최고금리": 18,
+      "기업금융·익스포저": 5,
+      "디지털자산": 25,
+      "부동산·PF": 2,
+      "불법사금융·불법추심·보이스피싱": 24,
+      "사고·사기·횡령": 3,
+      "상품·영업·예금금리": 7,
+      "서민금융·대환·채무조정": 2,
+      "소비자보호·민원·불완전판매": 1,
+      "업계동정·사회공헌": 3,
+      "연체·부실": 8,
+      "일정·브리핑": 2,
+      "자금시장·유동성": 4,
+      "정책·제도개선": 1,
+      "증시·시장시황": 8,
+      "칼럼·오피니언": 4,
+      "해외·글로벌": 14,
+      "환율·외환": 7
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 72,
+        "relevance_prob": 0.8267718417569628,
+        "relevance_score": 26,
+        "sector": "거시·시장",
+        "title": "이창용 전 한은 총재, 지방 이전에 우려…\"한은, 금융 중심지에 있어야...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751145"
+      },
+      {
+        "cluster_size": 6,
+        "relevance_prob": 0.8595731610236412,
+        "relevance_score": 26,
+        "sector": "디지털자산",
+        "title": "\"내년에 자본시장 대전환...토큰증권 새로운 원년 될 것\"",
+        "url": "https://n.news.naver.com/mnews/article/018/0006427835?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6137966320505371,
+        "relevance_score": 30,
+        "sector": "은행",
+        "title": "내년 정책금융 260조5000억원 공급… AI 지원 20.9% 늘려 9조5900억원",
+        "url": "https://n.news.naver.com/mnews/article/023/0004016153?sid=101"
+      },
+      {
+        "cluster_size": 35,
+        "relevance_prob": 0.8509100801978162,
+        "relevance_score": 24,
+        "sector": "은행",
+        "title": "단기 은행채 금리 고공행진…변동금리 차주 '냉가슴'",
+        "url": "http://www.newstomato.com/ReadNews.aspx?no=1324713&inflow=N"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.7552608663159791,
+        "relevance_score": 23,
+        "sector": "은행",
+        "title": "[2027 금융 대전환-下] 생산적 금융 본격화에 은행권 '경영전략 대전환...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515732"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9026637344221748,
+        "relevance_score": 28,
+        "sector": "대부",
+        "title": "[다음주 한국은행 및 금융위·금감원 일정]",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450439"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7629758164342744,
+        "relevance_score": 21,
+        "sector": "감독·제재",
+        "title": "신한·우리카드 정보유출 제재 결국 해 넘겨… 금감원 늑장에 공회전",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003751"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.7090447778870357,
+        "relevance_score": 22,
+        "sector": "증권(브로커리지/리테일)",
+        "title": "저신용 증권사 유동성 관리 부담 커진다…채무보증 유출률 최소 60% [fn마...",
+        "url": "https://n.news.naver.com/mnews/article/014/0005621550?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7886185016613738,
+        "relevance_score": 22,
+        "sector": "거시·시장",
+        "title": "지방 가도 걱정인 한은·금감원…이전비 2조원 어쩌나",
+        "url": "https://n.news.naver.com/mnews/article/648/0000053626?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8899175453141077,
+        "relevance_score": 20,
+        "sector": "저축은행",
+        "title": "저축은행, 4%대 금리로 6개월 단기예금 유치전…금리역전 현상도",
+        "url": "https://www.mediapen.com/news/view/1145783"
+      }
+    ],
+    "no_topic_count": 2,
+    "sector_counts": {
+      "감독·제재": 1,
+      "거시·시장": 2,
+      "대부": 1,
+      "디지털자산": 1,
+      "은행": 3,
+      "저축은행": 1,
+      "증권(브로커리지/리테일)": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 2,
+      "기업금융·익스포저": 1,
+      "디지털자산": 1,
+      "부동산·PF": 1,
+      "연체·부실": 1,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 2
+    }
+  }
+}

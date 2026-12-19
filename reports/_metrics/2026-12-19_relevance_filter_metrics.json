@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 11,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 39,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 6,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 7,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 3,
+  "candidate_hybrid_gray_keep_domain": 16,
+  "candidate_hybrid_gray_rule_drop": 109,
+  "candidate_hybrid_gray_rule_keep": 16,
+  "candidate_hybrid_keep_overseas_global_reference": 25,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 1,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 251,
+  "candidate_hybrid_model_drop": 14,
+  "candidate_hybrid_model_keep": 148,
+  "candidate_hybrid_model_keep_with_domain_anchor": 148,
+  "candidate_hybrid_negative_drop": 3,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 251,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-19",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 11,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 39,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 6,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 25,
+    "candidate_hybrid_drop_negative_signal": 3,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 7,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 3,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 109,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 16,
+    "candidate_hybrid_keep_overseas_global_reference": 25,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 1,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 251,
+    "candidate_hybrid_model_drop_prob_le_threshold": 14,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 148
+  },
+  "dropped_count": 217,
+  "input_count": 658,
+  "kept_count": 441,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 658,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 24,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "인수전 단골손님 OK금융, 예별손보·JTBC 동시 베팅 … 자금력·대주주 ...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850118.html"
+    },
+    {
+      "title": "김태한 경남은행장 연임…조직 안정에 무게",
+      "url": "http://www.popcornnews.net/news/articleView.html?idxno=144804"
+    },
+    {
+      "title": "[정경영의 국제정치경제] 브레턴우즈 붕괴 반세기…마이애미 G20이 드러...",
+      "url": "http://kor.theasian.asia/archives/426331"
+    },
+    {
+      "title": "전남광주 의원 10명, 민주당 '2026 국정감사 우수의원' 선정",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095053"
+    },
+    {
+      "title": "내년 시행 기본자본 킥스비율 규제에 NH농협생명 가장 '취약'",
+      "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83289"
+    },
+    {
+      "title": "[기자수첩] 실손보험 30년, 우리가 보험에 가입한 이유",
+      "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131749"
+    },
+    {
+      "title": "진화하는 카드 혜택…높은 할인율만큼 중요한 '이용 조건'",
+      "url": "http://www.newsprime.co.kr/news/article.html?no=759812"
+    },
+    {
+      "title": "원앱 만능주의 가고, 에이전트 레일이 온다",
+      "url": "https://zdnet.co.kr/view/?no=20261218084409"
+    },
+    {
+      "title": "애플페이 문 열자…‘무료 삼성월렛’ 유료화 다시 수면 위",
+      "url": "https://economist.co.kr/article/view/ecn202612150047"
+    },
+    {
+      "title": "“가장 싼 걸로 알아서 사줘”…AI 쇼핑 시대, 네이버·쿠팡이 빗장 건...",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202612171333084661de3f0aa1be_7"
+    }
+  ]
+}

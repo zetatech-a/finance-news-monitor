@@ -1,0 +1,9 @@
+Relevance candidate model evaluation
+Input files: reports/_candidates/2026-12-18_candidates.csv, reports/_candidates/2026-12-17_candidates.csv, reports/_candidates/2026-12-16_candidates.csv, reports/_candidates/2026-12-15_candidates.csv, reports/_candidates/2026-12-14_candidates.csv, reports/_candidates/2026-12-13_candidates.csv, reports/_candidates/2026-12-12_candidates.csv, reports/_candidates/2026-12-11_candidates.csv, reports/_candidates/2026-12-10_candidates.csv, reports/_candidates/2026-12-09_candidates.csv, reports/_candidates/2026-12-08_candidates.csv, reports/_candidates/2026-12-07_candidates.csv, reports/_candidates/2026-12-06_candidates.csv, reports/_candidates/2026-12-05_candidates.csv, reports/_candidates/2026-12-04_candidates.csv, reports/_candidates/2026-12-03_candidates.csv, reports/_candidates/2026-12-02_candidates.csv, reports/_candidates/2026-12-01_candidates.csv, reports/_candidates/2026-11-30_candidates.csv, reports/_candidates/2026-11-29_candidates.csv, reports/_candidates/2026-11-28_candidates.csv
+Total rows: 5000
+Used rows: 3758
+Labels: positive=3136 negative=622 review=1242
+Split: train=2818 test=940 stratified=True
+Evaluation skipped: False
+Metrics @ 0.65: accuracy=0.807 precision=0.993 recall=0.774 f1=0.870
+Model output: models/relevance_candidate.joblib

@@ -1,0 +1,11 @@
+{
+  "report_date": "2026-12-19",
+  "sent_at_utc": "2026-12-19T00:07:37.443150Z",
+  "sent_at_kst": "2026-12-19T09:07:37.443150+09:00",
+  "workflow_run_id": "50414542056",
+  "workflow_attempt": "1",
+  "github_sha": "9d63af793e8860af62f42992c609f7ae64dbab13",
+  "trigger_event": "workflow_dispatch",
+  "collection_end_hhmm": "0855",
+  "report_path": "reports/2026-12-19.html"
+}
