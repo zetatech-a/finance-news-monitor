@@ -1,0 +1,249 @@
+{
+  "clusters": {
+    "cluster_count": 89,
+    "cluster_size_max": 19,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 2,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 213,
+    "displayed_articles": 65,
+    "final_tagged_representatives": 89,
+    "normalized_articles": 304,
+    "raw_items": 304,
+    "relevance_filtered_articles": 128,
+    "rule_filtered_articles": 208,
+    "tagged_before_cluster": 128
+  },
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:05:01.075553+09:00",
+  "publishers": {
+    "missing_publisher_count": 89,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 54,
+    "no_topic_ratio": 0.6067,
+    "no_topic_samples": [
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.6713271211103479,
+        "relevance_score": 11,
+        "sector": "은행",
+        "title": "새해 은행 대출 문턱 낮아진다…규제 유지에도 한도 재설정",
+        "url": "https://www.slist.kr/news/articleView.html?idxno=791118"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.707655248555486,
+        "relevance_score": 15,
+        "sector": "감독·제재",
+        "title": "농협금융 차기 회장 23일 면접…금감원 현직 임원 참여에 이해충돌 우려",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612200008"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5208253134952477,
+        "relevance_score": 7,
+        "sector": "보험",
+        "title": "가계 보험료 부담 커진다…\"자동차보험도 추가 인상\" 만지작",
+        "url": "https://www.joongangenews.com/news/articleView.html?idxno=572331"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6989828220409294,
+        "relevance_score": 5,
+        "sector": "입법·정책",
+        "title": "SEC, 호가 규칙 2개 폐지…토큰 주식 바로 열리나",
+        "url": "http://coinreaders.com/280030"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6596667101524468,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "비트겟, 두바이 마진 면허 받았지만…서비스 문은 아직",
+        "url": "http://coinreaders.com/280031"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.657092420660034,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "새해 은행 대출 문턱 낮아질까…5대 은행 자금 공급 여력 확대 전망, 고...",
+        "url": "https://www.betanews.net/article/view/beta202612200006"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6579405277527709,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[AI에 권한을 준 기업들]① 결재도 없이 송금하는 AI…내부통제 무력화...",
+        "url": "https://www.newspim.com/news/view/20261217000557"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6375934959479856,
+        "relevance_score": 9,
+        "sector": "거시·시장",
+        "title": "공공기관 아닌데…한은·과기연·농협중앙회 등 ‘지방 이전 논란’ 확...",
+        "url": "https://n.news.naver.com/mnews/article/662/0000111054?sid=100"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7902560483757409,
+        "relevance_score": 9,
+        "sector": "감독·제재",
+        "title": "농협금융 회장 인선 놓고 이해충돌·관치금융 우려...금감원 수석부원장...",
+        "url": "https://www.livebiz.today/news/articleView.html?idxno=207825"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5692434852892126,
+        "relevance_score": 10,
+        "sector": "보험",
+        "title": "임기 끝났는데 회추위도 못 꾸려… 생보협회장 인선 해 넘길 듯",
+        "url": "https://n.news.naver.com/mnews/article/366/0001212755?sid=101"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 2,
+      "거시·시장": 6,
+      "기타": 32,
+      "대부": 5,
+      "디지털자산": 14,
+      "보험": 3,
+      "여전": 6,
+      "은행": 14,
+      "입법·정책": 3,
+      "자산운용·연기금": 1,
+      "저축은행": 1,
+      "증권(브로커리지/리테일)": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "감독·제재": 1,
+      "건전성·자본규제": 5,
+      "금리·수수료·최고금리": 8,
+      "기업금융·익스포저": 4,
+      "디지털자산": 9,
+      "불법사금융·불법추심·보이스피싱": 4,
+      "상품·영업·예금금리": 2,
+      "서민금융·대환·채무조정": 1,
+      "연체·부실": 4,
+      "일정·브리핑": 2,
+      "자금시장·유동성": 1,
+      "정책·제도개선": 1,
+      "해외·글로벌": 5,
+      "환율·외환": 2
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8408994051465523,
+        "relevance_score": 25,
+        "sector": "IB·자본시장",
+        "title": "투자·고용·M&A까지...사업 불확실성 또 국회가 키운다",
+        "url": "https://n.news.naver.com/mnews/article/008/0005457693?sid=100"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.7420193189208755,
+        "relevance_score": 17,
+        "sector": "대부",
+        "title": "내주 정부 2027년 경제정책방향 발표…한은 금융안정보고서도",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637770"
+      },
+      {
+        "cluster_size": 19,
+        "relevance_prob": 0.636208710328416,
+        "relevance_score": 22,
+        "sector": "거시·시장",
+        "title": "금리 내려 2조弗 아끼겠다는 트럼프…연준 압박 뒤에 숨은 국가채무",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450457"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6865633105729475,
+        "relevance_score": 20,
+        "sector": "은행",
+        "title": "국내은행 건전성 현황과 관리 강화 필요성",
+        "url": "http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56147"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8659987653506941,
+        "relevance_score": 22,
+        "sector": "대부",
+        "title": "이번주 국내 주요 금융일정(12.20~12.27)",
+        "url": "https://www.newspim.com/news/view/20261218001087"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8734170659758966,
+        "relevance_score": 21,
+        "sector": "디지털자산",
+        "title": "[2026결산/가상자산] 코인 혹한기에도 판은 커졌다…금융·빅테크의 디지...",
+        "url": "https://n.news.naver.com/mnews/article/138/0002252688?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9084926179367909,
+        "relevance_score": 15,
+        "sector": "여전",
+        "title": "보이스피싱 피해 확산 막는다…카드 이용정지 한 번에 신청",
+        "url": "https://www.thepublic.kr/news/articleView.html?idxno=332155"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.707655248555486,
+        "relevance_score": 15,
+        "sector": "감독·제재",
+        "title": "농협금융 차기 회장 23일 면접…금감원 현직 임원 참여에 이해충돌 우려",
+        "url": "https://www.sentv.co.kr/article/view/sentv202612200008"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8163275868415044,
+        "relevance_score": 17,
+        "sector": "기타",
+        "title": "조희대 탄핵·한준호 논란에 민생법안 ‘올스톱’ 위기",
+        "url": "https://www.ekn.kr/web/view.php?key=20261219024165538"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5314257802985953,
+        "relevance_score": 14,
+        "sector": "은행",
+        "title": "상생·기술금융·지역재투자 평가 모두 상위권은 기업은행뿐…연체율은...",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358001"
+      }
+    ],
+    "no_topic_count": 5,
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 1,
+      "거시·시장": 1,
+      "기타": 1,
+      "대부": 2,
+      "디지털자산": 1,
+      "여전": 1,
+      "은행": 2
+    },
+    "topic_counts": {
+      "건전성·자본규제": 1,
+      "금리·수수료·최고금리": 1,
+      "디지털자산": 1,
+      "불법사금융·불법추심·보이스피싱": 1,
+      "일정·브리핑": 1,
+      "해외·글로벌": 1
+    }
+  }
+}

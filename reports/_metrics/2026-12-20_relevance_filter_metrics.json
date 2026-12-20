@@ -1,0 +1,86 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 2,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 12,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 1,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 1,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 0,
+  "candidate_hybrid_gray_keep_domain": 10,
+  "candidate_hybrid_gray_rule_drop": 46,
+  "candidate_hybrid_gray_rule_keep": 10,
+  "candidate_hybrid_keep_overseas_global_reference": 2,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 2,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 73,
+  "candidate_hybrid_model_drop": 13,
+  "candidate_hybrid_model_keep": 41,
+  "candidate_hybrid_model_keep_with_domain_anchor": 41,
+  "candidate_hybrid_negative_drop": 3,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 73,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-20",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 2,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 12,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 1,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 2,
+    "candidate_hybrid_drop_negative_signal": 3,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 46,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 10,
+    "candidate_hybrid_keep_overseas_global_reference": 2,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 2,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 73,
+    "candidate_hybrid_model_drop_prob_le_threshold": 13,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 41
+  },
+  "dropped_count": 80,
+  "input_count": 208,
+  "kept_count": 128,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 208,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 8,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[재미로 보는 오늘의 운세] 12월 20일 (일요일) 65년생, 자진해서 하지만...",
+      "url": "https://www.segye.com/newsView/20261217516107?OutUrl=naver"
+    },
+    {
+      "title": "군산산림조합, 나눔과 봉사로 지역사회에 푸른 온정 심는다",
+      "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820310"
+    },
+    {
+      "title": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF로 자금",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889871"
+    },
+    {
+      "title": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세",
+      "url": "https://www.yna.co.kr/view/AKR20261219031800008?input=1195m"
+    },
+    {
+      "title": "[2026결산/보험] 새 주인 찾고 해외 영토 넓히고…M&A로 다시 짜는 보험...",
+      "url": "https://www.ddaily.co.kr/page/view/2026121410065920072"
+    },
+    {
+      "title": "몸값 1조 낮췄는데도 '잠잠'…롯데카드 어디로",
+      "url": "https://biz.sbs.co.kr/article_hub/20000353814?division=NAVER"
+    },
+    {
+      "title": "국내은행 건전성 4년째 악화…지방은행 충당금적립률 '뚝'",
+      "url": "https://www.jasm.co.kr/news/view/328668/?sc=Naver"
+    },
+    {
+      "title": "\"잘 갚아도 손해 보나\"…포용금융·금리 상승이 부른 신용대출 '역전 청...",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=332219"
+    }
+  ]
+}
