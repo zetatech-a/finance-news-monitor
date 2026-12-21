@@ -6,6 +6,14 @@ Daily Korean financial news (loan-business/대부업권 focus) monitor: Naver Ne
 
 Full pipeline, data structures, env vars, and API details: **`docs/ARCHITECTURE.md`**. Read the relevant section before changing a module.
 
+## Working principle
+
+Owner instruction, 2026-12-22. It comes right after the safety and legal boundaries in this file and before every other process rule.
+
+- **Build the core first and show it running.** Add detailed rules, exceptions, documents, and evaluation tooling only after the core works, and only as much as it needs.
+- **Never stall or spend time on micro issues.** For anything reversible, take a sensible default, record it in one line, and go on. When one source or feature is blocked, continue the core another way.
+- **Count progress in working results.** Every plan unit ships code, data, or a screen. Do not write plans that chain research or preparation units.
+
 ## Commands (run before every PR)
 
 ```bash
