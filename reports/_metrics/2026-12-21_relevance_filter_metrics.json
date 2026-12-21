@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 5,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 20,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 1,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+  "candidate_hybrid_gray_keep_domain": 15,
+  "candidate_hybrid_gray_rule_drop": 107,
+  "candidate_hybrid_gray_rule_keep": 15,
+  "candidate_hybrid_keep_overseas_global_reference": 18,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 9,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 219,
+  "candidate_hybrid_model_drop": 91,
+  "candidate_hybrid_model_keep": 66,
+  "candidate_hybrid_model_keep_with_domain_anchor": 66,
+  "candidate_hybrid_negative_drop": 1,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 219,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-21",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 5,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 20,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 1,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 9,
+    "candidate_hybrid_drop_negative_signal": 1,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 107,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 15,
+    "candidate_hybrid_keep_overseas_global_reference": 18,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 9,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 219,
+    "candidate_hybrid_model_drop_prob_le_threshold": 91,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 66
+  },
+  "dropped_count": 241,
+  "input_count": 568,
+  "kept_count": 327,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 568,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 38,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[2040의 고백] 청년 창업자 조준엽·노세훈",
+      "url": "https://monthly.chosun.com/news/articleView.html?idxno=72370"
+    },
+    {
+      "title": "대출 0.6% 늘었는데 연체액 45% 폭증 … 무너지는 대한민국 자영업",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150042.html"
+    },
+    {
+      "title": "[경제 시그널] 반도체 호황에도 민생은 한파…소비 위축·자영업 연체 급...",
+      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9821"
+    },
+    {
+      "title": "고금리·경기 침체에 벼랑 끝 자영업…대출 연체액 45% 급증",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095521"
+    },
+    {
+      "title": "장사 안되니 건물주도 휘청…자영업자 대출 연체액 45% 급증",
+      "url": "https://www.kizmom.com/news/articleView.html?idxno=114768"
+    },
+    {
+      "title": "고금리·내수한파에…자영업 대출 연체액 45% 급증",
+      "url": "https://biz.sbs.co.kr/article_hub/20000353966?division=NAVER"
+    },
+    {
+      "title": "고금리·내수한파에 멍드는 자영업…대출 연체액 45% 급증",
+      "url": "https://www.yna.co.kr/view/AKR20261220046900002?input=1195m"
+    },
+    {
+      "title": "BNK경남은행 '김태한 2기' 출범, 통합 갈등 수습·금고 수성 과제",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008241"
+    },
+    {
+      "title": "예보, 캄코시티 자산 14년 만에 매각…2132억원 회수",
+      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56209"
+    },
+    {
+      "title": "예보, 캄코시티 자산 매각 계약…14년 만에 2132억원 회수",
+      "url": "https://www.etnews.com/20261220000059"
+    }
+  ]
+}

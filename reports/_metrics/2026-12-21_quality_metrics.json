@@ -1,0 +1,269 @@
+{
+  "clusters": {
+    "cluster_count": 179,
+    "cluster_size_max": 70,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 4,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 70,
+        "relevance_prob": 0.8537630674911503,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "신현송의 물가전쟁…韓·美 '금리' 더 오르나",
+        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199481"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 575,
+    "displayed_articles": 126,
+    "final_tagged_representatives": 179,
+    "normalized_articles": 789,
+    "raw_items": 789,
+    "relevance_filtered_articles": 327,
+    "rule_filtered_articles": 568,
+    "tagged_before_cluster": 327
+  },
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:44:31.888217+09:00",
+  "publishers": {
+    "missing_publisher_count": 179,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 85,
+    "no_topic_ratio": 0.4749,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4805070495120247,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "[심층분석] 현대해상 키 잡은 오너3세 정경선의 과제는?",
+        "url": "https://www.globalepic.co.kr/view.php?ud=2026122108425495197cc35ccc5c_29"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8348716925686422,
+        "relevance_score": 16,
+        "sector": "대부",
+        "title": "대출채권 돌려막기 의혹...저축은행 이어 캐피탈도 조사",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231450"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6584772213165646,
+        "relevance_score": 5,
+        "sector": "자산운용·연기금",
+        "title": "비트코인, 6300만원선…ETF 자금 돌아오자 반등 기대감",
+        "url": "https://n.news.naver.com/mnews/article/003/0014395478?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8132902726131822,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇...",
+        "url": "https://www.dailysecu.com/news/articleView.html?idxno=210385"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7154312041610003,
+        "relevance_score": 7,
+        "sector": "보험",
+        "title": "주가 띄우려 보험 해약 대비 준비금까지 푸나",
+        "url": "https://n.news.naver.com/mnews/article/023/0004016568?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.629685120476025,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "5대 은행 자영업자 대출 연체액 45% 급증…2조3000억원 육박",
+        "url": "https://n.news.naver.com/mnews/article/023/0004016565?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6758941763074298,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[아주경제 코이너스 브리핑] 주말 반등 다시 꺾인 비트코인…4만5000달러...",
+        "url": "https://www.ajunews.com/view/20261221075843923"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7911572586093971,
+        "relevance_score": 15,
+        "sector": "IB·자본시장",
+        "title": "유진투자증권, M&A 논란…주주 홀대에 이사회 도마",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=220764"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4751569060238343,
+        "relevance_score": 8,
+        "sector": "은행",
+        "title": "[서기원號 KB국민은행] 리딩뱅크 굳힐 수익 개선 해법은",
+        "url": "https://news.dealsitetv.com/articles/180090"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5139392656531495,
+        "relevance_score": 1,
+        "sector": "기타",
+        "title": "KB증권, '스마트앱어워드 2026' 아이어워즈 특별대상 수상 外",
+        "url": "https://www.rcast.co.kr/news/articleView.html?idxno=32374"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 4,
+      "감독·제재": 2,
+      "거시·시장": 19,
+      "기타": 63,
+      "대부": 12,
+      "디지털자산": 25,
+      "보험": 10,
+      "상호금융": 4,
+      "여전": 5,
+      "은행": 20,
+      "입법·정책": 10,
+      "자산운용·연기금": 3,
+      "저축은행": 1,
+      "증권(브로커리지/리테일)": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 13,
+      "감독·제재": 1,
+      "건전성·자본규제": 6,
+      "규제·가계부채": 3,
+      "금리·수수료·최고금리": 19,
+      "기업금융·익스포저": 4,
+      "디지털자산": 22,
+      "물가·경기지표": 4,
+      "부동산·PF": 4,
+      "불법사금융·불법추심·보이스피싱": 8,
+      "사고·사기·횡령": 1,
+      "상품·영업·예금금리": 2,
+      "서민금융·대환·채무조정": 5,
+      "소비자보호·민원·불완전판매": 4,
+      "업계동정·사회공헌": 2,
+      "연체·부실": 4,
+      "일정·브리핑": 5,
+      "자금시장·유동성": 5,
+      "정책·제도개선": 1,
+      "증시·시장시황": 3,
+      "칼럼·오피니언": 2,
+      "해외·글로벌": 11,
+      "환율·외환": 5
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8173024342702513,
+        "relevance_score": 34,
+        "sector": "보험",
+        "title": "[사고] 2026 아주경제 금융증권대상 시상식 개최",
+        "url": "https://www.ajunews.com/view/20261220111351875"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8070277372156612,
+        "relevance_score": 29,
+        "sector": "기타",
+        "title": "[직장금고 열전] 우량금고 모범 보인 행안부…조합원 출자금 이탈은 과...",
+        "url": "https://dealsite.co.kr/articles/174719"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.906851831566284,
+        "relevance_score": 28,
+        "sector": "대부",
+        "title": "[이번주 한국은행 및 금융위·금감원 일정]",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450516"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9124194020022315,
+        "relevance_score": 20,
+        "sector": "대부",
+        "title": "서금원, 금융사기 예방 숏폼 공모전 수상작 공개…251편 출품",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787739"
+      },
+      {
+        "cluster_size": 17,
+        "relevance_prob": 0.6144058612717064,
+        "relevance_score": 19,
+        "sector": "감독·제재",
+        "title": "농협금융 회장 후보 면접, 금감원 현직 임원도 참여",
+        "url": "https://n.news.naver.com/mnews/article/658/0000164407?sid=101"
+      },
+      {
+        "cluster_size": 70,
+        "relevance_prob": 0.8537630674911503,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "신현송의 물가전쟁…韓·美 '금리' 더 오르나",
+        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199481"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8413685700824869,
+        "relevance_score": 22,
+        "sector": "대부",
+        "title": "‘이중 담보’ 사태에 대부업체 자금난… 저축銀·여신협회에 대출 협조...",
+        "url": "https://n.news.naver.com/mnews/article/366/0001212878?sid=101"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.9041724481275935,
+        "relevance_score": 18,
+        "sector": "은행",
+        "title": "은행권, 10년 만에 최고 찍은 연체율…내년 건전성 관리 '비상'",
+        "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437088"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5763154361386875,
+        "relevance_score": 22,
+        "sector": "상호금융",
+        "title": "월급 300만원 들어와도 250만원은 압류 금지…내년부터 초과분은 '관리...",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=637881"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8348034795070159,
+        "relevance_score": 21,
+        "sector": "디지털자산",
+        "title": "함영주의 1조 베팅, 두나무 장외가 '뚝'…주주환원 변수로",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450542"
+      }
+    ],
+    "no_topic_count": 3,
+    "sector_counts": {
+      "감독·제재": 1,
+      "거시·시장": 1,
+      "기타": 1,
+      "대부": 3,
+      "디지털자산": 1,
+      "보험": 1,
+      "상호금융": 1,
+      "은행": 1
+    },
+    "topic_counts": {
+      "건전성·자본규제": 1,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 2,
+      "불법사금융·불법추심·보이스피싱": 1,
+      "사고·사기·횡령": 1,
+      "연체·부실": 1,
+      "일정·브리핑": 1,
+      "해외·글로벌": 1
+    }
+  }
+}
