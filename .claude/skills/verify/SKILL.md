@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Run Finance News Monitor's filter and clustering for real on yesterday's collected articles, offline, and read the result. Use before opening a PR that changes filtering, tagging, clustering, or ranking, and whenever a PR needs its `실행 확인` line.
+description: Run Finance News Monitor's filter and clustering for real on yesterday's collected articles, offline, and read the result. Use before opening a PR that changes collection, filtering, tagging, clustering, or ranking, and whenever a PR needs its `실행 확인` line.
 ---
 
 # Run it for real
@@ -34,5 +34,43 @@ Good: `exit=0`, golden `filter_precision` and `candidate_recall` at 1.0, and clu
 - **Compare before and after.** Run it on `main` first, then on your branch, and paste both lines in the PR. A changed number needs a reason.
 - Report page or email layout changes: run `python -m pytest -q tests/test_report_layout.py tests/test_report_templates.py`. There is no offline page preview yet; add one here when a unit builds it.
 - `python -m src.run_daily --dry_run` only prints the collection window. It proves nothing about articles. Never run `run_daily` without `--dry_run` here.
+
+## Collect from a fake news API
+
+Reaches: `fetch_news` paging, per-query saturation, the `*_collection_metrics.json` writer. The answers are made up, so the counts say nothing about real coverage.
+
+```bash
+python - <<'EOF'
+import argparse, json, tempfile
+from datetime import timedelta
+from pathlib import Path
+from src import run_daily
+from src.config import AppConfig, NaverConfig, now_kst
+from src.fetchers import naver
+
+end = now_kst(); start = end - timedelta(hours=24)
+class Session:
+    def get(self, url, *, headers, params, timeout):
+        busy = params["query"] == "대출"   # 1 minute apart: 500 results cover only 8 hours
+        first = params["start"] if busy else params["start"] * 60
+        self.items = [{"title": f"t{i}", "description": "d", "link": f"https://n.example/{i}",
+                       "pubDate": (end - timedelta(minutes=first + i * (1 if busy else 60))).isoformat()}
+                      for i in range(params["display"])]
+        return self
+    status_code = 200
+    def raise_for_status(self): pass
+    def json(self): return {"items": self.items}
+naver.requests.Session = Session
+run_daily.REPORT_DIR = Path(tempfile.mkdtemp())
+run_daily.load_config = lambda: AppConfig(naver=NaverConfig("id", "secret"))
+run_daily.build_fetch_query_list = lambda *_: ["대출", "대부업"]
+run_daily.collect_articles(argparse.Namespace(max_pages=5), start, end)
+data = json.loads(next(run_daily.REPORT_DIR.rglob("*_collection_metrics.json")).read_text("utf-8"))
+print("saturated:", data["saturated_query_count"], "/", data["query_count"])
+for row in data["queries"]: print(row)
+EOF
+```
+
+Good: `saturated: 1 / 2`, `대출` with 5 pages and `saturated: True`, `대부업` with 1 page and `False`. After a daily run, read the real file the same way under `reports/_metrics/`.
 
 Add a command here when a unit adds something a person can run or see.

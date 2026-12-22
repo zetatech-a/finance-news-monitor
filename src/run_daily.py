@@ -5,13 +5,14 @@ import json
 import logging
 import os
 import time
+from dataclasses import asdict
 from datetime import datetime, timedelta
 from pathlib import Path
 
 import yaml
 
 from src.config import KST, load_config, load_dotenv_if_present, now_kst
-from src.fetchers.naver import fetch_news
+from src.fetchers.naver import QueryFetchStats, fetch_news
 from src.pipeline.dedup import deduplicate
 from src.pipeline.filtering import filter_articles
 from src.pipeline.normalize import normalize
@@ -367,6 +368,41 @@ def main() -> None:
     run_pipeline(args, start, end)
 
 
+def write_collection_metrics(
+    start: datetime,
+    end: datetime,
+    max_pages: int,
+    query_stats: list[QueryFetchStats],
+) -> None:
+    """검색어별 수집·포화 지표 JSON 기록 — 실패해도 리포트 생성은 계속한다."""
+    report_date = end.date().isoformat()
+    path = REPORT_DIR / "_metrics" / f"{report_date}_collection_metrics.json"
+    saturated = [stats.query for stats in query_stats if stats.saturated]
+    logger.info(
+        "Collection saturation: %d/%d queries (%s)",
+        len(saturated),
+        len(query_stats),
+        ", ".join(saturated) or "none",
+    )
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "report_date": report_date,
+            "window_start": start.isoformat(),
+            "window_end": end.isoformat(),
+            "max_pages": max_pages,
+            "query_count": len(query_stats),
+            "saturated_query_count": len(saturated),
+            "queries": [asdict(stats) for stats in query_stats],
+        }
+        path.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        logger.info("Collection metrics saved: %s", path)
+    except OSError as exc:
+        logger.warning("Failed to write collection metrics to %s: %s", path, exc)
+
+
 def collect_articles(
     args: argparse.Namespace, start: datetime, end: datetime
 ) -> tuple[list, dict[str, list[str]], dict[str, list[str]], dict[str, int]]:
@@ -378,13 +414,16 @@ def collect_articles(
     )
 
     config = load_config()
+    query_stats: list[QueryFetchStats] = []
     raw_items = fetch_news(
         config.naver,
         query_list,
         start=start,
         end=end,
         max_pages=args.max_pages,
+        query_stats=query_stats,
     )
+    write_collection_metrics(start, end, args.max_pages, query_stats)
     counts: dict[str, int] = {"raw_items": len(raw_items)}
     logger.info("Counts: raw_items=%d", counts["raw_items"])
 

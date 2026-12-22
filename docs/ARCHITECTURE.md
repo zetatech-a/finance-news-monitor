@@ -206,7 +206,9 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 ```
  1. compute_window()      [start, end) in KST; auto-date rolls back a day if end is in the future
  2. load_queries()        queries.yml → (sectors, topics, fetch_queries)
- 3. fetch_news()          [fetchers/naver.py] 100 items/page, retry/backoff, window-filtered
+ 3. fetch_news()          [fetchers/naver.py] 100 items/page, retry/backoff, window-filtered.
+                          Per-query stats → reports/_metrics/*_collection_metrics.json
+                          (saturated = stopped at the page cap while still inside the window)
  4. normalize()           raw dicts → Article dataclasses
  5. deduplicate()         [pipeline/dedup.py] exact dups dropped; normalized-title clusters →
                           one representative per cluster (newer / longer description preferred)
@@ -645,7 +647,7 @@ the script default of 180); `_candidates`/`_metrics`/`_sent` files 90 days
 | `reports/_cache/summary_cache.json` | Persistent URL→summary cache (max 5000 entries) |
 | `reports/_cache/gemini_summary_cache.json` | Display-only Gemini 3-line summary cache (separate from `summary_cache.json`) |
 | `reports/_candidates/YYYY-MM-DD_candidates.csv` | All stage-2 inputs with scores/probs/decisions |
-| `reports/_metrics/…` | Relevance-filter, quality, and candidate-model metrics |
+| `reports/_metrics/…` | Collection (per-query pages/saturation), relevance-filter, quality, and candidate-model metrics |
 | `reports/_sent/YYYY-MM-DD_email_sent.json` | Email sent markers (dedup across cron triggers) |
 
 Storage options (keep in `main` vs. separate branch/repository/artifacts) and the state the next run reads back from git: [report-storage.md](report-storage.md).
