@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 6,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 44,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 3,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 3,
+  "candidate_hybrid_gray_keep_domain": 36,
+  "candidate_hybrid_gray_rule_drop": 217,
+  "candidate_hybrid_gray_rule_keep": 36,
+  "candidate_hybrid_keep_overseas_global_reference": 24,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 9,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 525,
+  "candidate_hybrid_model_drop": 42,
+  "candidate_hybrid_model_keep": 115,
+  "candidate_hybrid_model_keep_with_domain_anchor": 115,
+  "candidate_hybrid_negative_drop": 6,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 525,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-22",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 6,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 44,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 3,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 9,
+    "candidate_hybrid_drop_negative_signal": 6,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 3,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 217,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 36,
+    "candidate_hybrid_keep_overseas_global_reference": 24,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 9,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 525,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 1,
+    "candidate_hybrid_model_drop_prob_le_threshold": 42,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 115
+  },
+  "dropped_count": 335,
+  "input_count": 1045,
+  "kept_count": 710,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1045,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 65,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[경제일보] 김재관 KB국민카드 대표, 신용판매·할부금융 중심 사업구조...",
+      "url": "https://www.ajunews.com/view/20261222083305786"
+    },
+    {
+      "title": "[금융지주 계열 CEO 인사] [BNK금융] 비은행 쇄신 속 김태한 경남은행장...",
+      "url": "https://dealsite.co.kr/articles/174944"
+    },
+    {
+      "title": "\"실탄이 없어\" '이 통장' 끌어쓴 직장인들…금리 3년만에 최고, 한도마저...",
+      "url": "https://www.imaeil.com/page/view/2026122207245319932"
+    },
+    {
+      "title": "중금리 대출 줄인 저축銀…지방 건설사도 돈줄 마른다",
+      "url": "https://www.sedaily.com/article/20129394?ref=naver"
+    },
+    {
+      "title": "[기획] AI 에이전트 시대…기로에 선 카드업",
+      "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670438"
+    },
+    {
+      "title": "빚은 늘고 매출은 줄고… 자영업자에게 더 매서운 겨울",
+      "url": "https://www.busan.com/view/busan/view.php?code=2026122118101503759"
+    },
+    {
+      "title": "자영업자 대출 연체액 45% 급증…상가 공실 확대에 부동산업 부실 심화",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751265"
+    },
+    {
+      "title": "고금리·내수한파에 '자영업' 신음…대출 연체액 45% 급증",
+      "url": "https://www.kbsm.net/news/view.php?idx=546797"
+    },
+    {
+      "title": "믿었던 비상금마저 초비상…'이 통장' 가진 직장인들 난리",
+      "url": "https://www.hankyung.com/article/2026122135761"
+    },
+    {
+      "title": "돈줄 마르는 지방 건설사…2금융권 대출 21개월째 감소",
+      "url": "https://www.sedaily.com/article/20129370?ref=naver"
+    }
+  ]
+}
