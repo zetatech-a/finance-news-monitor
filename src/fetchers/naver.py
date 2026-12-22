@@ -3,6 +3,7 @@ from __future__ import annotations
 import logging
 import os
 import time
+from dataclasses import dataclass
 from datetime import datetime
 from html import unescape
 from typing import Iterable
@@ -23,9 +24,23 @@ DEFAULT_NAVER_RETRY_BACKOFF_SECONDS = 1.0
 MAX_NAVER_HTTP_TIMEOUT_SECONDS = 60.0
 MAX_NAVER_RETRY_ATTEMPTS = 5
 MAX_NAVER_RETRY_BACKOFF_SECONDS = 30.0
+MAX_NAVER_START = 1000
 RETRYABLE_HTTP_STATUSES = {429, 500, 502, 503, 504}
 
 logger = logging.getLogger(__name__)
+
+
+@dataclass
+class QueryFetchStats:
+    """검색어 1개의 수집 집계. 지표 파일에 그대로 쓰므로 검색어와 숫자만 담는다."""
+
+    query: str
+    pages_fetched: int = 0
+    items_in_window: int = 0
+    pub_date_parse_failures: int = 0
+    # 페이지 상한에서 멈췄는데 마지막 페이지가 아직 수집 창 안이었다
+    # = 창 앞부분의 기사를 못 읽었을 수 있다.
+    saturated: bool = False
 
 
 def _parse_pub_date(value: str) -> datetime | None:
@@ -115,7 +130,9 @@ def fetch_news(
     end: datetime,
     display: int = 100,
     max_pages: int = 5,
+    query_stats: list[QueryFetchStats] | None = None,
 ) -> list[dict]:
+    """수집 창 안의 기사를 모은다. query_stats를 주면 검색어별 집계를 덧붙인다."""
     if not config.client_id:
         raise RuntimeError("Missing required Naver configuration: NCP_APIGW_API_KEY_ID")
     if not config.client_secret:
@@ -147,10 +164,12 @@ def fetch_news(
     items: list[dict] = []
     session = requests.Session()
     for query in queries:
-        for page in range(max_pages):
+        stats = QueryFetchStats(query=query)
+        oldest_in_page: datetime | None = None
+        # 네이버 API는 start 1000까지만 받는다. 그 상한도 max_pages 소진과 같은 포화다.
+        reachable_pages = min(max_pages, (MAX_NAVER_START - 1) // display + 1)
+        for page in range(reachable_pages):
             start_idx = 1 + page * display
-            if start_idx > 1000:
-                break
             params = {
                 "query": query,
                 "display": display,
@@ -167,14 +186,16 @@ def fetch_news(
                 backoff=backoff,
             )
             payload = response.json()
+            stats.pages_fetched += 1
             entries = payload.get("items", [])
             if not entries:
                 break
 
-            oldest_in_page: datetime | None = None
+            oldest_in_page = None
             for entry in entries:
                 pub_date = _parse_pub_date(entry.get("pubDate"))
                 if pub_date is None:
+                    stats.pub_date_parse_failures += 1
                     continue
                 if oldest_in_page is None or pub_date < oldest_in_page:
                     oldest_in_page = pub_date
@@ -189,6 +210,7 @@ def fetch_news(
                 # 사용자가 클릭할 링크는 원문 우선(없으면 네이버 링크)
                 display_link = originallink or naver_link
 
+                stats.items_in_window += 1
                 items.append(
                     {
                         "title": _clean_text(entry.get("title", "")),
@@ -205,4 +227,8 @@ def fetch_news(
                 break
             if oldest_in_page is not None and oldest_in_page < start:
                 break
+        else:
+            stats.saturated = oldest_in_page is not None and oldest_in_page >= start
+        if query_stats is not None:
+            query_stats.append(stats)
     return items
