@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 7,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 36,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 6,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 6,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 4,
+  "candidate_hybrid_gray_keep_domain": 56,
+  "candidate_hybrid_gray_rule_drop": 189,
+  "candidate_hybrid_gray_rule_keep": 56,
+  "candidate_hybrid_keep_overseas_global_reference": 15,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 12,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 431,
+  "candidate_hybrid_model_drop": 72,
+  "candidate_hybrid_model_keep": 134,
+  "candidate_hybrid_model_keep_with_domain_anchor": 134,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 431,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-23",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 7,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 36,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 6,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 8,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 6,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 4,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 189,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 56,
+    "candidate_hybrid_keep_overseas_global_reference": 15,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 12,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 431,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 1,
+    "candidate_hybrid_model_drop_prob_le_threshold": 72,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 134
+  },
+  "dropped_count": 330,
+  "input_count": 979,
+  "kept_count": 649,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 979,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 44,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "사기 피해자, 소송 이겨도…구제까지 산 넘어 산",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745765&ref=A"
+    },
+    {
+      "title": "이자 6% 육박하는데 44조원 빌렸다…마이너스통장 연체액 67.7% 급증",
+      "url": "https://www.fnnews.com/news/202612221556324862"
+    },
+    {
+      "title": "강태영 농협은행장 연임 여부 이번 주 판가름…'2027년 AI 뱅크' 완주 달...",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358299"
+    },
+    {
+      "title": "정부, 내년 서민금융 30.8조 지원⋯취약차주 207만명 혜택",
+      "url": "http://www.inews24.com/view/9990653"
+    },
+    {
+      "title": "[2027 경제정책] 반도체 내년에도 호황…고금리는 내수 복병",
+      "url": "https://www.yna.co.kr/view/AKR20261221134000002?input=1195m"
+    },
+    {
+      "title": "파주시산림조합, 이웃돕기 성금 1천만원 기탁",
+      "url": "http://www.breaknews.com/1263043"
+    },
+    {
+      "title": "정읍산림조합, 산림교육 전문인력 양성·금융서비스 확대… 지역사회와...",
+      "url": "https://www.eroun.net/news/articleView.html?idxno=100114"
+    },
+    {
+      "title": "[2027전망] 4%대 성장 바라보는 한국 경제…민생 회복이 관건",
+      "url": "https://www.yna.co.kr/view/AKR20261221135100002?input=1195m"
+    },
+    {
+      "title": "'음의 복리효과' 단일종목 레버리지 종목, 7개월 만에 존폐위기",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891695"
+    },
+    {
+      "title": "국고채 금리 일제히 하락…3년물 다시 3.5% 밑으로",
+      "url": "http://www.kjdaily.com/article.php?aid=1797953388696102276"
+    }
+  ]
+}

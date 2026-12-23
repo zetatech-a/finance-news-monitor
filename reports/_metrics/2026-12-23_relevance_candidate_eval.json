@@ -1,0 +1,478 @@
+{
+  "evaluation_skip_reason": "",
+  "evaluation_skipped": false,
+  "excluded_input_files": [
+    {
+      "date": "2026-09-23",
+      "path": "reports/_candidates/2026-09-23_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-24",
+      "path": "reports/_candidates/2026-09-24_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-25",
+      "path": "reports/_candidates/2026-09-25_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-26",
+      "path": "reports/_candidates/2026-09-26_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-27",
+      "path": "reports/_candidates/2026-09-27_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-28",
+      "path": "reports/_candidates/2026-09-28_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-29",
+      "path": "reports/_candidates/2026-09-29_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-09-30",
+      "path": "reports/_candidates/2026-09-30_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-01",
+      "path": "reports/_candidates/2026-10-01_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-02",
+      "path": "reports/_candidates/2026-10-02_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-03",
+      "path": "reports/_candidates/2026-10-03_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-04",
+      "path": "reports/_candidates/2026-10-04_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-05",
+      "path": "reports/_candidates/2026-10-05_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-06",
+      "path": "reports/_candidates/2026-10-06_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-07",
+      "path": "reports/_candidates/2026-10-07_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-08",
+      "path": "reports/_candidates/2026-10-08_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-09",
+      "path": "reports/_candidates/2026-10-09_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-10",
+      "path": "reports/_candidates/2026-10-10_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-11",
+      "path": "reports/_candidates/2026-10-11_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-12",
+      "path": "reports/_candidates/2026-10-12_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-13",
+      "path": "reports/_candidates/2026-10-13_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-14",
+      "path": "reports/_candidates/2026-10-14_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-15",
+      "path": "reports/_candidates/2026-10-15_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-16",
+      "path": "reports/_candidates/2026-10-16_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-17",
+      "path": "reports/_candidates/2026-10-17_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-18",
+      "path": "reports/_candidates/2026-10-18_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-19",
+      "path": "reports/_candidates/2026-10-19_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-20",
+      "path": "reports/_candidates/2026-10-20_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-21",
+      "path": "reports/_candidates/2026-10-21_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-22",
+      "path": "reports/_candidates/2026-10-22_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-23",
+      "path": "reports/_candidates/2026-10-23_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-24",
+      "path": "reports/_candidates/2026-10-24_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-25",
+      "path": "reports/_candidates/2026-10-25_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-26",
+      "path": "reports/_candidates/2026-10-26_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-27",
+      "path": "reports/_candidates/2026-10-27_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-28",
+      "path": "reports/_candidates/2026-10-28_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-29",
+      "path": "reports/_candidates/2026-10-29_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-30",
+      "path": "reports/_candidates/2026-10-30_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-10-31",
+      "path": "reports/_candidates/2026-10-31_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-01",
+      "path": "reports/_candidates/2026-11-01_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-02",
+      "path": "reports/_candidates/2026-11-02_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-03",
+      "path": "reports/_candidates/2026-11-03_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-04",
+      "path": "reports/_candidates/2026-11-04_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-05",
+      "path": "reports/_candidates/2026-11-05_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-06",
+      "path": "reports/_candidates/2026-11-06_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-07",
+      "path": "reports/_candidates/2026-11-07_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-08",
+      "path": "reports/_candidates/2026-11-08_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-09",
+      "path": "reports/_candidates/2026-11-09_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-10",
+      "path": "reports/_candidates/2026-11-10_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-11",
+      "path": "reports/_candidates/2026-11-11_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-12",
+      "path": "reports/_candidates/2026-11-12_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-13",
+      "path": "reports/_candidates/2026-11-13_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-14",
+      "path": "reports/_candidates/2026-11-14_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-15",
+      "path": "reports/_candidates/2026-11-15_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-16",
+      "path": "reports/_candidates/2026-11-16_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-17",
+      "path": "reports/_candidates/2026-11-17_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-18",
+      "path": "reports/_candidates/2026-11-18_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-19",
+      "path": "reports/_candidates/2026-11-19_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-20",
+      "path": "reports/_candidates/2026-11-20_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-21",
+      "path": "reports/_candidates/2026-11-21_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-22",
+      "path": "reports/_candidates/2026-11-22_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-23",
+      "path": "reports/_candidates/2026-11-23_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-24",
+      "path": "reports/_candidates/2026-11-24_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-25",
+      "path": "reports/_candidates/2026-11-25_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-26",
+      "path": "reports/_candidates/2026-11-26_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-27",
+      "path": "reports/_candidates/2026-11-27_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-28",
+      "path": "reports/_candidates/2026-11-28_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-29",
+      "path": "reports/_candidates/2026-11-29_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-11-30",
+      "path": "reports/_candidates/2026-11-30_candidates.csv",
+      "reason": "outside_lookback_window"
+    },
+    {
+      "date": "2026-12-01",
+      "path": "reports/_candidates/2026-12-01_candidates.csv",
+      "reason": "outside_lookback_window"
+    }
+  ],
+  "ignored_rows": {
+    "blank_or_invalid": 0,
+    "review": 1318
+  },
+  "input_files": [
+    "reports/_candidates/2026-12-22_candidates.csv",
+    "reports/_candidates/2026-12-21_candidates.csv",
+    "reports/_candidates/2026-12-20_candidates.csv",
+    "reports/_candidates/2026-12-19_candidates.csv",
+    "reports/_candidates/2026-12-18_candidates.csv",
+    "reports/_candidates/2026-12-17_candidates.csv",
+    "reports/_candidates/2026-12-16_candidates.csv",
+    "reports/_candidates/2026-12-15_candidates.csv",
+    "reports/_candidates/2026-12-14_candidates.csv",
+    "reports/_candidates/2026-12-13_candidates.csv",
+    "reports/_candidates/2026-12-12_candidates.csv",
+    "reports/_candidates/2026-12-11_candidates.csv",
+    "reports/_candidates/2026-12-10_candidates.csv",
+    "reports/_candidates/2026-12-09_candidates.csv",
+    "reports/_candidates/2026-12-08_candidates.csv",
+    "reports/_candidates/2026-12-07_candidates.csv",
+    "reports/_candidates/2026-12-06_candidates.csv",
+    "reports/_candidates/2026-12-05_candidates.csv",
+    "reports/_candidates/2026-12-04_candidates.csv",
+    "reports/_candidates/2026-12-03_candidates.csv",
+    "reports/_candidates/2026-12-02_candidates.csv"
+  ],
+  "label_counts": {
+    "negative": 596,
+    "positive": 3086,
+    "review": 1318
+  },
+  "metrics": {
+    "accuracy": 0.8045602605863192,
+    "f1": 0.8695652173913043,
+    "false_negative": 172,
+    "false_positive": 8,
+    "precision": 0.9868421052631579,
+    "recall": 0.7772020725388601,
+    "threshold": 0.65,
+    "true_negative": 141,
+    "true_positive": 600
+  },
+  "model_output": "models/relevance_candidate.joblib",
+  "split": {
+    "seed": 42,
+    "stratified": true,
+    "test_rows": 921,
+    "test_size": 0.25,
+    "train_rows": 2761
+  },
+  "threshold_metrics": [
+    {
+      "accuracy": 0.9077090119435396,
+      "f1": 0.9451258876694641,
+      "false_negative": 40,
+      "false_positive": 45,
+      "precision": 0.9420849420849421,
+      "recall": 0.9481865284974094,
+      "threshold": 0.5,
+      "true_negative": 104,
+      "true_positive": 732
+    },
+    {
+      "accuracy": 0.8968512486427795,
+      "f1": 0.9366244162775184,
+      "false_negative": 70,
+      "false_positive": 25,
+      "precision": 0.9656121045392022,
+      "recall": 0.9093264248704663,
+      "threshold": 0.55,
+      "true_negative": 124,
+      "true_positive": 702
+    },
+    {
+      "accuracy": 0.8675352877307275,
+      "f1": 0.9159779614325068,
+      "false_negative": 107,
+      "false_positive": 15,
+      "precision": 0.9779411764705882,
+      "recall": 0.8613989637305699,
+      "threshold": 0.6,
+      "true_negative": 134,
+      "true_positive": 665
+    },
+    {
+      "accuracy": 0.8045602605863192,
+      "f1": 0.8695652173913043,
+      "false_negative": 172,
+      "false_positive": 8,
+      "precision": 0.9868421052631579,
+      "recall": 0.7772020725388601,
+      "threshold": 0.65,
+      "true_negative": 141,
+      "true_positive": 600
+    },
+    {
+      "accuracy": 0.7111834961997828,
+      "f1": 0.7941176470588235,
+      "false_negative": 259,
+      "false_positive": 7,
+      "precision": 0.9865384615384616,
+      "recall": 0.6645077720207254,
+      "threshold": 0.7,
+      "true_negative": 142,
+      "true_positive": 513
+    },
+    {
+      "accuracy": 0.6091205211726385,
+      "f1": 0.697986577181208,
+      "false_negative": 356,
+      "false_positive": 4,
+      "precision": 0.9904761904761905,
+      "recall": 0.538860103626943,
+      "threshold": 0.75,
+      "true_negative": 145,
+      "true_positive": 416
+    }
+  ],
+  "total_rows": 5000,
+  "used_rows": 3682,
+  "warnings": []
+}

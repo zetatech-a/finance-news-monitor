@@ -1,0 +1,262 @@
+{
+  "clusters": {
+    "cluster_count": 387,
+    "cluster_size_max": 93,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 4,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 93,
+        "relevance_prob": 0.88528179130491,
+        "relevance_score": 23,
+        "sector": "거시·시장",
+        "title": "한은 “내년 연준 2회 긴축…美성장률, AI덕에 2%대 예상”[마켓무버]",
+        "url": "https://n.news.naver.com/mnews/article/011/0004695452?sid=104"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 999,
+    "displayed_articles": 282,
+    "final_tagged_representatives": 387,
+    "normalized_articles": 1578,
+    "raw_items": 1578,
+    "relevance_filtered_articles": 649,
+    "rule_filtered_articles": 979,
+    "tagged_before_cluster": 649
+  },
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T09:11:07.438959+09:00",
+  "publishers": {
+    "missing_publisher_count": 387,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 171,
+    "no_topic_ratio": 0.4419,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5181753889415398,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등",
+        "url": "http://coinreaders.com/280620"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6571786476487075,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "거래소 XRP 6억 개 이탈했는데 가격은 지지부진…대규모 이동의 속사정",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517021"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5410685563095108,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "집주인 동의 없이 월세도 카드로 낸다…다방, 주거비 결제 시장 공략",
+        "url": "https://www.venturesquare.net/1139549/"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7289383893329858,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "홍성 용봉산 주변까지 뚫린 재선충…전국 첫 '디지털 방제' 승부수",
+        "url": "https://www.bzeronews.com/news/articleView.html?idxno=827113"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6984896165601174,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "['26년 결산과 '27년 전망: 사이버 보안] 공급망 보안",
+        "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301508"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7781694617751672,
+        "relevance_score": 10,
+        "sector": "은행",
+        "title": "[기획③ 뚫린 K금융 보안] 국내 뚫리자 해외까지 구멍… 소 잃고 외양간...",
+        "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029376"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6327927124698547,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "전자금융거래법위반, 대출을 위해 건넨 체크카드도 처벌 대상?",
+        "url": "https://www.livesnews.com/news/article.html?no=67362"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7172815887368491,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "해외 숨어도 잡아온다…'도피사범' 146명 무더기 송환",
+        "url": "https://n.news.naver.com/mnews/article/277/0005859954?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7628113722264901,
+        "relevance_score": 5,
+        "sector": "거시·시장",
+        "title": "[오늘의 이슈] 한국은행도 지방으로 가나…10시 발표",
+        "url": "http://www.newskr.kr/news/articleView.html?idxno=109173"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8267023503893233,
+        "relevance_score": 20,
+        "sector": "보험",
+        "title": "[2026결산/보험·저축은행] 보험사, 국내 성장 한계에 해외로…조 단위...",
+        "url": "https://www.smartbizn.com/news/articleView.html?idxno=163201"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 4,
+      "거시·시장": 33,
+      "기타": 115,
+      "대부": 50,
+      "디지털자산": 40,
+      "보험": 16,
+      "상호금융": 14,
+      "여전": 19,
+      "은행": 57,
+      "입법·정책": 22,
+      "자산운용·연기금": 4,
+      "저축은행": 10,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 17,
+      "감독·제재": 6,
+      "건전성·자본규제": 6,
+      "규제·가계부채": 5,
+      "금리·수수료·최고금리": 32,
+      "기업금융·익스포저": 19,
+      "디지털자산": 41,
+      "부동산·PF": 3,
+      "불법사금융·불법추심·보이스피싱": 31,
+      "사고·사기·횡령": 7,
+      "상품·영업·예금금리": 7,
+      "서민금융·대환·채무조정": 26,
+      "소비자보호·민원·불완전판매": 1,
+      "업계동정·사회공헌": 5,
+      "연체·부실": 29,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 10,
+      "정책·제도개선": 4,
+      "증시·시장시황": 8,
+      "칼럼·오피니언": 7,
+      "해외·글로벌": 11,
+      "환율·외환": 4
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 32,
+        "relevance_prob": 0.7690390763358543,
+        "relevance_score": 37,
+        "sector": "대부",
+        "title": "불법사금융 적발되면 세무조사까지…공정위·금융위·국세청·금감원 공...",
+        "url": "https://n.news.naver.com/mnews/article/138/0002253045?sid=101"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.7795559421319739,
+        "relevance_score": 32,
+        "sector": "대부",
+        "title": "불법사금융으로 번 돈, 국세청 세무조사·추징 연계",
+        "url": "https://www.naeil.com/news/read/613203?ref=naver"
+      },
+      {
+        "cluster_size": 9,
+        "relevance_prob": 0.7573478283150977,
+        "relevance_score": 36,
+        "sector": "은행",
+        "title": "금융권, 생산적 금융 9월까지 332조9000억원 공급…5년 목표 1564조원으로...",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358258"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9029292057445695,
+        "relevance_score": 32,
+        "sector": "디지털자산",
+        "title": "[증권가 크립토대전] 원화 스테이블코인 컨소시엄 물밑 경쟁",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450728"
+      },
+      {
+        "cluster_size": 8,
+        "relevance_prob": 0.8093647745876807,
+        "relevance_score": 32,
+        "sector": "은행",
+        "title": "금융권 기업대출·투자 1년새 114조 늘었다",
+        "url": "https://www.asiatime.co.kr/article/20261222500083"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7533589278824929,
+        "relevance_score": 28,
+        "sector": "상호금융",
+        "title": "상호금융 적기시정조치 손질…신협 순자본비율 2%→4%, 경영개선명령 신...",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638235"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8250900575231848,
+        "relevance_score": 26,
+        "sector": "대부",
+        "title": "불법사금융 대응에 과세까지…4개 기관, 범죄수익 차단 협력",
+        "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=410070"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.6835150943815331,
+        "relevance_score": 31,
+        "sector": "은행",
+        "title": "생산적 금융 ‘1564조원’ 시대…금융권, 가계대출 넘어 미래산업으로",
+        "url": "https://n.news.naver.com/mnews/article/123/0002396713?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.91453207918466,
+        "relevance_score": 24,
+        "sector": "디지털자산",
+        "title": "[로터리] 숫자로 돌아본 2026년 디지털자산 시장",
+        "url": "https://n.news.naver.com/mnews/article/011/0004695565?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4897660323766478,
+        "relevance_score": 22,
+        "sector": "상호금융",
+        "title": "[농협그룹 역할추적]① 강호동 국내외 협동조합 겸직… 박서홍·윤성훈...",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087981"
+      }
+    ],
+    "no_topic_count": 2,
+    "sector_counts": {
+      "대부": 3,
+      "디지털자산": 2,
+      "상호금융": 2,
+      "은행": 3
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "기업금융·익스포저": 1,
+      "디지털자산": 2,
+      "불법사금융·불법추심·보이스피싱": 3,
+      "자금시장·유동성": 1
+    }
+  }
+}
