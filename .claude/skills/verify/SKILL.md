@@ -32,6 +32,7 @@ git status --short reports/   # must print nothing
 Good: `exit=0`, golden `filter_precision` and `candidate_recall` at 1.0, and cluster titles that make sense when you read them.
 
 - **Compare before and after.** Run it on `main` first, then on your branch, and paste both lines in the PR. A changed number needs a reason.
+- Clustering changes: also run `python -m scripts.measure_clusters $(ls reports/_candidates/2026-12-{09,1?,20,21,22}_candidates.csv)` on both. It prints per day the visible issues, the articles in large clusters whose headline does not name the issue (`unsupported`), and the largest cluster. 14 days take about a minute.
 - Report page or email layout changes: run `python -m pytest -q tests/test_report_layout.py tests/test_report_templates.py`. There is no offline page preview yet; add one here when a unit builds it.
 - `python -m src.run_daily --dry_run` only prints the collection window. It proves nothing about articles. Never run `run_daily` without `--dry_run` here.
 

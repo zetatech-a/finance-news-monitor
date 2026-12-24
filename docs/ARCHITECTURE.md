@@ -50,6 +50,7 @@ finance-news-monitor/
 │       ├── tagger.py           # Sector (best-match) + topic (multi-label) tagging + rule overrides
 │       └── text_matcher.py     # Safe Korean keyword matching (boundaries, excludes, aliases)
 ├── scripts/
+│   ├── measure_clusters.py     # Offline: one line per stored day on large mixed clusters
 │   ├── train_relevance.py                  # Manual: data/relevance_labels.csv → models/relevance.joblib
 │   ├── generate_relevance_pseudo_labels.py # Auto pseudo-labels from reports/_candidates CSVs
 │   ├── train_relevance_candidate_model.py  # Pseudo-labels → models/relevance_candidate.joblib
@@ -222,6 +223,12 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
  9. cluster_tagged_articles()  [pipeline/issue_cluster.py] same-issue clustering across
                           outlets (fingerprints, entity/number overlap, title similarity);
                           only cluster representatives continue; related articles attached
+                          (all of them; the HTML card shows 5 and folds the rest in <details>).
+                          `macro:`/`digital:`/`finance:` fingerprints count only when the
+                          headline alone gives them (a snippet mention is not the issue);
+                          `finance:delinquent_debt_purchase` needs the programme name in the
+                          headline and may take the buyer from the snippet.
+                          Measure with `python -m scripts.measure_clusters <candidate CSVs>`
 10. apply_extractive_summaries()  [run_daily.py] newest-first; cache hit → reuse;
                           else fetch_html + extract_main_text + summarize_with_fallback
                           (2 sentences, ≤220 chars). Caps: MAX_SUMMARIZE=80 successes,

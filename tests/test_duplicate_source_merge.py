@@ -117,7 +117,7 @@ def test_absorbed_sources_get_domain_derived_press_label():
     assert "mk.co.kr" in presses
 
 
-def test_rendered_html_shows_five_related_with_press_label():
+def test_rendered_html_shows_every_related_article_with_press_label():
     from src.pipeline.report import render_html
 
     articles = [
@@ -127,16 +127,16 @@ def test_rendered_html_shows_five_related_with_press_label():
     reps = cluster_tagged_articles([_tagged(a, "상호금융") for a in unique])
     html = render_html(BASE, reps, [])
 
-    # 저장 상한 5건이 전부 렌더링된다 (카드가 Top·업권 두 섹션에 나올 수 있으므로
-    # 서로 다른 링크 개수로 검증: 대표 1 + 관련 5 = 6개 노출, 상한 초과 1개 미노출)
+    # 카드가 Top·업권 두 섹션에 나올 수 있으므로 서로 다른 링크 개수로 검증한다.
     shown = sum(1 for i in range(7) if f"https://s{i}.co.kr/x" in html)
-    assert shown == 6
+    assert shown == 7
+    assert "나머지 1건" in html
     assert "관련 기사 7건" in html
     # 출처 라벨(도메인)이 함께 표시된다
     assert any(f"s{i}.co.kr</span>" in html for i in range(7))
 
 
-def test_related_articles_capped_at_five():
+def test_related_articles_keep_every_member():
     articles = [
         _article("새마을금고 건전성 점검", f"https://s{i}.com/x", minutes=i) for i in range(9)
     ]
@@ -146,4 +146,4 @@ def test_related_articles_capped_at_five():
     rep = reps[0].article
     assert rep.cluster_size == 9
     assert rep.related_count == 8
-    assert len(rep.related_articles) == 5  # 저장 상한 유지
+    assert len(rep.related_articles) == 8
