@@ -392,6 +392,8 @@ section[data-group] + section[data-group]{ margin-top:26px; }
 }
 .related li{ margin:3px 0; overflow-wrap:anywhere; }
 .related a{ color:var(--text-secondary); text-decoration:none; }
+.related-more{ margin:6px 0 0; }
+.related-more summary{ cursor:pointer; padding:4px 0; color:var(--text-secondary); font-size:12px; }
 .related a:hover{ color:var(--accent-hover); text-decoration:underline; }
 
 /* 카드 높이가 서로 달라도 링크 줄은 하단에 정렬된다. */

@@ -343,3 +343,33 @@ def test_markdown_fallback_html_page_is_untouched_by_the_web_layout(tmp_path: Pa
     for token in ("report-shell", "report-controls", ".grid{", "data-card"):
         assert token not in page, token
     assert "<div class='wrap'>" in page
+
+
+def test_every_article_of_a_large_cluster_can_be_opened():
+    item = _tagged(1)
+    item.article.cluster_size = 80
+    item.article.related_articles = [
+        {"title": f"관련 {n}", "link": f"https://rel.example.com/{n}", "press": "언론사"} for n in range(77)
+    ] + [
+        {"title": "같은 링크 다른 제목", "link": "https://rel.example.com/3", "press": "언론사"},
+        {"title": "링크 없는 기사", "link": "", "press": ""},
+    ]
+    page = render_html(BASE, [item], [])
+    card = page.split("<article class='card'")[1].split("</article>")[0]
+
+    links = re.findall(r"href='(https://rel\.example\.com/\d+)'", card)
+    assert len(links) == len(set(links)) == 77
+    opened, folded = card.split("<details class='related-more'>")
+    assert opened.count("https://rel.example.com/") == 5
+    assert "<summary>나머지 73건</summary>" in folded
+    assert "링크 없는 기사" in folded and "같은 링크 다른 제목" not in card
+    assert "rel.example.com" not in render_markdown(BASE, [item], [])
+
+
+def test_five_related_articles_need_no_fold():
+    item = _tagged(1)
+    item.article.cluster_size = 6
+    item.article.related_articles = [
+        {"title": f"관련 {n}", "link": f"https://rel.example.com/{n}", "press": ""} for n in range(5)
+    ]
+    assert "<details class='related-more'>" not in render_html(BASE, [item], [])

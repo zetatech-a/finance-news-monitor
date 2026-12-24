@@ -674,6 +674,43 @@ _LIGHT_CSS = (_TEMPLATES_DIR / "light.css").read_text(encoding="utf-8")
 
 
 
+RELATED_OPEN_LIMIT = 5
+
+
+def _related_html(related_articles: list[Any], primary_link: str) -> str:
+    """카드의 관련 기사 목록. 5건은 바로 보이고 나머지는 <details>로 펼친다.
+
+    같은 링크는 한 번만 쓴다. 링크가 없는 기사는 제목으로 남긴다.
+    """
+    items: list[str] = []
+    seen_links = {primary_link}
+    for related in related_articles:
+        if not isinstance(related, dict):
+            continue
+        title = str(related.get("title") or "").strip()
+        link = str(related.get("link") or "").strip()
+        if not title or (link and link in seen_links):
+            continue
+        press = str(related.get("press") or "").strip()
+        # 같은 제목 보도가 흔하므로 출처 라벨로 링크를 구분해준다
+        press_html = f" <span class='count'>{_h(press)}</span>" if press else ""
+        label = _h(_truncate(title, 70))
+        if link:
+            seen_links.add(link)
+            label = f"<a href='{_h(link)}' target='_blank' rel='noopener noreferrer'>{label}</a>"
+        items.append(f"<li>{label}{press_html}</li>")
+    if not items:
+        return ""
+    shown, rest = items[:RELATED_OPEN_LIMIT], items[RELATED_OPEN_LIMIT:]
+    result = "<ul class='related' aria-label='관련 기사'>" + "".join(shown) + "</ul>"
+    if rest:
+        result += (
+            f"<details class='related-more'><summary>나머지 {len(rest)}건</summary>"
+            "<ul class='related' aria-label='나머지 관련 기사'>" + "".join(rest) + "</ul></details>"
+        )
+    return result
+
+
 def render_html(
     report_date: datetime,
     tagged: list[TaggedArticle],
@@ -803,28 +840,7 @@ def render_html(
             "".join(f"<span class='badge badge--topic'>{_h(t)}</span>" for t in topics)
             or "<span class='badge badge--topic'>주제 없음</span>"
         )
-        related_html = ""
-        if cluster_size_int > 1 and related_articles:
-            related_items = []
-            # 저장 상한(5건)과 동일하게 전부 표시 — 3건만 그리면 병합된 흡수분이 안 보인다
-            for related in related_articles[:5]:
-                if not isinstance(related, dict):
-                    continue
-                related_title = str(related.get("title") or "").strip()
-                if not related_title:
-                    continue
-                related_link = str(related.get("link") or "").strip()
-                related_press = str(related.get("press") or "").strip()
-                # 같은 제목 보도가 흔하므로 출처 라벨로 링크를 구분해준다
-                press_html = f" <span class='count'>{_h(related_press)}</span>" if related_press else ""
-                if related_link:
-                    related_items.append(
-                        f"<li><a href='{_h(related_link)}' target='_blank' rel='noopener noreferrer'>{_h(_truncate(related_title, 70))}</a>{press_html}</li>"
-                    )
-                else:
-                    related_items.append(f"<li>{_h(_truncate(related_title, 70))}{press_html}</li>")
-            if related_items:
-                related_html = "<ul class='related' aria-label='관련 기사'>" + "".join(related_items) + "</ul>"
+        related_html = _related_html(related_articles, primary) if cluster_size_int > 1 else ""
 
         # Top 10 카드와 업권별 카드가 같은 helper를 쓴다 — 상태 분기는 한 곳에만 있다.
         summary_panel = summary_panel_html(a)

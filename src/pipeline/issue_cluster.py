@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import html
 import re
+from collections import Counter
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 from typing import Any
@@ -282,8 +283,8 @@ def _low_value_named_terms(text: str) -> set[str]:
     }
 
 
-def _rule_issue_fingerprint(item: TaggedArticle) -> str | None:
-    terms = _extract_issue_terms(item)
+def _rule_issue_fingerprint(title: str, description: str) -> str | None:
+    terms = _important_issue_terms(f"{title} {description}")
     if {"savings_bank", "field_inspection"}.issubset(terms):
         return "rule:savings_bank_inspection"
     if {"illegal_collection", "sns"}.issubset(terms) or {"illegal_collection", "threat"}.issubset(terms):
@@ -364,15 +365,68 @@ def _targeted_enforcement_fingerprint(title: str, text: str) -> str | None:
     return None
 
 
-def _issue_fingerprint(item: TaggedArticle) -> str | None:
-    text = _normalize_issue_text(f"{_article_title(item)} {_article_field(item.article, 'description') or ''}")
+def _text_fingerprint(title: str, description: str) -> str | None:
+    """Fingerprint of the given text by the keyword rules alone, without the headline requirement.
+
+    This is also the ruler of ``unsupported_in_large_clusters``: changing the keyword rules
+    below changes that measurement, so re-measure the earlier period in the same PR.
+    """
+    text = _normalize_issue_text(f"{title} {description}")
+    norm_title = _normalize_issue_text(title)
     finance = _finance_policy_fingerprint(text)
     if finance == "finance:delinquent_debt_purchase" and not _contains_any(
-        _normalize_issue_text(_article_title(item)), ("새도약기금", "장기연체채권"),
+        norm_title, ("새도약기금", "장기연체채권"),
     ):
         # A background reference in a policy/crime snippet is not its main event.
         finance = None
-    return _targeted_enforcement_fingerprint(_normalize_issue_text(_article_title(item)), text) or _rule_issue_fingerprint(item) or _digital_asset_fingerprint(text) or _macro_market_fingerprint(text) or finance
+    return (_targeted_enforcement_fingerprint(norm_title, text)
+            or _rule_issue_fingerprint(title, description)
+            or _digital_asset_fingerprint(text)
+            or _macro_market_fingerprint(text)
+            or finance)
+
+
+# These families name an issue with one or two everyday market words (한은, 기준금리, 환율),
+# so a passing mention in the snippet used to pull hundreds of unrelated articles together.
+_HEADLINE_ONLY_PREFIXES = ("macro:", "digital:", "finance:")
+
+
+def _issue_fingerprint(item: TaggedArticle) -> str | None:
+    title = _article_title(item)
+    fingerprint = _text_fingerprint(title, str(_article_field(item.article, "description") or ""))
+    if (
+        fingerprint is None
+        or not fingerprint.startswith(_HEADLINE_ONLY_PREFIXES)
+        # Already checked against the headline; the snippet only names the buyer.
+        or fingerprint == "finance:delinquent_debt_purchase"
+    ):
+        return fingerprint
+    return _text_fingerprint(title, "")
+
+
+def unsupported_in_large_clusters(groups: list[list[TaggedArticle]], *, min_size: int = 20) -> tuple[int, int]:
+    """(articles whose headline does not name their cluster's issue, articles in those clusters).
+
+    Counts clusters of ``min_size`` or more in which at least half of the members share one
+    ``_text_fingerprint``. Definition: docs/plans/split-mixed-issues.md, success line.
+    """
+    unsupported = members = 0
+    for group in groups:
+        if len(group) < min_size:
+            continue
+        counts = Counter(
+            _text_fingerprint(_article_title(item), str(_article_field(item.article, "description") or ""))
+            for item in group
+        )
+        counts.pop(None, None)
+        if not counts:
+            continue
+        fingerprint, count = counts.most_common(1)[0]
+        if count * 2 < len(group):
+            continue
+        members += len(group)
+        unsupported += sum(_text_fingerprint(_article_title(item), "") != fingerprint for item in group)
+    return unsupported, members
 
 
 def _jaccard(a: set[str], b: set[str]) -> float:
@@ -961,7 +1015,7 @@ def cluster_tagged_articles(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
             item.article.related_articles = []
 
         # 관련 기사 목록: 클러스터 멤버(대표 제외) 우선, 이어서 각 멤버가 흡수한
-        # 중복 출처 순으로 병합. 링크(없으면 제목) 기준으로 중복 제거 후 5건 저장.
+        # 중복 출처 순으로 병합. 링크+제목 기준으로 중복 제거 후 전부 저장하고, 보고서가 5건 뒤를 접는다.
         related_entries = [_related_metadata(item) for item in non_representatives]
         for item in (representative, *non_representatives):
             for dup in _eligible_duplicates(item):
@@ -990,7 +1044,7 @@ def cluster_tagged_articles(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
             seen_keys.add(key)
             related.append(entry)
 
-        representative.article.related_articles = related[:5]
+        representative.article.related_articles = related
         representatives.append(representative)
 
     return representatives
