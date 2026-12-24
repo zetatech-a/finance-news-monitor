@@ -1,0 +1,274 @@
+{
+  "clusters": {
+    "cluster_count": 520,
+    "cluster_size_max": 232,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 3,
+    "mega_cluster_count": 2,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 232,
+        "relevance_prob": 0.8805311250632839,
+        "relevance_score": 32,
+        "sector": "거시·시장",
+        "title": "[금융지도 재편] 금융위·한은 세종행, 금감원 서울 잔류⋯위기 대응 공...",
+        "url": "https://n.news.naver.com/mnews/article/031/0001086624?sid=101"
+      },
+      {
+        "cluster_size": 66,
+        "relevance_prob": 0.7928815243793245,
+        "relevance_score": 35,
+        "sector": "감독·제재",
+        "title": "한은·농협중앙회·KOTRA 등 174곳 지방행···금감원·국책은행은 서울...",
+        "url": "https://www.smartbizn.com/news/articleView.html?idxno=163290"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1565,
+    "displayed_articles": 390,
+    "final_tagged_representatives": 520,
+    "normalized_articles": 2492,
+    "raw_items": 2492,
+    "relevance_filtered_articles": 1006,
+    "rule_filtered_articles": 1553,
+    "tagged_before_cluster": 1006
+  },
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:13:21.853585+09:00",
+  "publishers": {
+    "missing_publisher_count": 520,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 304,
+    "no_topic_ratio": 0.5846,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8019909347880748,
+        "relevance_score": 9,
+        "sector": "저축은행",
+        "title": "교보 색채 짙어진 교보SBI저축은행…주식 한도 확대에도 '마이웨이'",
+        "url": "https://www.topdaily.kr/articles/113592"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7276903116690112,
+        "relevance_score": 7,
+        "sector": "거시·시장",
+        "title": "12월 주택가격 전망 \"9개월 만에 최대폭 하락\"…소비심리 '석 달 연속 뒷...",
+        "url": "https://www.youthdaily.co.kr/news/article.html?no=231606"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4071910390208701,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "신한카드, 일반 법인카드 선두…해외 결제시장서도 두각",
+        "url": "http://www.lkp.news/news/articleView.html?idxno=87527"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6292892811816017,
+        "relevance_score": 6,
+        "sector": "거시·시장",
+        "title": "막힌 바닷길, 비싸진 돈줄…공급망 위기의 역습",
+        "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372759"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.747407245316076,
+        "relevance_score": 22,
+        "sector": "기타",
+        "title": "크리스마스 사흘 연휴, 은행·관공서·주식시장 언제 쉬나?",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791824"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6527776950383896,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[크립토 브리핑] 비트코인·알트코인 동반 약세...크리스마스 앞두고 변...",
+        "url": "https://www.techm.kr/news/articleView.html?idxno=158656"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6734917339798014,
+        "relevance_score": 4,
+        "sector": "자산운용·연기금",
+        "title": "[아주경제 코이너스 브리핑] 비트코인 4만7000달러선…고금리·ETF 자금 ...",
+        "url": "https://www.ajunews.com/view/20261224075253306"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6300274752103956,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "[오늘의 신문] 대학생·시민 8,500명 국회 집결·공공기관 174곳 지방 이...",
+        "url": "http://kor.theasian.asia/archives/427026"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7997150967727124,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[데스크칼럼] 지키지도 못할 개인정보, 대체 왜 수집하나",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897557"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5258137493447699,
+        "relevance_score": 6,
+        "sector": "은행",
+        "title": "[아침신문 깊이 읽기·12.24] 한강을 건넌 대학생들, 한국 사회에 무엇을...",
+        "url": "http://kor.theasian.asia/archives/427020"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 3,
+      "감독·제재": 23,
+      "거시·시장": 102,
+      "기타": 140,
+      "대부": 9,
+      "디지털자산": 49,
+      "보험": 12,
+      "상호금융": 44,
+      "여전": 18,
+      "은행": 64,
+      "입법·정책": 36,
+      "자산운용·연기금": 6,
+      "저축은행": 9,
+      "증권(브로커리지/리테일)": 5
+    },
+    "topic_counts": {
+      "가계대출·부채": 19,
+      "감독·제재": 8,
+      "건전성·자본규제": 11,
+      "규제·가계부채": 3,
+      "금리·수수료·최고금리": 50,
+      "기업금융·익스포저": 9,
+      "디지털자산": 51,
+      "물가·경기지표": 1,
+      "부동산·PF": 12,
+      "불법사금융·불법추심·보이스피싱": 9,
+      "사고·사기·횡령": 7,
+      "상품·영업·예금금리": 12,
+      "서민금융·대환·채무조정": 21,
+      "소비자보호·민원·불완전판매": 1,
+      "업계동정·사회공헌": 3,
+      "연체·부실": 22,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 8,
+      "정책·제도개선": 6,
+      "증시·시장시황": 7,
+      "칼럼·오피니언": 19,
+      "해외·글로벌": 10,
+      "환율·외환": 8
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 38,
+        "relevance_prob": 0.8060945441574693,
+        "relevance_score": 37,
+        "sector": "거시·시장",
+        "title": "한은·예보 세종行…산은·수은·기은·금감원은 서울 잔류",
+        "url": "https://n.news.naver.com/mnews/article/421/0009360754?sid=101"
+      },
+      {
+        "cluster_size": 66,
+        "relevance_prob": 0.7928815243793245,
+        "relevance_score": 35,
+        "sector": "감독·제재",
+        "title": "한은·농협중앙회·KOTRA 등 174곳 지방행···금감원·국책은행은 서울...",
+        "url": "https://www.smartbizn.com/news/articleView.html?idxno=163290"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8804321115445854,
+        "relevance_score": 34,
+        "sector": "감독·제재",
+        "title": "정부, 한은 세종행 공식화…금감원·국책은행 3곳은 서울 잔류",
+        "url": "https://n.news.naver.com/mnews/article/374/0000551000?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7563604290606822,
+        "relevance_score": 34,
+        "sector": "감독·제재",
+        "title": "금융 지방이전 윤곽···한은·예보 세종, 농협 전북, 금감원·국책銀 ...",
+        "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262682"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7962563507101051,
+        "relevance_score": 32,
+        "sector": "은행",
+        "title": "[한은 금안보고서] 지방은행 연체율 시중은행 3배...유동성 관리 부담도...",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098480"
+      },
+      {
+        "cluster_size": 232,
+        "relevance_prob": 0.8805311250632839,
+        "relevance_score": 32,
+        "sector": "거시·시장",
+        "title": "[금융지도 재편] 금융위·한은 세종행, 금감원 서울 잔류⋯위기 대응 공...",
+        "url": "https://n.news.naver.com/mnews/article/031/0001086624?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6972640241661812,
+        "relevance_score": 26,
+        "sector": "입법·정책",
+        "title": "생산적 금융 속도전…은행, 기업대출 수익성·건전성 딜레마",
+        "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599203830400"
+      },
+      {
+        "cluster_size": 9,
+        "relevance_prob": 0.8005172423576832,
+        "relevance_score": 28,
+        "sector": "은행",
+        "title": "“서울 떠날 곳과 남을 곳 갈렸다”...한은 세종행, 3대 국책은행 ‘잔...",
+        "url": "https://www.ekn.kr/web/view.php?key=20261223024237239"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7006538118844611,
+        "relevance_score": 25,
+        "sector": "상호금융",
+        "title": "새마을금고, 5개 기관 특별관리에도 '연체채권 공시' 열외…가계대출 8...",
+        "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101867"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7045863319140939,
+        "relevance_score": 23,
+        "sector": "여전",
+        "title": "중금리대출 확대 나선 카드사… 내년 건전성 관리 시험대",
+        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733984"
+      }
+    ],
+    "no_topic_count": 5,
+    "sector_counts": {
+      "감독·제재": 3,
+      "거시·시장": 2,
+      "상호금융": 1,
+      "여전": 1,
+      "은행": 2,
+      "입법·정책": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 1,
+      "건전성·자본규제": 2,
+      "금리·수수료·최고금리": 1,
+      "기업금융·익스포저": 2,
+      "서민금융·대환·채무조정": 1,
+      "연체·부실": 1,
+      "자금시장·유동성": 1
+    }
+  }
+}

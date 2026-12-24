@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 6,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 29,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 5,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 0,
+  "candidate_hybrid_gray_keep_domain": 60,
+  "candidate_hybrid_gray_rule_drop": 362,
+  "candidate_hybrid_gray_rule_keep": 60,
+  "candidate_hybrid_keep_overseas_global_reference": 15,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 4,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 704,
+  "candidate_hybrid_model_drop": 124,
+  "candidate_hybrid_model_keep": 221,
+  "candidate_hybrid_model_keep_with_domain_anchor": 221,
+  "candidate_hybrid_negative_drop": 5,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 704,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-24",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 6,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 29,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 5,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 14,
+    "candidate_hybrid_drop_negative_signal": 5,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 362,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 60,
+    "candidate_hybrid_keep_overseas_global_reference": 15,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 4,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 704,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 2,
+    "candidate_hybrid_model_drop_prob_le_threshold": 124,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 221
+  },
+  "dropped_count": 547,
+  "input_count": 1553,
+  "kept_count": 1006,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1553,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 147,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "용인특례시, 19개 이양 특례사무 점검",
+      "url": "http://www.breaknews.com/1263559"
+    },
+    {
+      "title": "금리 올려도 가계대출 다시 증가...자영업자 이자 부담 '껑충'",
+      "url": "https://www.ytn.co.kr/_ln/0102_202612240131257811"
+    },
+    {
+      "title": "정부는 돈 풀고 한은은 금리 올리고 … 세종 간다고 정책 엇박자 풀리나...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350289.html"
+    },
+    {
+      "title": "가계대출 다시 늘고 금융불안지수 반등…비은행권 건전성 엇갈려",
+      "url": "https://www.businessplus.kr/news/articleView.html?idxno=121973"
+    },
+    {
+      "title": "[긴축 효과 점검] 상장사 44%, 영업이익으로 이자도 못 내…기업실적 양...",
+      "url": "https://www.ajunews.com/view/20261223142614511"
+    },
+    {
+      "title": "금리 0.75%P 올리면 수도권 집값 2년 뒤 9.6% 하락 효과",
+      "url": "http://www.newskr.kr/news/articleView.html?idxno=109203"
+    },
+    {
+      "title": "\"2년내 대출 목표치 6%p↑\"…인뱅, 중금리대출 확대 괜찮나",
+      "url": "https://www.mediapen.com/news/view/1146705"
+    },
+    {
+      "title": "롯데카드, 세 번째 매각도 장기화…고객 기반 회복 과제",
+      "url": "https://www.viva100.com/article/20261222500848"
+    },
+    {
+      "title": "대출 0.6% 늘었는데 연체 44.7% 폭증…자영업자 ‘빨간불’",
+      "url": "https://www.ekn.kr/web/view.php?key=20261223023377003"
+    },
+    {
+      "title": "[금안보고서] 금리 올려 집값 눌러도…빚 충격은 취약층으로",
+      "url": "https://www.asiatime.co.kr/article/20261223500171"
+    }
+  ]
+}
