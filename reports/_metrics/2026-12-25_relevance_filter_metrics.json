@@ -1,0 +1,94 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 3,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 34,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 0,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+  "candidate_hybrid_gray_keep_domain": 27,
+  "candidate_hybrid_gray_rule_drop": 226,
+  "candidate_hybrid_gray_rule_keep": 27,
+  "candidate_hybrid_keep_overseas_global_reference": 8,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 3,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 488,
+  "candidate_hybrid_model_drop": 41,
+  "candidate_hybrid_model_keep": 152,
+  "candidate_hybrid_model_keep_with_domain_anchor": 152,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 488,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-25",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 3,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 34,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 3,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 2,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 226,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 27,
+    "candidate_hybrid_keep_overseas_global_reference": 8,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 3,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 488,
+    "candidate_hybrid_model_drop_prob_le_threshold": 41,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 152
+  },
+  "dropped_count": 312,
+  "input_count": 990,
+  "kept_count": 678,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 990,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 50,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "신한카드, 내년 중 4000억 신종자본증권 발행…지주가 전액 인수",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49974"
+    },
+    {
+      "title": "금융지주계 카드 CEO 인선 일단락···새해 풀어야 할 숙제는?",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426023"
+    },
+    {
+      "title": "[인사] 농협금융, 은행은 안정·보험은 쇄신…백남성·김철회 전면에",
+      "url": "https://www.topdaily.kr/articles/113630"
+    },
+    {
+      "title": "강태영 2기 닻 올린다⋯'내실 경영·AX 성과' 시험대",
+      "url": "http://www.inews24.com/view/9991862"
+    },
+    {
+      "title": "개인사업자 대출연체율 1% 넘겨 역대 최고...\"고금리로 이자부담 누적\"",
+      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127373"
+    },
+    {
+      "title": "강태영 NH농협은행장 연임…출범 이후 두 번째, 임기 1년 연장",
+      "url": "https://www.greened.kr/news/articleView.html?idxno=358599"
+    },
+    {
+      "title": "강태영 농협은행장 연임…역대 최대 실적에 재신임",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517702"
+    },
+    {
+      "title": "하나금융, 2027년 조직개편 단행…생산적·포용금융 확대 및 AI 전환 가속",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751588"
+    },
+    {
+      "title": "[금융 人事 키워드] 농협은행 '2년 단임' 깬 강태영…재신임에 담긴 의...",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682327"
+    },
+    {
+      "title": "공공기관 이전에 경북 시·군 희비…김천 10곳·영천 2곳, 포항·경주 ‘...",
+      "url": "https://www.kbmaeil.com/article/20261225500018"
+    }
+  ]
+}

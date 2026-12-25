@@ -1,0 +1,367 @@
+{
+  "report_date": "2026-12-25",
+  "window_start": "2026-12-24T08:40:00+09:00",
+  "window_end": "2026-12-25T08:55:00+09:00",
+  "max_pages": 5,
+  "query_count": 51,
+  "saturated_query_count": 0,
+  "queries": [
+    {
+      "query": "대부업",
+      "pages_fetched": 1,
+      "items_in_window": 69,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "대부업 최고금리",
+      "pages_fetched": 1,
+      "items_in_window": 6,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "대부업 제재",
+      "pages_fetched": 1,
+      "items_in_window": 0,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "대부업 검사",
+      "pages_fetched": 1,
+      "items_in_window": 2,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "대부업법 위반",
+      "pages_fetched": 1,
+      "items_in_window": 2,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "대부업법 개정",
+      "pages_fetched": 1,
+      "items_in_window": 13,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "대부업 규제",
+      "pages_fetched": 1,
+      "items_in_window": 4,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "불법사금융 단속",
+      "pages_fetched": 1,
+      "items_in_window": 1,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "미등록대부",
+      "pages_fetched": 1,
+      "items_in_window": 2,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "채권추심 제재",
+      "pages_fetched": 1,
+      "items_in_window": 7,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "보이스피싱 피해",
+      "pages_fetched": 2,
+      "items_in_window": 137,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "금융권 연체율",
+      "pages_fetched": 1,
+      "items_in_window": 30,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "카드론 연체율",
+      "pages_fetched": 1,
+      "items_in_window": 3,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "저축은행 연체율",
+      "pages_fetched": 1,
+      "items_in_window": 14,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "새마을금고 건전성",
+      "pages_fetched": 1,
+      "items_in_window": 7,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "상호금융 연체율",
+      "pages_fetched": 1,
+      "items_in_window": 5,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "상호금융 건전성",
+      "pages_fetched": 1,
+      "items_in_window": 11,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "농협 상호금융",
+      "pages_fetched": 1,
+      "items_in_window": 95,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "수협 상호금융",
+      "pages_fetched": 1,
+      "items_in_window": 32,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "산림조합 금융",
+      "pages_fetched": 2,
+      "items_in_window": 117,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "새마을금고 PF",
+      "pages_fetched": 1,
+      "items_in_window": 1,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "신협 연체율",
+      "pages_fetched": 1,
+      "items_in_window": 3,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "신협 건전성",
+      "pages_fetched": 1,
+      "items_in_window": 0,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "은행 예대금리차",
+      "pages_fetched": 1,
+      "items_in_window": 3,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "가계부채 DSR",
+      "pages_fetched": 1,
+      "items_in_window": 6,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "한국은행 기준금리",
+      "pages_fetched": 2,
+      "items_in_window": 114,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "연준 기준금리 금융시장",
+      "pages_fetched": 1,
+      "items_in_window": 14,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "원달러 환율 금융시장",
+      "pages_fetched": 1,
+      "items_in_window": 16,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "국채금리 채권시장",
+      "pages_fetched": 1,
+      "items_in_window": 21,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "부동산 PF 저축은행",
+      "pages_fetched": 1,
+      "items_in_window": 5,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "회사채 스프레드",
+      "pages_fetched": 1,
+      "items_in_window": 1,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "ABCP 유동성",
+      "pages_fetched": 1,
+      "items_in_window": 0,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "IPO 주관 증권사",
+      "pages_fetched": 1,
+      "items_in_window": 8,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "공매도 제재 증권사",
+      "pages_fetched": 1,
+      "items_in_window": 0,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "불공정거래 과징금 금융위",
+      "pages_fetched": 1,
+      "items_in_window": 0,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "보험 킥스",
+      "pages_fetched": 1,
+      "items_in_window": 10,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "실손보험 보험료",
+      "pages_fetched": 1,
+      "items_in_window": 21,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "금감원 검사 은행",
+      "pages_fetched": 1,
+      "items_in_window": 70,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "금감원 제재 금융회사",
+      "pages_fetched": 1,
+      "items_in_window": 55,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "금융위 제도개선 금융권",
+      "pages_fetched": 1,
+      "items_in_window": 2,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "토큰증권 STO",
+      "pages_fetched": 2,
+      "items_in_window": 157,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "가상자산 거래소",
+      "pages_fetched": 2,
+      "items_in_window": 123,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "회사채 미매각",
+      "pages_fetched": 1,
+      "items_in_window": 0,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "저축은행 부실채권",
+      "pages_fetched": 1,
+      "items_in_window": 4,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "여신금융협회",
+      "pages_fetched": 1,
+      "items_in_window": 16,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "여신협회 카드수수료",
+      "pages_fetched": 1,
+      "items_in_window": 3,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "여신전문금융업",
+      "pages_fetched": 1,
+      "items_in_window": 6,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "캐피탈사 PF",
+      "pages_fetched": 1,
+      "items_in_window": 1,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "가맹점 수수료 카드사",
+      "pages_fetched": 1,
+      "items_in_window": 6,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "은행 가계대출",
+      "pages_fetched": 1,
+      "items_in_window": 86,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    },
+    {
+      "query": "은행 연체",
+      "pages_fetched": 2,
+      "items_in_window": 139,
+      "pub_date_parse_failures": 0,
+      "saturated": false
+    }
+  ]
+}

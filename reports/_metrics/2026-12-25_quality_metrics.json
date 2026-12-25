@@ -1,0 +1,263 @@
+{
+  "clusters": {
+    "cluster_count": 385,
+    "cluster_size_max": 87,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 3,
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 87,
+        "relevance_prob": 0.499137604208652,
+        "relevance_score": 14,
+        "sector": "디지털자산",
+        "title": "하나증권, 각자대표 체제로 조직 새판 … 정영균 'IB·운용' 박재현 'WM·...",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450054.html"
+      }
+    ],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 1035,
+    "displayed_articles": 280,
+    "final_tagged_representatives": 385,
+    "normalized_articles": 1448,
+    "raw_items": 1448,
+    "relevance_filtered_articles": 678,
+    "rule_filtered_articles": 990,
+    "tagged_before_cluster": 678
+  },
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T09:09:49.441656+09:00",
+  "publishers": {
+    "missing_publisher_count": 385,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 176,
+    "no_topic_ratio": 0.4571,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7735833463549978,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "월 2800만원 적자 추산…이정재가 220억 빌딩 사들인 이유는",
+        "url": "https://n.news.naver.com/mnews/article/014/0005624611?sid=103"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6733783624156755,
+        "relevance_score": 5,
+        "sector": "디지털자산",
+        "title": "크라켄 랩트비트코인(kBTC), 에이브 상장 관문 '타임락'…무제한 발행 권...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855060"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6066273617041256,
+        "relevance_score": 11,
+        "sector": "대부",
+        "title": "불법적으로 지급한 초과이자, 5년이면 돌려받지 못할까? [조광희의 판례...",
+        "url": "https://n.news.naver.com/mnews/article/015/0005369692?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6977102186492679,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "“10분 늦으면 끝장인데…AI 해킹 시대에 ‘회의’만 하는 韓”",
+        "url": "https://n.news.naver.com/mnews/article/262/0000019950?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7146943674333982,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "[오전 브리핑] 비트코인 6,524만원…오닉스·버터네트워크 해킹 잇따라",
+        "url": "http://coinreaders.com/281093"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7219124047084555,
+        "relevance_score": 9,
+        "sector": "대부",
+        "title": "‘우수 대부업’ 3곳, 5000억대 대출채권 ‘중복담보’…서민 자금줄 막...",
+        "url": "https://n.news.naver.com/mnews/article/032/0003491232?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5339402937328435,
+        "relevance_score": 10,
+        "sector": "기타",
+        "title": "[오늘의 신문] 美中 무역휴전 6개월 연장·대학생 공동행동 정치권 면담...",
+        "url": "http://kor.theasian.asia/archives/427121"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6783279582149705,
+        "relevance_score": 5,
+        "sector": "디지털자산",
+        "title": "월렛커넥트(WCT) 내부 침해로 고객 연락처 유출…지갑·개인키는 무사하...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855031"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8288632428001913,
+        "relevance_score": 14,
+        "sector": "기타",
+        "title": "유출 정보 팔리고, 피싱에 악용…‘다크웹’ 2차 피해 비상",
+        "url": "https://n.news.naver.com/mnews/article/028/0002838498?sid=105"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6875923814262419,
+        "relevance_score": 5,
+        "sector": "기타",
+        "title": "메타다오(META2), 전 세계 거래 95% 한국 쏠림…매출 90% 급감 속 4,648원...",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855023"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 25,
+      "거시·시장": 88,
+      "기타": 115,
+      "대부": 18,
+      "디지털자산": 49,
+      "보험": 7,
+      "상호금융": 18,
+      "여전": 5,
+      "은행": 26,
+      "입법·정책": 18,
+      "자산운용·연기금": 3,
+      "저축은행": 9,
+      "증권(브로커리지/리테일)": 1,
+      "핀테크·플랫폼": 2
+    },
+    "topic_counts": {
+      "가계대출·부채": 5,
+      "감독·제재": 8,
+      "건전성·자본규제": 7,
+      "규제·가계부채": 1,
+      "금리·수수료·최고금리": 73,
+      "기업금융·익스포저": 4,
+      "디지털자산": 50,
+      "부동산·PF": 4,
+      "불법사금융·불법추심·보이스피싱": 12,
+      "사고·사기·횡령": 5,
+      "상품·영업·예금금리": 6,
+      "서민금융·대환·채무조정": 8,
+      "업계동정·사회공헌": 3,
+      "연체·부실": 16,
+      "자금시장·유동성": 3,
+      "정책·제도개선": 2,
+      "증시·시장시황": 7,
+      "칼럼·오피니언": 14,
+      "해외·글로벌": 20,
+      "환율·외환": 14
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9298091448652825,
+        "relevance_score": 47,
+        "sector": "저축은행",
+        "title": "시행사 자기자본 평균 3%인데 내년 기준은 5%…저축은행·캐피탈 PF 막힌...",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358596"
+      },
+      {
+        "cluster_size": 37,
+        "relevance_prob": 0.7987244982458163,
+        "relevance_score": 30,
+        "sector": "대부",
+        "title": "새도약기금, 대부업권 채권 매입가 인상…대형 3사 1조 매각 의사",
+        "url": "https://www.ajunews.com/view/20261224142346220"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.9111477502907612,
+        "relevance_score": 31,
+        "sector": "거시·시장",
+        "title": "한은 \"기준금리 0.75%p 인상하면 서울 아파트값 2년 후 11.3% 하락\"",
+        "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603221"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9014194966253499,
+        "relevance_score": 35,
+        "sector": "거시·시장",
+        "title": "정부, 한국은행 세종시 이전 결정 …법·절차 흠결 많고 독립성 위협[홍...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002741596?sid=110"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6339679368681038,
+        "relevance_score": 24,
+        "sector": "대부",
+        "title": "3개 대형 매입채권추심업체, 1조원 규모 채권 매각 표명 ... 장기연체자...",
+        "url": "http://www.efnews.co.kr/news/articleView.html?idxno=135063"
+      },
+      {
+        "cluster_size": 18,
+        "relevance_prob": 0.8876180931277811,
+        "relevance_score": 27,
+        "sector": "감독·제재",
+        "title": "한은 세종行 강행부터 금감원 2인자 농협금융行까지…커지는 '관치금융...",
+        "url": "https://www.newspim.com/news/view/20261224000930"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8233135669845976,
+        "relevance_score": 26,
+        "sector": "감독·제재",
+        "title": "'소통할 적임자 맞나'…금감원 노조, 29일부터 안창국 출근 저지 투쟁",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451215"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8522887621561621,
+        "relevance_score": 26,
+        "sector": "입법·정책",
+        "title": "금감원, 예·적금 우대금리 조건, 검색화면서 바로 비교 추진...'금융상...",
+        "url": "https://www.thebigdata.co.kr/view.php?ud=202612241035505173d0a8833aad_23"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8015377290743068,
+        "relevance_score": 24,
+        "sector": "감독·제재",
+        "title": "찾아오는 금감원·불러 모으는 한은…서울 잔류 가른 결정적 이유는",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451243"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9074659719132038,
+        "relevance_score": 21,
+        "sector": "은행",
+        "title": "금감원·국책은행은 서울에 남는데…한국은행 세종 이전 추진에 커지는...",
+        "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633587"
+      }
+    ],
+    "no_topic_count": 3,
+    "sector_counts": {
+      "감독·제재": 3,
+      "거시·시장": 2,
+      "대부": 2,
+      "은행": 1,
+      "입법·정책": 1,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 2,
+      "부동산·PF": 2,
+      "불법사금융·불법추심·보이스피싱": 1,
+      "상품·영업·예금금리": 1,
+      "서민금융·대환·채무조정": 1
+    }
+  }
+}
