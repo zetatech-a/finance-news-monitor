@@ -110,16 +110,21 @@ def _report_article(title: str, *, score=None, prob=None) -> Article:
     return article
 
 
-def test_low_confidence_misc_articles_are_not_rendered_in_html_report():
+def test_low_confidence_misc_articles_are_only_in_the_folded_list():
+    """저신뢰 기타는 카드와 Top 10에 없고, 접은 목록에는 있다(show-hidden-issues U1)."""
     low_misc = TaggedArticle(_report_article("저신뢰 기타 기사", score=2, prob=0.20), ["기타"], [], [])
     blank_misc = TaggedArticle(_report_article("빈 확률 기타 기사", score=2), ["기타"], [], [])
     high_misc = TaggedArticle(_report_article("고신뢰 기타 기사", score=7), ["기타"], [], [])
 
     html = render_html(datetime(2026, 5, 11), [low_misc, blank_misc, high_misc], [])
 
-    assert "저신뢰 기타 기사" not in html
-    assert "빈 확률 기타 기사" not in html
-    assert "고신뢰 기타 기사" in html
+    cards, folded = html.split("<details class='folded'")
+    folded = folded.split("</details>")[0]
+    for title in ("저신뢰 기타 기사", "빈 확률 기타 기사"):
+        assert title not in cards
+        assert title in folded
+    assert "고신뢰 기타 기사" in cards
+    assert "고신뢰 기타 기사" not in folded
 
 
 def test_low_confidence_misc_articles_are_not_rendered_in_top_issues():

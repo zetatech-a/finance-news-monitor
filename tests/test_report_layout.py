@@ -373,3 +373,50 @@ def test_five_related_articles_need_no_fold():
         {"title": f"관련 {n}", "link": f"https://rel.example.com/{n}", "press": ""} for n in range(5)
     ]
     assert "<details class='related-more'>" not in render_html(BASE, [item], [])
+
+
+# --- 업권을 정하지 못한 이슈의 접은 목록 (docs/plans/show-hidden-issues.md U1) ---
+
+
+def _unsorted(idx: int, size: int = 1) -> TaggedArticle:
+    item = _tagged(idx, sector="기타", topics=[])
+    item.article.relevance_score = 1
+    item.article.cluster_size = size
+    return item
+
+
+def _titles(items: list[TaggedArticle]) -> list[str]:
+    return [item.article.title for item in items]
+
+
+def test_cards_and_folded_list_together_hold_every_issue():
+    items = [_tagged(1, sector="은행"), *(_unsorted(i) for i in range(100, 200))]
+    items += [_tagged(i, sector="기타") for i in range(200, 215)]  # 고신뢰 기타도 10건만 카드가 된다
+    page = render_html(BASE, items, [])
+    cards, folded = page.split("<details class='folded'")
+    top_and_sector_cards = cards.split('id="sec-TOP"')[1].split("<section data-group id='sec-", 1)[1]
+    assert top_and_sector_cards.count("<article class='card'") == 11
+    assert folded.count("<li data-folded-row") == 105
+    assert "업권을 정하지 못한 이슈 <span id='foldedCount'>105</span>건" in folded
+    assert all(f"기사 {i} &lt;b&gt;제목&lt;/b&gt; &amp; 특수문자" in folded for i in range(100, 200))
+    assert "<b>제목" not in page
+    assert "<details class='folded' open" not in page
+
+
+def test_folded_list_is_ordered_by_article_count():
+    items = [_unsorted(1), _unsorted(2, size=3), _unsorted(3, size=41)]
+    assert _titles(report_module.folded_report_items(items)) == _titles([items[2], items[1], items[0]])
+    page = render_html(BASE, items, [])
+    assert "기사 41건" in page and "기사 1건" not in page
+
+
+def test_folded_list_changes_nothing_else():
+    shown = [_tagged(1), _tagged(2, sector="은행")]
+    hidden = [_unsorted(9)]
+    assert "id='foldedIssues'" not in render_html(BASE, shown, [])
+    with_hidden = render_html(BASE, shown + hidden, [])
+    start = with_hidden.index("<details class='folded'")
+    end = with_hidden.index("</details>", start) + len("</details>")
+    assert with_hidden[:start] + with_hidden[end:] == render_html(BASE, shown, [])
+    assert render_markdown(BASE, shown + hidden, []) == render_markdown(BASE, shown, [])
+    assert _titles(report_module.visible_report_items(shown + hidden)) == _titles(shown)

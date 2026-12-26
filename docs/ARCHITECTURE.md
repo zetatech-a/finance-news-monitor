@@ -248,6 +248,7 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
                           article.summary_lines만 채우고 description은 건드리지 않는다.
 14. build_quality_metrics()  [pipeline/quality.py] → reports/_metrics/*_quality_metrics.json
 15. keyword_trends() + render_markdown() + render_html() + write_report() + write_index()
+                          HTML만: 카드가 없는 이슈(업권 미정)를 folded_report_items()가 접은 목록으로 모두 싣는다
 ```
 
 ### 요약이 분류에 미치는 영향 (중요)

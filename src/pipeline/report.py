@@ -604,6 +604,25 @@ def visible_report_items(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
     return [item for sector in ordered_sectors for item in by_sector.get(sector, [])]
 
 
+def _cluster_size(article: Any) -> int:
+    try:
+        return int(_field(article, "cluster_size") or 1)
+    except (TypeError, ValueError):
+        return 1
+
+
+def folded_report_items(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
+    """카드로 나오지 않는 이슈. HTML이 접은 목록에 큰 것부터 모두 싣는다.
+
+    `visible_report_items`와 합치면 넘겨받은 이슈 전부다(빠지는 이슈 0개).
+    """
+    shown = {id(item) for item in visible_report_items(tagged)}
+    return sorted(
+        (item for item in tagged if id(item) not in shown),
+        key=lambda x: (-_cluster_size(x.article), -_ts_dt(getattr(x.article, "pub_date", None))),
+    )
+
+
 def top_report_items(
     tagged: list[TaggedArticle], limit: int = 10
 ) -> list[TaggedArticle]:
@@ -711,6 +730,31 @@ def _related_html(related_articles: list[Any], primary_link: str) -> str:
     return result
 
 
+def _folded_html(items: list[TaggedArticle]) -> str:
+    """업권을 정하지 못해 카드가 없는 이슈의 접은 목록. 한 줄에 제목·언론사·기사 수."""
+    if not items:
+        return ""
+    rows: list[str] = []
+    for item in items:
+        a = item.article
+        title, press, link, size = a.title or "", _get_press(a), _primary_link(a), _cluster_size(a)
+        label = _h(title)
+        if link:
+            label = f"<a href='{_h(link)}' target='_blank' rel='noopener noreferrer'>{label}</a>"
+        meta = " · ".join(part for part in (press, f"기사 {size}건" if size > 1 else "") if part)
+        hay = " ".join([title, press, *(item.topics or [])])
+        rows.append(
+            f"<li data-folded-row data-hay='{_h(hay)}' data-topics='{_h('|'.join(item.topics or []))}'>"
+            f"{label} <span class='count'>{_h(meta)}</span></li>"
+        )
+    return (
+        "<details class='folded' id='foldedIssues'>"
+        f"<summary>업권을 정하지 못한 이슈 <span id='foldedCount'>{len(items)}</span>건</summary>"
+        "<div class='note'>자동으로 업권을 붙이지 못해 카드로 싣지 않은 이슈입니다. 기사가 많은 순서입니다.</div>"
+        "<ul class='folded__list'>" + "".join(rows) + "</ul></details>"
+    )
+
+
 def render_html(
     report_date: datetime,
     tagged: list[TaggedArticle],
@@ -776,11 +820,7 @@ def render_html(
 
         rel = _relevance_value(a)
         cluster_id = _field(a, "cluster_id")
-        cluster_size = _field(a, "cluster_size")
-        try:
-            cluster_size_int = int(cluster_size or 1)
-        except (TypeError, ValueError):
-            cluster_size_int = 1
+        cluster_size_int = _cluster_size(a)
         related_articles = _field(a, "related_articles") or []
         if not isinstance(related_articles, list):
             related_articles = []
@@ -965,6 +1005,7 @@ def render_html(
       <div id="emptyState" class="note empty-state" style="display:none;">필터 조건에 맞는 기사가 없습니다. 검색어/필터를 조정해 보세요.</div>
       <section data-group id="sec-TOP"><div class="section-head section-head--top"><h2>오늘의 Top 이슈 10<span class="count">{len(top_items) if top_items else 0}</span></h2><div class="note">전 금융권 주요 기사 중 대부·시장 영향도가 큰 이슈 우선</div></div><div class="grid">{top_cards}</div><div class='load-more-wrap'><button class='btn' type='button' data-load-more data-offset='20'>더보기</button></div></section>
       {''.join(sector_sections)}
+      {_folded_html(folded_report_items(tagged))}
       <section data-group id="sec-KW"><div class="section-head"><h2>키워드 트렌드</h2><div class="note">상위 20개</div></div>{chips_html}</section>
       <div class="footer">본 리포트는 Naver News Search API 기반으로 자동 생성되었습니다.<br>AI가 기사 본문을 3줄로 정리한 경우 <strong>AI 핵심 요약</strong>으로 표시하며, AI 요약이 적용되지 않은 경우 <strong>기사 미리보기</strong>를 표시합니다.</div>
     </main>

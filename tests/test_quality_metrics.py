@@ -321,4 +321,6 @@ def test_report_helpers_are_deterministic_and_match_html_visibility():
     assert html.count("<article class='card' data-card") == len(first_visible) + len(
         first_top
     )
-    assert "low misc hidden" not in html
+    cards, folded = html.split("<details class='folded'")
+    assert "low misc hidden" not in cards  # 카드가 아니라 접은 목록에만 있다
+    assert "low misc hidden" in folded

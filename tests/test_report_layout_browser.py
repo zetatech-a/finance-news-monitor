@@ -437,3 +437,80 @@ def test_filters_search_sort_favorites_and_theme_still_work(browser, report_file
     assert page.evaluate("() => document.querySelectorAll(\"a.btn.primary\").length") > 0
     assert page.evaluate("() => document.querySelectorAll('.actions a').length") > 0
     page.close()
+
+
+# --- 업권을 정하지 못한 이슈의 접은 목록 (docs/plans/show-hidden-issues.md U1) ---
+
+
+@pytest.fixture(scope="module")
+def folded_file(tmp_path_factory) -> Path:
+    shown = [TaggedArticle(_article(i, ai=False, long_title=False), ["은행"], ["연체·부실"], []) for i in range(3)]
+    hidden = []
+    for i in range(100, 200):
+        article = _article(i, ai=False, long_title=False)
+        article.title = f"빠지던 이슈 {i}번" + (" 희귀낱말" if i == 150 else "")
+        article.relevance_score = 1
+        article.cluster_size = 41 if i == 170 else 1
+        hidden.append(TaggedArticle(article, ["기타"], [], []))
+    path = tmp_path_factory.mktemp("folded") / "report.html"
+    path.write_text(render_html(BASE, shown + hidden, []), encoding="utf-8")
+    return path
+
+
+def _folded_state(page) -> dict:
+    page.wait_for_timeout(260)  # 검색 debounce(150ms)와 그리기
+    return page.evaluate(
+        """() => {
+          const box = document.getElementById('foldedIssues');
+          return {
+            open: box.open, hidden: box.hidden, count: document.getElementById('foldedCount').textContent,
+            rows: Array.from(box.querySelectorAll('li')).filter(li => !li.hidden).length,
+            empty: document.getElementById('emptyState').style.display !== 'none',
+            result: document.getElementById('resultCount').textContent,
+          };
+        }"""
+    )
+
+
+def test_folded_list_holds_every_uncarded_issue_and_starts_closed(browser, folded_file):
+    page = browser.new_page()
+    page.goto(folded_file.as_uri())
+    state = _folded_state(page)
+    assert state == {"open": False, "hidden": False, "count": "100", "rows": 100, "empty": False,
+                     "result": "전체 3건"}
+    page.click("#foldedIssues summary")
+    titles = page.locator("#foldedIssues li").all_inner_texts()
+    assert len(titles) == 100 and page.locator("#foldedIssues li").last.is_visible()
+    assert "170번" in titles[0] and "기사 41건" in titles[0]  # 기사가 많은 것부터
+    page.close()
+
+
+def test_search_that_only_matches_the_folded_list_opens_it(browser, folded_file):
+    page = browser.new_page()
+    page.goto(folded_file.as_uri())
+    page.fill("#searchInput", "희귀낱말")
+    state = _folded_state(page)
+    assert (state["open"], state["count"], state["rows"], state["empty"]) == (True, "1", 1, False)
+    assert state["result"] == "검색 결과 0건 · 업권 미정 1건"
+
+    page.fill("#searchInput", "없는낱말")
+    state = _folded_state(page)
+    assert (state["hidden"], state["empty"]) == (True, True)
+
+    page.fill("#searchInput", "")
+    state = _folded_state(page)
+    assert (state["open"], state["count"], state["result"]) == (False, "100", "전체 3건")
+    page.close()
+
+
+def test_card_only_filters_hide_the_folded_list(browser, folded_file):
+    page = browser.new_page()
+    page.goto(folded_file.as_uri())
+    page.check("#topOnly")
+    assert _folded_state(page)["hidden"] is True
+    page.uncheck("#topOnly")
+    page.click("[data-sector-pill][data-sector='은행']")
+    assert _folded_state(page)["hidden"] is True
+    page.click("[data-sector-pill][data-sector='ALL']")
+    assert _folded_state(page)["hidden"] is False
+    page.close()

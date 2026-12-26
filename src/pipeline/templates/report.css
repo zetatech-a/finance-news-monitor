@@ -395,6 +395,14 @@ section[data-group] + section[data-group]{ margin-top:26px; }
 .related-more{ margin:6px 0 0; }
 .related-more summary{ cursor:pointer; padding:4px 0; color:var(--text-secondary); font-size:12px; }
 .related a:hover{ color:var(--accent-hover); text-decoration:underline; }
+/* 업권을 정하지 못한 이슈 — 카드 대신 한 줄씩, 접어서 둔다 */
+.folded{ margin:18px 0; padding:12px 14px; border:1px solid var(--border); border-radius:var(--radius-card); background:var(--surface); }
+.folded summary{ cursor:pointer; font-weight:700; color:var(--text-primary); }
+.folded .note{ margin:8px 0; }
+.folded__list{ margin:0; padding-left:20px; }
+.folded__list li{ margin:6px 0; overflow-wrap:anywhere; }
+.folded__list a{ color:var(--text-primary); text-decoration:none; }
+.folded__list a:hover{ color:var(--accent-hover); text-decoration:underline; }
 
 /* 카드 높이가 서로 달라도 링크 줄은 하단에 정렬된다. */
 .card__actions{ margin-top:auto; }

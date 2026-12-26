@@ -33,8 +33,30 @@ Good: `exit=0`, golden `filter_precision` and `candidate_recall` at 1.0, and clu
 
 - **Compare before and after.** Run it on `main` first, then on your branch, and paste both lines in the PR. A changed number needs a reason.
 - Clustering changes: also run `python -m scripts.measure_clusters $(ls reports/_candidates/2026-12-{09,1?,20,21,22}_candidates.csv)` on both. It prints per day the visible issues, the articles in large clusters whose headline does not name the issue (`unsupported`), and the largest cluster. 14 days take about a minute.
-- Report page or email layout changes: run `python -m pytest -q tests/test_report_layout.py tests/test_report_templates.py`. There is no offline page preview yet; add one here when a unit builds it.
+- Report page or email layout changes: run `python -m pytest -q tests/test_report_layout.py tests/test_report_templates.py`, then build the page below and look at it.
 - `python -m src.run_daily --dry_run` only prints the collection window. It proves nothing about articles. Never run `run_daily` without `--dry_run` here.
+
+## See the report page of a real collection day
+
+Reaches: `render_html`, its CSS and JavaScript. No AI summaries, and press names are missing because the stored day does not hold them.
+
+```bash
+D=$(mktemp -d); CSV=$(ls reports/_candidates/*_candidates.csv | tail -1)
+python - "$CSV" "$D/report.html" <<'EOF'
+import sys
+from datetime import datetime
+from pathlib import Path
+from scripts.evaluate_loan_news import load_rows, replay
+from src.pipeline.report import folded_report_items, render_html, visible_report_items
+path = Path(sys.argv[1])
+_, issues = replay(load_rows(path), recorded=True)
+Path(sys.argv[2]).write_text(render_html(datetime.fromisoformat(path.name[:10]), issues, []), encoding="utf-8")
+print(len(issues), "issues =", len(visible_report_items(issues)), "cards +", len(folded_report_items(issues)), "folded")
+EOF
+echo "$D/report.html"
+```
+
+Good: the numbers add up, so no issue is missing from the page. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself.
 
 ## Collect from a fake news API
 
