@@ -1,11 +1,10 @@
 {
+  "owner": "zetatech-a",
   "allowed_authors": [
     "zetatech-a"
   ],
   "protected_paths": [
-    "src/notify_email.py",
-    "models/**",
-    ".env.example"
+    "models/**"
   ],
   "protected_sections": {
     "AGENTS.md": [
@@ -16,8 +15,26 @@
       "Never"
     ]
   },
+  "guarded_paths": [
+    "src/notify_email.py",
+    "scripts/phase5_delivery.py",
+    ".env.example"
+  ],
+  "safety_tests": [
+    "tests/test_email_retry.py",
+    "tests/test_phase5_delivery.py"
+  ],
   "required_reviewers": [
     "chatgpt-codex-connector[bot]"
   ],
-  "review_timeout_hours": 24
+  "review_timeout_hours": 6,
+  "operating_workflows": [
+    "daily.yml",
+    "train_model.yml"
+  ],
+  "operating_minutes": [
+    58,
+    59,
+    0
+  ]
 }

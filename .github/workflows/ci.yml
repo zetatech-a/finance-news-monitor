@@ -1,6 +1,8 @@
 name: ci
 
 on:
+  # gate-merge는 GITHUB_TOKEN으로 병합해 push 실행이 생기지 않는다. 병합 뒤 main 검사는 이걸로 부른다.
+  workflow_dispatch:
   pull_request:
   push:
     branches: [main]
