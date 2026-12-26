@@ -1,0 +1,71 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 0,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 24,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 0,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 0,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 0,
+  "candidate_hybrid_gray_keep_domain": 11,
+  "candidate_hybrid_gray_rule_drop": 60,
+  "candidate_hybrid_gray_rule_keep": 11,
+  "candidate_hybrid_keep_overseas_global_reference": 10,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 5,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 88,
+  "candidate_hybrid_model_drop": 15,
+  "candidate_hybrid_model_keep": 33,
+  "candidate_hybrid_model_keep_with_domain_anchor": 33,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 88,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-26",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 24,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 7,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 60,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 11,
+    "candidate_hybrid_keep_overseas_global_reference": 10,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 5,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 88,
+    "candidate_hybrid_model_drop_prob_le_threshold": 15,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 33
+  },
+  "dropped_count": 108,
+  "input_count": 255,
+  "kept_count": 147,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 255,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 5,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "공공기관 이전에 경북 시·군 희비…김천 10곳·영천 2곳, 포항·경주 ‘...",
+      "url": "https://www.kbmaeil.com/article/20261225500018"
+    },
+    {
+      "title": "내년 美증시 시각 '극과 극'…전망 격차 금융위기 이후 두번째",
+      "url": "https://www.goodnews1.com/news/articleView.html?idxno=467972"
+    },
+    {
+      "title": "“새해 실손보험료 또 9.2% 오른다”…해약 고민된다면 오늘부터 ‘이것...",
+      "url": "https://www.mk.co.kr/article/12242780"
+    },
+    {
+      "title": "[​리딩뱅크에서 리딩플랫폼으로, ​1등 금융 기준 다시 세운다①] '이재...",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=760871"
+    },
+    {
+      "title": "[경제진단] 평균 대출 줄었는데 연체율은 늘었다…1인 자영업자의 겨울",
+      "url": "https://www.ppss.kr/news/articleView.html?idxno=328645"
+    }
+  ]
+}
