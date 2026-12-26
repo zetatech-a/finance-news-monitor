@@ -2,11 +2,14 @@ from __future__ import annotations
 
 import hashlib
 import html
+import math
 import re
 from collections import Counter
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 from typing import Any
+
+import numpy as np
 
 from src.pipeline.fields import field_value as _article_field
 from src.pipeline.filtering import is_blocked_source_url
@@ -948,6 +951,46 @@ def _admits_to_lending_cluster(
     return False
 
 
+# Single-link matching lets one shared word chain different news into one large cluster.
+# How the cut was chosen: docs/ARCHITECTURE.md, step 9.
+_SPLIT_MIN_SIZE = 20
+_SPLIT_SIMILARITY = 0.15
+
+
+def _title_bigrams(title: str) -> set[str]:
+    """Two-letter pieces of each word, so 금리가/금리를/대출금리 still share evidence."""
+    words = _TOKEN_RE.findall(_normalize_title(title))
+    return {word[i:i + 2] for word in words for i in range(len(word) - 1)}
+
+
+def _split_by_headline(cluster: list[int], bigrams: list[set[str]], day_counts: Counter[str]) -> list[list[int]]:
+    """Regroup one large cluster by average headline similarity (cosine, rarer in the day weighs more)."""
+    columns = {gram: n for n, gram in enumerate(sorted(set().union(*(bigrams[idx] for idx in cluster))))}
+    vectors = np.zeros((len(cluster), len(columns) + 1))
+    for row, idx in enumerate(cluster):
+        for gram in bigrams[idx]:
+            vectors[row, columns[gram]] = math.log((1 + len(bigrams)) / (1 + day_counts[gram])) + 1
+        if not bigrams[idx]:
+            vectors[row, -1] = 1.0
+    vectors /= np.linalg.norm(vectors, axis=1, keepdims=True)
+    similarity = vectors @ vectors.T
+    np.fill_diagonal(similarity, -1.0)
+    groups = [[idx] for idx in cluster]
+    while True:
+        a, b = sorted(divmod(int(similarity.argmax()), len(cluster)))
+        if similarity[a, b] < _SPLIT_SIMILARITY:
+            break
+        size_a, size_b = len(groups[a]), len(groups[b])
+        merged = (similarity[a] * size_a + similarity[b] * size_b) / (size_a + size_b)
+        # Merged-away rows hold -1 everywhere and must stay out of later averages.
+        merged[(similarity[a] < 0) | (similarity[b] < 0)] = -1.0
+        similarity[a], similarity[:, a] = merged, merged
+        similarity[b], similarity[:, b] = -1.0, -1.0
+        groups[a] += groups[b]
+        groups[b] = []
+    return sorted(sorted(group) for group in groups if group)
+
+
 def cluster_tagged_articles(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
     features = [_build_cluster_features(item) for item in tagged]
     index_clusters: list[list[int]] = []
@@ -983,6 +1026,20 @@ def cluster_tagged_articles(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
             index_clusters.append([idx])
         else:
             target.append(idx)
+
+    if any(len(cluster) >= _SPLIT_MIN_SIZE for cluster in index_clusters):
+        bigrams = [_title_bigrams(_article_title(item)) for item in tagged]
+        day_counts = Counter(gram for grams in bigrams for gram in grams)
+        index_clusters = [
+            part
+            for cluster in index_clusters
+            for part in (
+                _split_by_headline(cluster, bigrams, day_counts)
+                # Lending clusters already require agreement between members.
+                if len(cluster) >= _SPLIT_MIN_SIZE and not any(strict[idx] for idx in cluster)
+                else [cluster]
+            )
+        ]
 
     clusters = [[tagged[idx] for idx in cluster] for cluster in index_clusters]
 

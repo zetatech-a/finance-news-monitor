@@ -228,6 +228,11 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
                           headline alone gives them (a snippet mention is not the issue);
                           `finance:delinquent_debt_purchase` needs the programme name in the
                           headline and may take the buyer from the snippet.
+                          Clusters of 20+ articles are regrouped by headline similarity
+                          (average cosine of letter pairs, rarer in the day weighs more,
+                          cut at 0.15), so one shared word cannot chain different stories.
+                          Lending clusters are left alone. The cut comes from the stored days
+                          2026-11-25..12-22; a higher one breaks up the 11-27 rate decision.
                           Measure with `python -m scripts.measure_clusters <candidate CSVs>`
 10. apply_extractive_summaries()  [run_daily.py] newest-first; cache hit → reuse;
                           else fetch_html + extract_main_text + summarize_with_fallback
