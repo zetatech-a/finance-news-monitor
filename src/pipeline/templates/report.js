@@ -16,6 +16,12 @@
   const topicPills = Array.from(document.querySelectorAll("[data-topic-pill]"));
   const cards = Array.from(document.querySelectorAll("[data-card]"));
   const groups = Array.from(document.querySelectorAll("[data-group]"));
+  const folded = document.getElementById("foldedIssues");
+  const foldedCount = document.getElementById("foldedCount");
+  const foldedRows = Array.from(document.querySelectorAll("[data-folded-row]")).map(el => ({
+    el, hay: (el.dataset.hay || "").toLowerCase(), topics: (el.dataset.topics || "").split("|").filter(Boolean)
+  }));
+  let foldedOpenedBySearch = false;
   const PAGE_SIZE = 20;
   const SEARCH_DEBOUNCE_MS = 150;
 
@@ -157,6 +163,33 @@
     return totalMatched;
   }
 
+  // 업권을 정하지 못한 이슈의 접은 목록. 카드 건수에는 넣지 않고 따로 센다.
+  function applyFolded(cardsMatched){
+    if(!folded) return 0;
+    const qTokens = (search?.value || "").trim().toLowerCase().split(/\s+/).filter(Boolean);
+    // Top·저장·업권은 카드에만 있는 구분이다. 업권 "기타"는 이 목록도 함께 보인다.
+    const applies = !(topOnly && topOnly.checked) && !(favOnly && favOnly.checked)
+      && (activeSector === "ALL" || activeSector === "기타");
+    let matched = 0;
+    foldedRows.forEach(row => {
+      const topicOk = activeTopic === "ALL" || row.topics.includes(activeTopic)
+        || (activeTopic === NO_TOPIC_TOKEN && row.topics.length === 0);
+      const ok = applies && topicOk && (!qTokens.length || qTokens.some(tok => row.hay.includes(tok)));
+      row.el.hidden = !ok;
+      if(ok) matched += 1;
+    });
+    folded.hidden = matched === 0;
+    if(foldedCount) foldedCount.textContent = String(matched);
+    // 이 목록에만 맞는 것이 있으면 펼친다. 검색을 지우면 우리가 펼친 것만 도로 접는다.
+    if(qTokens.length && cardsMatched === 0 && matched > 0){
+      if(!folded.open){ folded.open = true; foldedOpenedBySearch = true; }
+    } else if(foldedOpenedBySearch){
+      folded.open = false;
+      foldedOpenedBySearch = false;
+    }
+    return qTokens.length ? matched : 0;
+  }
+
   function applyDomState(totalMatched){
     groupMetas.forEach(g => {
       const matchedOrdered = g.orderedCards.filter(meta => meta.isMatch);
@@ -184,13 +217,15 @@
       const showGroup = matchedCount > 0;
       if((g.el.style.display !== "none") !== showGroup) g.el.style.display = showGroup ? "" : "none";
     });
-    if (emptyState) emptyState.style.display = totalMatched > 0 ? "none" : "";
+    const foldedMatched = applyFolded(totalMatched);
+    if (emptyState) emptyState.style.display = (totalMatched > 0 || foldedMatched > 0) ? "none" : "";
     if (resultCount){
       // 같은 기사가 Top 섹션과 업권 섹션에 각각 렌더되므로 기사 단위로 센다.
       const matched = new Set();
       cardMetas.forEach(meta => { if(meta.isMatch) matched.add(cardKey(meta)); });
       const label = (matched.size === totalArticleCount) ? "전체 " : "검색 결과 ";
-      resultCount.textContent = label + matched.size + "건";
+      resultCount.textContent = label + matched.size + "건"
+        + (foldedMatched ? " · 업권 미정 " + foldedMatched + "건" : "");
     }
   }
 
