@@ -5,6 +5,7 @@ import logging
 import mimetypes
 import os
 import smtplib
+import ssl
 import sys
 import time
 from datetime import date
@@ -50,10 +51,10 @@ def _send_message_once(
     recipients: list[str],
     timeout: float,
 ) -> None:
-    # STARTTLS (587)
+    # STARTTLS (587). 인자 없는 starttls()는 서버 인증서와 호스트 이름을 확인하지 않는다.
     with smtplib.SMTP(host, port, timeout=timeout) as server:
         server.ehlo()
-        server.starttls()
+        server.starttls(context=ssl.create_default_context())
         server.login(user, password)
         # smtplib은 일부 수신자만 거부돼도 예외 없이 dict로 반환하므로 직접 실패 처리한다.
         refused = server.send_message(message, to_addrs=recipients)

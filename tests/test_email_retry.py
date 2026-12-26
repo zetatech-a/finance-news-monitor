@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import logging
 import smtplib
+import ssl
 from pathlib import Path
 
 import pytest
@@ -40,7 +41,8 @@ class FakeSMTP:
     def ehlo(self):
         return None
 
-    def starttls(self):
+    def starttls(self, *, context=None):
+        type(self).tls_context = context
         return None
 
     def login(self, user, password):
@@ -63,6 +65,7 @@ def reset_fake_smtp():
     FakeSMTP.refused = {}
     FakeSMTP.sent_message = None
     FakeSMTP.sent_to_addrs = None
+    FakeSMTP.tls_context = None
 
 
 def test_retries_transient_smtp_failure_then_succeeds(monkeypatch):
@@ -104,6 +107,36 @@ def test_single_send_hides_recipient_list_from_headers(monkeypatch):
     headers = str(FakeSMTP.sent_message)
     assert "one@example.com" not in headers
     assert "two@example.com" not in headers
+
+
+def test_starttls_verifies_server_certificate_and_hostname(monkeypatch):
+    _set_required_mail_env(monkeypatch)
+    monkeypatch.setattr(notify_email.smtplib, "SMTP", FakeSMTP)
+
+    notify_email.send_email("subject", "body", attachments=[])
+
+    assert FakeSMTP.tls_context.verify_mode == ssl.CERT_REQUIRED
+    assert FakeSMTP.tls_context.check_hostname is True
+
+
+def test_untrusted_server_certificate_stops_before_login(monkeypatch):
+    _set_required_mail_env(monkeypatch)
+    logins = []
+
+    class UntrustedSMTP(FakeSMTP):
+        def starttls(self, *, context=None):
+            raise ssl.SSLCertVerificationError("self-signed certificate")
+
+        def login(self, user, password):
+            logins.append(user)
+
+    monkeypatch.setattr(notify_email.smtplib, "SMTP", UntrustedSMTP)
+    monkeypatch.setattr(notify_email.time, "sleep", lambda seconds: None)
+
+    with pytest.raises(RuntimeError, match="SSLCertVerificationError"):
+        notify_email.send_email("subject", "body", attachments=[])
+
+    assert logins == []
 
 
 def test_refused_recipients_raise_and_retry(monkeypatch):

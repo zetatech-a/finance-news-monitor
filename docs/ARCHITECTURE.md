@@ -128,7 +128,7 @@ read anywhere in this codebase.
 | `NAVER_HTTP_TIMEOUT_SECONDS` | No | Naver API timeout (default 10, max 60) |
 | `NAVER_RETRY_ATTEMPTS` | No | Naver API retry count (default 3, max 5) |
 | `NAVER_RETRY_BACKOFF_SECONDS` | No | Naver API retry backoff base (default 1, max 30) |
-| `SMTP_HOST` / `SMTP_PORT` | For email | SMTP server (STARTTLS, typically 587) |
+| `SMTP_HOST` / `SMTP_PORT` | For email | SMTP server (STARTTLS, typically 587). Its certificate and hostname are verified; an untrusted one fails the send before login |
 | `SMTP_USER` / `SMTP_PASS` | For email | SMTP credentials |
 | `MAIL_FROM` | For email | Sender address (pure email address) |
 | `MAIL_FROM_NAME` | No | Sender display name (default "금융동향봇") |
