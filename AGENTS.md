@@ -69,19 +69,19 @@ python -m src.run_daily --dry_run          # verify window calculation only
 
 ## Autonomy
 
-- Default: proceed and merge. Agent PRs merge when `merge-gate` and CI (`test`) pass on the PR head (HQ `decisions/2026-12-08-automation-v3-autonomy-first.md`).
-- This repository has no ruleset because its operating workflows push to `main`, so GitHub auto-merge cannot be enabled (HTTP 422). Leave it off: the HQ plan queue merges a passing PR through the merge API, and never while `daily.yml` or `train_model.yml` is running (HQ `playbooks/runbooks/plan-queue.md` section 2).
-- The owner steers through product docs, vetoes with the `hold` label or a revert, and merges PRs that touch `.github/` or the protected paths in `.github/merge-gate.json`.
+- Default: proceed and merge. Every agent PR merges without a human when `merge-gate` and CI (`test`) pass on the PR head (HQ `decisions/2026-12-26-automation-v4-unattended-merge.md`).
+- This repository has no ruleset because its operating workflows push to `main`, so GitHub auto-merge cannot be enabled (HTTP 422). Leave it off: the `gate-merge` workflow merges a passing PR through the merge API, and never while `daily.yml` or `train_model.yml` is running. It cannot merge a PR that changes workflow files; the HQ plan queue merges those under the same conditions (HQ `playbooks/runbooks/plan-queue.md` section 2).
+- The owner steers through product docs, vetoes with the `hold` label or a revert, and approves owner-class PRs with a `/승인` comment. Owner class is only what `merge-gate` reports as `owner`: the gate itself, the protected paths and sections in `.github/merge-gate.json`, weakened safety tests, a guarded file moved or deleted, and workflows that gain a permission, secret, or outside action. The gate asks the owner itself; agents never write `/승인`.
 - Never wait for approval and never stop for ambiguity: choose the reversible option, record it under `## 가정`, and put owner questions under `## 결정 대기`.
 - Never perform irreversible external actions in a run: real email sends (`resend_test.yml`, a non-dry `run_daily`), manual dispatch of `daily.yml` or `train_model.yml`, data deletion, force-push. Build the code and docs, then list the action under `## 결정 대기`.
 - Never narrow automation because older text says so; propose it under the PR's `## 자동화 영향`.
 
 ## Hard boundaries
 
-Changes to this section, and PRs touching the protected paths in `.github/merge-gate.json` (email delivery, the operating model, workflows), are merged only by the owner.
+Changes to this section and `models/**` need the owner's `/승인`. Email delivery code and workflows are guarded: a guarded change needs a finished review by Codex or `ai-review` and never passes on a timeout. A workflow that gains a permission, secret, or outside action, and weakening a delivery safety test, are owner changes (`.github/merge-gate.json`).
 
 - Email is one atomic SMTP send with envelope BCC, only with today's report, never an older one.
-- Never write the candidate model over `models/relevance.joblib` from code or a PR; the operating model changes only through `train_model.yml` or an owner-merged PR.
+- Never write the candidate model over `models/relevance.joblib` from code or a PR; the operating model changes only through `train_model.yml` or an owner-approved PR.
 - Never log or commit API keys, prompts, full article bodies, full responses, or full URLs.
 
 ## Harness upkeep (every agent, every PR)
