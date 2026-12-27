@@ -1,0 +1,247 @@
+{
+  "clusters": {
+    "cluster_count": 118,
+    "cluster_size_max": 3,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 2,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 214,
+    "displayed_articles": 86,
+    "final_tagged_representatives": 118,
+    "normalized_articles": 291,
+    "raw_items": 291,
+    "relevance_filtered_articles": 130,
+    "rule_filtered_articles": 212,
+    "tagged_before_cluster": 130
+  },
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:06:32.010712+09:00",
+  "publishers": {
+    "missing_publisher_count": 118,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 48,
+    "no_topic_ratio": 0.4068,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.440981116829649,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "자영업자 대출 1100조 육박...금리상승기 부담 커져",
+        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308923"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5373400370737387,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "빚 1100조원 짊어진 자영업자",
+        "url": "https://n.news.naver.com/mnews/article/050/0000114960?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6651838118458163,
+        "relevance_score": 4,
+        "sector": "기타",
+        "title": "코인베이스, 성탄절에 털렸다…피해액 1158억원 추정",
+        "url": "https://n.news.naver.com/mnews/article/018/0006431110?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7793097175467213,
+        "relevance_score": 6,
+        "sector": "입법·정책",
+        "title": "수사권 커진 금감원에 '수사자문관' 사라진 이유",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451359"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7100586907250044,
+        "relevance_score": 5,
+        "sector": "디지털자산",
+        "title": "앤타틱월렛 해킹에 서버 중단…'전액 보상' 약속, 온체인 추정 250만달러",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855402"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8069489855809509,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "경제연구기관장 \"내년 한국 경제 3.7% 성장\"…반도체 호황에도 정부 전...",
+        "url": "https://n.news.naver.com/mnews/article/660/0000124503?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8690937241214263,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "[2027 경제전망] 한국 경제 3.4∼4.0% 성장…\"AI·금리가 변수\"",
+        "url": "https://www.ngonews.kr/news/articleView.html?idxno=247178"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7876152994241487,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "금감원, 내년도 예산 14% 증가한 5503억원…정원 97명 늘어",
+        "url": "https://n.news.naver.com/mnews/article/003/0014407802?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8336394908068052,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "중동전 뚫고 3.8% 성장·수출 1조달러…올해 韓 경제 '숫자는 최고, 지갑...",
+        "url": "https://n.news.naver.com/mnews/article/421/0009365964?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5626078970343956,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "SK스퀘어 김정규 비핵심 자산 정리하며 AI·반도체로 투자 중심 이동, 커...",
+        "url": "https://www.huffingtonpost.kr/article/263194"
+      }
+    ],
+    "sector_counts": {
+      "감독·제재": 2,
+      "거시·시장": 43,
+      "기타": 42,
+      "대부": 2,
+      "디지털자산": 12,
+      "상호금융": 3,
+      "여전": 1,
+      "은행": 9,
+      "입법·정책": 1,
+      "자산운용·연기금": 2,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 34,
+      "기업금융·익스포저": 2,
+      "디지털자산": 12,
+      "물가·경기지표": 1,
+      "부동산·PF": 3,
+      "불법사금융·불법추심·보이스피싱": 4,
+      "상품·영업·예금금리": 2,
+      "서민금융·대환·채무조정": 3,
+      "연체·부실": 6,
+      "일정·브리핑": 3,
+      "자금시장·유동성": 5,
+      "증시·시장시황": 11,
+      "칼럼·오피니언": 2,
+      "해외·글로벌": 15,
+      "환율·외환": 4
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.884531889133497,
+        "relevance_score": 26,
+        "sector": "거시·시장",
+        "title": "내년 환율 '1280원 vs 1460원'···국내 대형은행들 조차 전망 엇갈렸다",
+        "url": "https://www.newsway.co.kr/news/view?ud=2026122314481801976"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.8578593506893486,
+        "relevance_score": 25,
+        "sector": "거시·시장",
+        "title": "한은·금감원 이전 두고 연말 난타전...국힘 \"자해적 정책\" 민주 \"방치가...",
+        "url": "https://n.news.naver.com/mnews/article/469/0000973701?sid=100"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9298208485199622,
+        "relevance_score": 23,
+        "sector": "기타",
+        "title": "연말 저축은행 '연 4%' 예금 179개…올초 '0개'서 대세로",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517613"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8868138228586321,
+        "relevance_score": 20,
+        "sector": "디지털자산",
+        "title": "금융위 '디지털자산기본법' 결국 해 넘긴다...거래소 지분 제한·스테이...",
+        "url": "https://www.techm.kr/news/articleView.html?idxno=158688"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7876152994241487,
+        "relevance_score": 18,
+        "sector": "감독·제재",
+        "title": "금감원, 내년도 예산 14% 증가한 5503억원…정원 97명 늘어",
+        "url": "https://n.news.naver.com/mnews/article/003/0014407802?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6420816799262022,
+        "relevance_score": 16,
+        "sector": "감독·제재",
+        "title": "옛 무궁화캐피탈, 대주주 측 대출 230억 공시 누락…주인 바뀐 뒤 34억 제...",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358679"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8491501397708957,
+        "relevance_score": 14,
+        "sector": "상호금융",
+        "title": "새마을금고, 사기계좌 지급정지 요청 1년간 누락…정부 검사",
+        "url": "https://n.news.naver.com/mnews/article/001/0016521254?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8580233862815994,
+        "relevance_score": 15,
+        "sector": "대부",
+        "title": "대부업 중복담보 의혹…캐피탈사도 전수 점검",
+        "url": "https://www.asiatime.co.kr/article/20261221500320"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5159462567941132,
+        "relevance_score": 12,
+        "sector": "상호금융",
+        "title": "똑같이 3000만원 맡겨도 이자 4만원 차이…새해 달라질 이것",
+        "url": "https://n.news.naver.com/mnews/article/015/0005369949?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8357592357892365,
+        "relevance_score": 15,
+        "sector": "은행",
+        "title": "‘슈퍼앱’ 넘어 ‘AI 에이전트’로…금융 플랫폼 패권전쟁[여의도 실험...",
+        "url": "https://n.news.naver.com/mnews/article/243/0000107613?sid=101"
+      }
+    ],
+    "no_topic_count": 4,
+    "sector_counts": {
+      "감독·제재": 2,
+      "거시·시장": 2,
+      "기타": 1,
+      "대부": 1,
+      "디지털자산": 1,
+      "상호금융": 2,
+      "은행": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 2,
+      "연체·부실": 1,
+      "해외·글로벌": 1,
+      "환율·외환": 1
+    }
+  }
+}
