@@ -1,0 +1,259 @@
+{
+  "clusters": {
+    "cluster_count": 268,
+    "cluster_size_max": 22,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 2,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 534,
+    "displayed_articles": 198,
+    "final_tagged_representatives": 268,
+    "normalized_articles": 743,
+    "raw_items": 743,
+    "relevance_filtered_articles": 348,
+    "rule_filtered_articles": 518,
+    "tagged_before_cluster": 348
+  },
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T09:11:19.222116+09:00",
+  "publishers": {
+    "missing_publisher_count": 268,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 84,
+    "no_topic_ratio": 0.3134,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7067390764738344,
+        "relevance_score": 6,
+        "sector": "감독·제재",
+        "title": "금감원, 4대 금융지주 은행장 인선 집중점검… 회장 '낙점 관행' 들여다...",
+        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734153"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7280058461435824,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "디지털엑스 \"내년 비트코인 금리와 AI가 가른다\"",
+        "url": "https://www.econovill.com/news/articleView.html?idxno=762377"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6910240572698718,
+        "relevance_score": 10,
+        "sector": "거시·시장",
+        "title": "장기금리 하락에 초장기채 ETF 강세…KB운용 '국고채 30년 ETF' 주목",
+        "url": "https://www.etoday.co.kr/news/view/2665600"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.835081580303896,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "투썸·오리온·네이버도 뚫렸다…기업 보안 사각지대 확산",
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318627"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7486934141053353,
+        "relevance_score": 12,
+        "sector": "상호금융",
+        "title": "[새마을금고 이전의 모순③] '경영혁신' 한창인데…758만 회원의 기회비...",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3054639"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8539553394759035,
+        "relevance_score": 16,
+        "sector": "입법·정책",
+        "title": "4개 거래소에 협박 메일 8건…금감원, 무피해도 즉시 보고 핫라인 구축",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855660"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7844940901721166,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "금감원 전 수석부원장 회장 내정…농협금융만 점검 제외",
+        "url": "https://www.the-today.com/news/articleView.html?idxno=95816"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.77705675940475,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "[경제 직썰] 금감원, 4대 금융 행장 선임 절차 점검…'잣대 일관성' 도마...",
+        "url": "https://www.ziksir.com/news/articleView.html?idxno=158546"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7732806738645464,
+        "relevance_score": 13,
+        "sector": "감독·제재",
+        "title": "[프로필] 이세훈 농협금융 차기 회장 내정자, 금융정책·산업금융 전문...",
+        "url": "https://www.fntimes.com/html/view.php?ud=2026122409134644055e6e69892f_18"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7196918072903834,
+        "relevance_score": 4,
+        "sector": "상호금융",
+        "title": "[새마을금고 이전의 모순①] 20년 된 보호 장치…정부 입맛에 좌우 '우려...",
+        "url": "https://www.apnews.kr/news/articleView.html?idxno=3054624"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 8,
+      "거시·시장": 85,
+      "기타": 80,
+      "대부": 6,
+      "디지털자산": 43,
+      "보험": 6,
+      "상호금융": 9,
+      "여전": 3,
+      "은행": 14,
+      "입법·정책": 6,
+      "자산운용·연기금": 2,
+      "저축은행": 5
+    },
+    "topic_counts": {
+      "가계대출·부채": 8,
+      "감독·제재": 4,
+      "건전성·자본규제": 2,
+      "규제·가계부채": 4,
+      "금리·수수료·최고금리": 80,
+      "기업금융·익스포저": 8,
+      "디지털자산": 45,
+      "물가·경기지표": 2,
+      "부동산·PF": 2,
+      "불법사금융·불법추심·보이스피싱": 9,
+      "상품·영업·예금금리": 3,
+      "서민금융·대환·채무조정": 4,
+      "소비자보호·민원·불완전판매": 4,
+      "업계동정·사회공헌": 1,
+      "연체·부실": 9,
+      "일정·브리핑": 6,
+      "자금시장·유동성": 8,
+      "정책·제도개선": 2,
+      "증시·시장시황": 10,
+      "칼럼·오피니언": 13,
+      "해외·글로벌": 22,
+      "환율·외환": 12
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.917504324587418,
+        "relevance_score": 34,
+        "sector": "디지털자산",
+        "title": "[미리 보는 2027]원화 스테이블코인, 내년에도 '발행'은 없다",
+        "url": "https://n.news.naver.com/mnews/article/648/0000053826?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8618800190617577,
+        "relevance_score": 25,
+        "sector": "저축은행",
+        "title": "저축은행 주식투자 한도 확대···새 활로 찾나",
+        "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508434"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8048152721435134,
+        "relevance_score": 27,
+        "sector": "감독·제재",
+        "title": "가상자산 해킹 협박 8건에 고팍스 입출금 중단 한 달… 금융감독원 긴급...",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088717"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.9151025200981581,
+        "relevance_score": 32,
+        "sector": "대부",
+        "title": "금주 한국은행 및 금융당국(금융위·금감원) 주요일정",
+        "url": "https://n.news.naver.com/mnews/article/123/0002396974?sid=101"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.8023177966772681,
+        "relevance_score": 24,
+        "sector": "감독·제재",
+        "title": "금융위·금감원 갈등 재점화?...안창국 '2인자 내정'에 노조 반발",
+        "url": "https://n.news.naver.com/mnews/article/123/0002396977?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8831465677560002,
+        "relevance_score": 29,
+        "sector": "은행",
+        "title": "시중은행 예금금리 대출금리 예대금리차 살펴보니… 5대은행 가계예대...",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088637"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8414493550994205,
+        "relevance_score": 24,
+        "sector": "입법·정책",
+        "title": "가이드라인만 바꾸면 되는데…법인 코인투자 또 해넘겨",
+        "url": "https://n.news.naver.com/mnews/article/011/0004696841?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9299376104701724,
+        "relevance_score": 25,
+        "sector": "디지털자산",
+        "title": "해킹-디지털자산 등 금융권 ‘새 리스크’ 대응",
+        "url": "https://n.news.naver.com/mnews/article/020/0003772759?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.789450354629734,
+        "relevance_score": 21,
+        "sector": "여전",
+        "title": "카드사 여전채 만기 부담↑, 유동성 방어 ‘총력’…하나·신한 개선폭...",
+        "url": "https://www.ceoscoredaily.com/page/view/2026122415301541803"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7267394812239871,
+        "relevance_score": 22,
+        "sector": "거시·시장",
+        "title": "한은, 내년 '추가 금리 인상' 문구 뺐지만 … 0.25%p만 올라도 자영업자...",
+        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750065.html"
+      }
+    ],
+    "no_topic_count": 0,
+    "sector_counts": {
+      "감독·제재": 2,
+      "거시·시장": 1,
+      "대부": 1,
+      "디지털자산": 2,
+      "여전": 1,
+      "은행": 1,
+      "입법·정책": 1,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 2,
+      "디지털자산": 4,
+      "부동산·PF": 1,
+      "상품·영업·예금금리": 1,
+      "연체·부실": 1,
+      "일정·브리핑": 1,
+      "자금시장·유동성": 1,
+      "정책·제도개선": 1
+    }
+  }
+}
