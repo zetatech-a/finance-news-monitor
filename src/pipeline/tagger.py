@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import re
 from collections import Counter
+from collections.abc import Collection
 from dataclasses import dataclass
 from typing import Any
 
@@ -1127,6 +1128,56 @@ def _apply_topic_fallbacks(
     return fallback_topics
 
 
+# 점수로 업권을 못 정한 기사("기타")에만 쓰는 제목 규칙. 앞에서부터 처음 맞는 업권을 쓴다.
+# (업권, 함께 나와야 하는 낱말들, 있으면 쓰지 않는 낱말). 이미 정해진 업권은 바꾸지 않는다.
+# 시험 자료: tests/fixtures/hidden_large_issues.json (docs/plans/show-hidden-issues.md U2).
+_TITLE_ONLY_SECTORS: tuple[tuple[str, tuple[re.Pattern[str], ...], re.Pattern[str] | None], ...] = tuple(
+    (sector, tuple(re.compile(p) for p in required), re.compile(excluded) if excluded else None)
+    for sector, required, excluded in (
+        ("저축은행", (r"저축(?:銀|은행)",), None),
+        (
+            "감독·제재",
+            (r"금감원|금융감독원|\bfiu\b",
+             r"점검|검사|감독|경보|조직|신설|부서장|승진|인사|경고|주문|요구|개선|면담|지방 ?이전"),
+            r"사칭|내정|후보|회장으로",
+        ),
+        ("입법·정책", (r"금융위|금융당국", r"지원|대책|확대|개선|도입|추진|완화|방안|강화"), r"금융위기|사칭|내정|후보"),
+        (
+            "증권(브로커리지/리테일)",
+            # 회사 이름(OO증권). 토큰증권·유가증권과 '증권사·증권가·증권시장'은 아니다.
+            (r"(?<![가-힣a-z])(?!토큰|유가|금융|전자|신종|외화|파생|자본성)[가-힣a-z]{2,}증권(?!사|가|업|계|시장|거래|신고|대상|범죄)",),
+            None,
+        ),
+        (
+            "은행",
+            (r"(?<!비)(?<!저축)(?<!투자)(?<!중앙)(?<!한국)(?<!세계)은행|[가-힣]銀",
+             r"대출|연체|충당금|예금|부실|여신|채무조정|행장|순익|이자이익"),
+            r"코인|블록체인|가상자산",
+        ),
+        ("거시·시장", (r"자영업자|개인사업자|가계부채|가계빚", r"빚|[0-9]조|연체율|역대|최고|최대|최저|비율|gdp"), None),
+        ("거시·시장", (r"소비심리|소비자심리|세계 ?gdp|경제성장률",), None),
+        (
+            "상호금융",
+            (r"농협|신협|수협|새마을금고", r"직원|조합원|조합장|보이스피싱"),
+            r"농협금융|농협은행|수협은행|캐피탈|경제지주",
+        ),
+        ("핀테크·플랫폼", (r"온투업|온라인투자연계|p2p ?금융",), None),
+    )
+)
+
+
+def _sector_from_title(title_text: str, sectors: Collection[str]) -> str | None:
+    """제목의 낱말만으로 분명한 업권. 총점만으로 고르면 '금감원 조직개편'이 보험이 된다."""
+    for sector, required, excluded in _TITLE_ONLY_SECTORS:
+        if (
+            sector in sectors
+            and all(pattern.search(title_text) for pattern in required)
+            and not (excluded and excluded.search(title_text))
+        ):
+            return sector
+    return None
+
+
 def tag_articles(
     articles: list[Article],
     sector_queries: dict[str, list[str]],
@@ -1185,6 +1236,8 @@ def tag_articles(
                 best_hits = sector_hits.get(sector, [])
 
         sectors = [best_sector] if best_score >= PRIMARY_SECTOR_THRESHOLD else ["기타"]
+        if sectors == ["기타"]:
+            sectors = [_sector_from_title(title_text, sector_rules_map) or "기타"]
 
         # -----------------------
         # Topics: multi
