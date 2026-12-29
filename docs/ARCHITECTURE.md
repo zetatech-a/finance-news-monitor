@@ -36,6 +36,7 @@ finance-news-monitor/
 │       ├── fulltext_fetch.py   # HTML fetch (charset_normalizer) + main-text extraction (BS4+lxml)
 │       ├── gemini_cache.py     # Gemini 3-line cache (versioned key, atomic write, separate file)
 │       ├── gemini_summary.py   # Gemini API 3-line Korean summary (optional, display-only)
+│       ├── continuity.py       # Marks issues already shown in the previous day's report (display only)
 │       ├── issue_cluster.py    # Same-issue clustering across outlets (fingerprints + similarity)
 │       ├── normalize.py        # Article dataclass + raw dict → Article
 │       ├── quality.py          # Per-run quality metrics JSON (counts/taxonomy/clusters/top10)
@@ -247,8 +248,12 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
                           cache miss만 마이크로배치(기본 50건/요청)로 묶어 보낸다.
                           article.summary_lines만 채우고 description은 건드리지 않는다.
 14. build_quality_metrics()  [pipeline/quality.py] → reports/_metrics/*_quality_metrics.json
-15. keyword_trends() + render_markdown() + render_html() + write_report() + write_index()
+15. keyword_trends() + mark_continued() + render_markdown() + render_html() + write_report() + write_index()
                           HTML만: 카드가 없는 이슈(업권 미정)를 folded_report_items()가 접은 목록으로 모두 싣는다
+                          mark_continued() [pipeline/continuity.py]: 전날 reports/<날짜>.html에 실제로 나온 제목과
+                          비슷하면(두 글자 조각의 가중 코사인 유사도 0.45 이상) Article.previous_title을 채운다.
+                          HTML에 "어제에 이어"와 전날 제목, 「새 소식만」이 나온다. 표시만 하고 순위·Top 10은
+                          그대로다. 전날 파일이 없거나 실패하면 표시만 빠진다
 ```
 
 ### 요약이 분류에 미치는 영향 (중요)

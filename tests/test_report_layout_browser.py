@@ -514,3 +514,27 @@ def test_card_only_filters_hide_the_folded_list(browser, folded_file):
     page.click("[data-sector-pill][data-sector='ALL']")
     assert _folded_state(page)["hidden"] is False
     page.close()
+
+
+def test_new_only_hides_what_yesterday_already_showed(browser, tmp_path):
+    items = [
+        TaggedArticle(_article(i, ai=False, long_title=False), [sector], ["연체·부실"], [])
+        for i, sector in enumerate(["은행", "은행", "기타", "기타"])
+    ]
+    for item in items:
+        item.article.relevance_score = 0.1 if item.sectors == ["기타"] else 9
+    for i in (0, 2):
+        items[i].article.previous_title = "어제 보고서의 제목"
+    path = tmp_path / "report.html"
+    path.write_text(render_html(BASE, items, []), encoding="utf-8")
+    page = browser.new_page(viewport={"width": 390, "height": 900})
+    page.goto(path.as_uri())
+    shown = """() => ({
+      cards: [...document.querySelectorAll('#sec-은행 [data-card]')].filter(c => c.style.display !== 'none').length,
+      folded: document.getElementById('foldedCount').textContent,
+      wide: document.documentElement.scrollWidth > document.documentElement.clientWidth })"""
+    assert page.evaluate(shown) == {"cards": 2, "folded": "2", "wide": False}
+    page.check("#newOnly")
+    page.wait_for_timeout(120)
+    assert page.evaluate(shown) == {"cards": 1, "folded": "1", "wide": False}
+    page.close()

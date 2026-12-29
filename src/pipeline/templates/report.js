@@ -6,6 +6,7 @@
   const search = document.getElementById("searchInput");
   const topOnly = document.getElementById("topOnly");
   const favOnly = document.getElementById("favOnly");
+  const newOnly = document.getElementById("newOnly");
   const sortSel = document.getElementById("sortSel");
   const emptyState = document.getElementById("emptyState");
   const resultCount = document.getElementById("resultCount");
@@ -19,7 +20,7 @@
   const folded = document.getElementById("foldedIssues");
   const foldedCount = document.getElementById("foldedCount");
   const foldedRows = Array.from(document.querySelectorAll("[data-folded-row]")).map(el => ({
-    el, hay: (el.dataset.hay || "").toLowerCase(), topics: (el.dataset.topics || "").split("|").filter(Boolean)
+    el, continued: "continued" in el.dataset, hay: (el.dataset.hay || "").toLowerCase(), topics: (el.dataset.topics || "").split("|").filter(Boolean)
   }));
   let foldedOpenedBySearch = false;
   const PAGE_SIZE = 20;
@@ -61,6 +62,7 @@
       ts: parseFloat(cardEl.dataset.ts || "0"),
       rel: parseFloat(cardEl.dataset.rel || "0"),
       isTop: cardEl.dataset.top === "1",
+      continued: "continued" in cardEl.dataset,
       url: cardEl.dataset.url || "",
       isMatch: cardEl.dataset.match === "1",
       isShown: cardEl.style.display !== "none"
@@ -155,6 +157,7 @@
       if(activeSector !== "ALL" && meta.sector !== activeSector) ok = false;
       if(activeTopic !== "ALL" && !meta.topics.includes(activeTopic)) ok = false;
       if(onlyTop && !meta.isTop) ok = false;
+      if(newOnly && newOnly.checked && meta.continued) ok = false;
       if(onlyFav && !isFav) ok = false;
       if(qTokens.length && !qTokens.some(tok => meta.hay.includes(tok))) ok = false;
       meta.isMatch = ok;
@@ -174,7 +177,7 @@
     foldedRows.forEach(row => {
       const topicOk = activeTopic === "ALL" || row.topics.includes(activeTopic)
         || (activeTopic === NO_TOPIC_TOKEN && row.topics.length === 0);
-      const ok = applies && topicOk && (!qTokens.length || qTokens.some(tok => row.hay.includes(tok)));
+      const ok = applies && topicOk && !(newOnly && newOnly.checked && row.continued) && (!qTokens.length || qTokens.some(tok => row.hay.includes(tok)));
       row.el.hidden = !ok;
       if(ok) matched += 1;
     });
@@ -309,6 +312,7 @@
     search?.addEventListener("input", debouncedSearch);
     if(topOnly) topOnly.addEventListener("change", applyFilter);
     if(favOnly) favOnly.addEventListener("change", applyFilter);
+    if(newOnly) newOnly.addEventListener("change", applyFilter);
     sortSel?.addEventListener("change", ()=>{ applySort(); applyFilter(); });
     themeBtn?.addEventListener("click", toggleTheme);
 
