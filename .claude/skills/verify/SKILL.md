@@ -47,16 +47,19 @@ import sys
 from datetime import datetime
 from pathlib import Path
 from scripts.evaluate_loan_news import load_rows, replay
+from src.pipeline.continuity import mark_continued
 from src.pipeline.report import folded_report_items, render_html, visible_report_items
 path = Path(sys.argv[1])
 _, issues = replay(load_rows(path), recorded=True)
-Path(sys.argv[2]).write_text(render_html(datetime.fromisoformat(path.name[:10]), issues, []), encoding="utf-8")
+day = datetime.fromisoformat(path.name[:10])
+print("already in yesterday's report:", mark_continued(issues, day, Path("reports")))
+Path(sys.argv[2]).write_text(render_html(day, issues, []), encoding="utf-8")
 print(len(issues), "issues =", len(visible_report_items(issues)), "cards +", len(folded_report_items(issues)), "folded")
 EOF
 echo "$D/report.html"
 ```
 
-Good: the numbers add up, so no issue is missing from the page. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself.
+Good: the numbers add up, so no issue is missing from the page. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself. Cards marked 「어제에 이어」 name yesterday's headline, and 「새 소식만」 hides them.
 
 ## Collect from a fake news API
 

@@ -25,6 +25,7 @@ from src.pipeline.report import (
     render_html,
 )
 from src.pipeline.tagger import keyword_trends, tag_articles
+from src.pipeline.continuity import mark_continued
 from src.pipeline.issue_cluster import cluster_tagged_articles
 from src.pipeline.quality import build_quality_metrics, write_quality_metrics
 
@@ -923,6 +924,7 @@ def write_quality(
 def write_outputs(end: datetime, tagged: list, candidates_csv: Path) -> None:
     """Markdown/HTML 리포트 + 14일 인덱스 생성."""
     trends = keyword_trends(tagged)
+    mark_continued(tagged, end, REPORT_DIR)
     markdown_text = render_markdown(end, tagged, trends)
     html_page = render_html(end, tagged, trends)
     paths = write_report(end, markdown_text, REPORT_DIR, html_override=html_page)

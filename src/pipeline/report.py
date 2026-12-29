@@ -730,6 +730,11 @@ def _related_html(related_articles: list[Any], primary_link: str) -> str:
     return result
 
 
+def _previous_title(article: Any) -> str:
+    """같은 소식으로 본 전날 보고서의 제목. 없으면 새 소식이다."""
+    return str(_field(article, "previous_title") or "").strip()
+
+
 def _folded_html(items: list[TaggedArticle]) -> str:
     """업권을 정하지 못해 카드가 없는 이슈의 접은 목록. 한 줄에 제목·언론사·기사 수."""
     if not items:
@@ -743,9 +748,13 @@ def _folded_html(items: list[TaggedArticle]) -> str:
             label = f"<a href='{_h(link)}' target='_blank' rel='noopener noreferrer'>{label}</a>"
         meta = " · ".join(part for part in (press, f"기사 {size}건" if size > 1 else "") if part)
         hay = " ".join([title, press, *(item.topics or [])])
+        before = _previous_title(a)
+        # 전날 제목을 읽는 쪽(continuity)은 줄의 첫 <span> 앞까지만 제목으로 본다.
+        mark = f" <span class='count continued' title='어제: {_h(before)}'>어제에 이어</span>" if before else ""
         rows.append(
-            f"<li data-folded-row data-hay='{_h(hay)}' data-topics='{_h('|'.join(item.topics or []))}'>"
-            f"{label} <span class='count'>{_h(meta)}</span></li>"
+            f"<li data-folded-row data-hay='{_h(hay)}' data-topics='{_h('|'.join(item.topics or []))}'"
+            f"{' data-continued' if before else ''}>"
+            f"{label} <span class='count'>{_h(meta)}</span>{mark}</li>"
         )
     return (
         "<details class='folded' id='foldedIssues'>"
@@ -876,6 +885,10 @@ def render_html(
         # 'AI 3줄' 메타 배지는 요약 패널 제목(`AI 핵심 요약`)과 중복이라 제거했다.
         if cluster_size_int > 1:
             badges.append(f"<span class='badge badge--soft'>관련 기사 {cluster_size_int}건</span>")
+        before = _previous_title(a)
+        if before:
+            badges.append("<span class='badge badge--soft'>어제에 이어</span>")
+        before_html = f"  <div class='note continued'>어제: {_h(before)}</div>" if before else ""
         topic_badges = (
             "".join(f"<span class='badge badge--topic'>{_h(t)}</span>" for t in topics)
             or "<span class='badge badge--topic'>주제 없음</span>"
@@ -897,7 +910,7 @@ def render_html(
             f"data-sector='{_h(sector)}' data-top={'1' if is_top else '0'} "
             f"data-hay='{_h(hay)}' data-topics='{_h(topic_joined)}' data-ts='{ts}' data-rel='{rel_val}' "
             f"data-cluster='{_h(str(cluster_id or ''))}' data-cluster-size='{cluster_size_int}' "
-            f"data-url='{_h(primary)}'>"
+            f"data-url='{_h(primary)}'{' data-continued' if before else ''}>"
             f"  <div class='card-head'>"
             # 제목은 CSS로 3줄까지만 노출하므로 전체 제목을 title 속성으로도 확인할 수 있게 한다.
             f"    <h3 class='title'>"
@@ -911,6 +924,7 @@ def render_html(
             f"    {press_html}"
             f"    {''.join(badges)}"
             f"  </div>"
+            f"{before_html}"
             f"  <div class='meta-row meta-row--topics'>{topic_badges}</div>"
             f"  {summary_panel}"
             f"  {related_html}"
@@ -957,6 +971,12 @@ def render_html(
     else:
         chips_html = "<div class='note'>키워드 데이터 없음</div>"
 
+    new_only = (
+        '<label class="toggle"><input id="newOnly" type="checkbox"/> 새 소식만</label>'
+        if any(_previous_title(item.article) for item in tagged)
+        else ""
+    )
+
     html_page = f"""<!doctype html>
 <html lang="ko" data-theme="light">
 <head>
@@ -987,6 +1007,7 @@ def render_html(
         <span class="select"><label class="select__label" for="sortSel">정렬</label><select id="sortSel"><option value="new" selected>최신순</option><option value="rel">관련도순</option></select></span>
         <label class="toggle"><input id="topOnly" type="checkbox"/> Top만</label>
         <label class="toggle"><input id="favOnly" type="checkbox"/> 저장만</label>
+        {new_only}
         <span id="resultCount" class="status-chip" role="status" aria-live="polite">전체 {len(visible_items)}건</span>
       </div>
       <div class="report-controls__filters">
