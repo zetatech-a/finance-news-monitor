@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 4,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 23,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 4,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+  "candidate_hybrid_gray_keep_domain": 29,
+  "candidate_hybrid_gray_rule_drop": 227,
+  "candidate_hybrid_gray_rule_keep": 29,
+  "candidate_hybrid_keep_overseas_global_reference": 30,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 6,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 474,
+  "candidate_hybrid_model_drop": 51,
+  "candidate_hybrid_model_keep": 131,
+  "candidate_hybrid_model_keep_with_domain_anchor": 131,
+  "candidate_hybrid_negative_drop": 4,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 474,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-29",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 4,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 23,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 2,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 7,
+    "candidate_hybrid_drop_negative_signal": 4,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 4,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 2,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 227,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 29,
+    "candidate_hybrid_keep_overseas_global_reference": 30,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 6,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 474,
+    "candidate_hybrid_model_drop_prob_le_threshold": 51,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 131
+  },
+  "dropped_count": 324,
+  "input_count": 994,
+  "kept_count": 670,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 994,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 61,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[박종면칼럼] 부산·경남은행 통합, 빨리 결론 내야",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=682500"
+    },
+    {
+      "title": "금융지주, 내년 AI 전환·포용금융 강화…미래 경쟁력 확보 총력",
+      "url": "https://www.ekn.kr/web/view.php?key=20261228028088860"
+    },
+    {
+      "title": "황병우, iM금융 3년 더 이끈다…'전국 금융그룹 도약' 시험대",
+      "url": "https://www.mt.co.kr/finance/2026/12/29/2026122818124641504"
+    },
+    {
+      "title": "성장 기대와 위기 공존···격변의 전남광주 경제",
+      "url": "http://www.mdilbo.com/detail/DDAuq0/761764"
+    },
+    {
+      "title": "강태영 농협은행장 연임··· 수익성 개선 속 건전성 관리 과제",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308493"
+    },
+    {
+      "title": "자영업자 빚 1100조원 육박…금리 0.25%p 오르면 연간 이자 부담 1.9조원...",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751769"
+    },
+    {
+      "title": "제2금융권마저 막힌 서민들…\"복지 연계만으론 빚 못 갚는다\"",
+      "url": "https://www.idaegu.com/news/articleView.html?idxno=668005"
+    },
+    {
+      "title": "공공기관 20곳... 대구 기초단체 유치전 본격화, 경북은 혁신도시 쏠림...",
+      "url": "https://www.hankookilbo.com/news/article/A2026122811040003574?did=NA"
+    },
+    {
+      "title": "[단독] 산림조합, 김천 이전 고사했는데…정부 사전교감 있었나",
+      "url": "https://www.asiatime.co.kr/article/20261228500149"
+    },
+    {
+      "title": "LIG D&A, 5000억원 영구채 발행… 1조원 자본 확충 추진",
+      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46798"
+    }
+  ]
+}
