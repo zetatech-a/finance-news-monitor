@@ -516,6 +516,11 @@ tagging behavior is heavily shaped by hardcoded rules in `src/pipeline/tagger.py
 `TOPIC_SECTOR_AFFINITY`, score adjustments). When adding sectors/topics or
 keywords, check whether a matching override entry is needed there as well.
 
+Articles the scores leave without a sector (`기타`) get one more look at the headline:
+`_TITLE_ONLY_SECTORS` in `tagger.py` gives a sector only when the listed words appear
+together (for example `은행` with `연체`). A sector found by the scores is never changed.
+The expected answers are fixed in `tests/fixtures/hidden_large_issues.json`.
+
 ### Ambiguous Korean terms
 
 Safe matching is centralized in `src/pipeline/text_matcher.py`:
