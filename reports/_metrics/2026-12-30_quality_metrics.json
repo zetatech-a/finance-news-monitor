@@ -1,0 +1,254 @@
+{
+  "clusters": {
+    "cluster_count": 512,
+    "cluster_size_max": 14,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 3,
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50
+  },
+  "counts": {
+    "deduped_articles": 998,
+    "displayed_articles": 387,
+    "final_tagged_representatives": 512,
+    "normalized_articles": 1619,
+    "raw_items": 1619,
+    "relevance_filtered_articles": 686,
+    "rule_filtered_articles": 985,
+    "tagged_before_cluster": 686
+  },
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:10:46.721679+09:00",
+  "publishers": {
+    "missing_publisher_count": 512,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 161,
+    "no_topic_ratio": 0.3145,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6014837796778066,
+        "relevance_score": 9,
+        "sector": "여전",
+        "title": "변화 택한 하나카드…오정택 내정자에게 주어진 과제는",
+        "url": "http://www.datanews.co.kr/news/article.html?no=148383"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7556369836065002,
+        "relevance_score": 5,
+        "sector": "기타",
+        "title": "[이윤구의 프리킥스] 예고편은 끝났다…보험권 덮치는 '규제 한파'",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451807"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.48155336978984686,
+        "relevance_score": 7,
+        "sector": "상호금융",
+        "title": "NH농협손보, 차기 대표 최종후보에 김철회 부사장 추천",
+        "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=373144"
+      },
+      {
+        "cluster_size": 3,
+        "relevance_prob": 0.5162922965791394,
+        "relevance_score": 7,
+        "sector": "기타",
+        "title": "농협손보, 차기 대표에 '내부 출신' 김철회 부사장 추천",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519056"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6246658806666363,
+        "relevance_score": 14,
+        "sector": "기타",
+        "title": "'8대금융 캐피탈 최하위' 농협캐피탈, 양재영의 반전 카드는",
+        "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726503"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7353985785554888,
+        "relevance_score": 5,
+        "sector": "기타",
+        "title": "서울 집값 상승세 둔화…전월세는 매매보다 빠르게 올라",
+        "url": "https://www.greened.kr/news/articleView.html?idxno=358869"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6899546793516482,
+        "relevance_score": 13,
+        "sector": "기타",
+        "title": "금값, 고점 대비 37% 폭락했는데…내년엔 41% 오른다?",
+        "url": "https://n.news.naver.com/mnews/article/018/0006432564?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5893483197426642,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[더벨]손보협회장 인선, '관 출신' 윤종원 다크호스 부상",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612241331057000101993"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.2349696256059943,
+        "relevance_score": 16,
+        "sector": "보험",
+        "title": "[2026 보험 결산] 순익 줄고 판 바뀌고…보험업계, 체질 개선 시험대",
+        "url": "http://www.srtimes.kr/news/articleView.html?idxno=221336"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7197970218516963,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "[아주경제 코이너스 브리핑] 겹악재에 얼어붙은 코인시장…비트코인 5만...",
+        "url": "https://www.ajunews.com/view/20261230081651712"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 1,
+      "감독·제재": 15,
+      "거시·시장": 109,
+      "기타": 135,
+      "대부": 18,
+      "디지털자산": 78,
+      "보험": 12,
+      "상호금융": 18,
+      "여전": 10,
+      "은행": 52,
+      "입법·정책": 39,
+      "자산운용·연기금": 2,
+      "저축은행": 15,
+      "증권(브로커리지/리테일)": 8
+    },
+    "topic_counts": {
+      "가계대출·부채": 31,
+      "감독·제재": 11,
+      "건전성·자본규제": 8,
+      "규제·가계부채": 2,
+      "금리·수수료·최고금리": 114,
+      "기업금융·익스포저": 12,
+      "디지털자산": 83,
+      "부동산·PF": 40,
+      "불법사금융·불법추심·보이스피싱": 20,
+      "사고·사기·횡령": 3,
+      "상품·영업·예금금리": 39,
+      "서민금융·대환·채무조정": 11,
+      "소비자보호·민원·불완전판매": 3,
+      "업계동정·사회공헌": 3,
+      "연체·부실": 29,
+      "일정·브리핑": 3,
+      "자금시장·유동성": 9,
+      "정책·제도개선": 6,
+      "증시·시장시황": 20,
+      "칼럼·오피니언": 2,
+      "해외·글로벌": 40,
+      "환율·외환": 25
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8906178904542995,
+        "relevance_score": 33,
+        "sector": "저축은행",
+        "title": "저축은행 토담대 1억 중 4000만원 연체…PF 규제 완화 6개월 연장",
+        "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908399"
+      },
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.9245411736037289,
+        "relevance_score": 35,
+        "sector": "디지털자산",
+        "title": "미신고 가상자산 영업 대응에 민관 공조 확대⋯조치 대상 1년 새 7배↑",
+        "url": "https://www.etoday.co.kr/news/view/2666314"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8653158887809318,
+        "relevance_score": 29,
+        "sector": "입법·정책",
+        "title": "중소 금융사 토담대 연체율 36% 육박⋯PF 부실 경고등",
+        "url": "https://n.news.naver.com/mnews/article/031/0001087774?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8967928245740835,
+        "relevance_score": 29,
+        "sector": "보험",
+        "title": "보험사 부동산 PF 규제 완화 내년 6월까지 연장",
+        "url": "http://www.fins.co.kr/news/articleView.html?idxno=111171"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.743648796287745,
+        "relevance_score": 29,
+        "sector": "감독·제재",
+        "title": "'홍콩 ELS 불판' 후폭풍 금감원 은행제재 36건 달해... 기관경고 농협은...",
+        "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771539"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.8609566679906828,
+        "relevance_score": 27,
+        "sector": "입법·정책",
+        "title": "부동산 PF 연체율 소폭 증가···규제완화 6개월 연장",
+        "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270164"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6953288911962118,
+        "relevance_score": 22,
+        "sector": "입법·정책",
+        "title": "PF 부당 연대보증 뿌리 뽑는다…‘최대 3배 배상’ 추진",
+        "url": "https://n.news.naver.com/mnews/article/018/0006432390?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8711679152393923,
+        "relevance_score": 23,
+        "sector": "저축은행",
+        "title": "저축은행 등 토지담보대출 연체율 36% 육박…PF 연체율도 소폭 상승",
+        "url": "http://www.segyebiz.com/newsView/20261229507434?OutUrl=naver"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8877508366467223,
+        "relevance_score": 25,
+        "sector": "저축은행",
+        "title": "나이스신평 \"PF 부실 상호금융에 집중…저축은행도 매각 후 위험 남아\"",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518917"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8510764268753772,
+        "relevance_score": 26,
+        "sector": "기타",
+        "title": "부실채권 2.4조 늘자...NPL 가격 급락",
+        "url": "https://n.news.naver.com/mnews/article/011/0004697672?sid=101"
+      }
+    ],
+    "no_topic_count": 1,
+    "sector_counts": {
+      "감독·제재": 1,
+      "기타": 1,
+      "디지털자산": 1,
+      "보험": 1,
+      "입법·정책": 3,
+      "저축은행": 3
+    },
+    "topic_counts": {
+      "기업금융·익스포저": 1,
+      "디지털자산": 1,
+      "부동산·PF": 8,
+      "연체·부실": 5,
+      "정책·제도개선": 1
+    }
+  }
+}

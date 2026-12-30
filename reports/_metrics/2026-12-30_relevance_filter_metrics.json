@@ -1,0 +1,95 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 3,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 47,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 3,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 5,
+  "candidate_hybrid_gray_keep_domain": 71,
+  "candidate_hybrid_gray_rule_drop": 201,
+  "candidate_hybrid_gray_rule_keep": 71,
+  "candidate_hybrid_keep_overseas_global_reference": 21,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 5,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 413,
+  "candidate_hybrid_model_drop": 31,
+  "candidate_hybrid_model_keep": 176,
+  "candidate_hybrid_model_keep_with_domain_anchor": 176,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 413,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-30",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 3,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 47,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 3,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 2,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 5,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 201,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 71,
+    "candidate_hybrid_keep_overseas_global_reference": 21,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 5,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 413,
+    "candidate_hybrid_model_drop_prob_le_threshold": 31,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 176
+  },
+  "dropped_count": 299,
+  "input_count": 985,
+  "kept_count": 686,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 985,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 46,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "(2027 금융키워드③지각변동)2금융권 건전성, '숫자' 관리 넘어 '내실' 기...",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325655&inflow=N"
+    },
+    {
+      "title": "[신년사] 김기문 중기중앙회장 “대기업 중심의 성장만으로는 한계”…...",
+      "url": "https://www.etnews.com/20261229000404"
+    },
+    {
+      "title": "OECD, 주택시장 '현금 부자 쏠림' 지적했는데 … 李, 죌 대로 죈 주담대...",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950228.html"
+    },
+    {
+      "title": "[아듀 2026 금융결산-中] 금융 대전환의 원년…'성장과 위기' 교차한 은...",
+      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518815"
+    },
+    {
+      "title": "iM금융 ‘황병우 2기’ 확정…지속가능 성장·밸류업 겨냥",
+      "url": "https://www.metroseoul.co.kr/article/20261229500584"
+    },
+    {
+      "title": "김기문 중기중앙회장 \"K자형 양극화 극복하고 균형 성장 이뤄야\" [신년사...",
+      "url": "https://www.dailian.co.kr/news/view/1733179/?sc=Naver"
+    },
+    {
+      "title": "[2027 신년사] 중기중앙회 김기문 \"대기업 중심 성장 한계\"…K자 양극화...",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100322"
+    },
+    {
+      "title": "[신년사] 김기문 중기중앙회장 “K자 양극화 극복…균형 있는 성장 이뤄...",
+      "url": "https://www.viva100.com/article/20261229500103"
+    },
+    {
+      "title": "김기문 중기중앙회장 “대기업 중심 성장 한계…K자 양극화 극복해야”...",
+      "url": "https://www.etoday.co.kr/news/view/2666234"
+    },
+    {
+      "title": "수출 1조달러에도 中企는 소외…김기문 회장 \"K자 양극화 극복해야\"",
+      "url": "https://www.mt.co.kr/living/2026/12/30/2026122909135046432"
+    }
+  ]
+}
