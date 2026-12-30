@@ -3,10 +3,11 @@ from __future__ import annotations
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 import markdown
 
+from src.pipeline.continuity import SameStory
 from src.pipeline.fields import field_value as _field
 from src.pipeline.tagger import TaggedArticle
 from src.pipeline.content_type import classify_content_type
@@ -487,7 +488,13 @@ def _top_rank_score(item: TaggedArticle) -> float:
     return score
 
 
-def _select_top_items(tagged: list[TaggedArticle], limit: int = 10) -> list[TaggedArticle]:
+def _select_top_items(
+    tagged: list[TaggedArticle], limit: int = 10, *, once: bool = True
+) -> list[TaggedArticle]:
+    """Top 자리를 고른다. 이미 뽑힌 이슈와 같은 소식은 다른 후보가 없을 때만 넣는다.
+
+    ``once=False``는 그 규칙이 없던 때의 결과다. 전후를 견주는 `scripts/replay_top10.py`만 쓴다.
+    """
     pool = [it for it in tagged if _is_visible_in_main_report(it)]
     ranked = sorted(
         pool,
@@ -502,8 +509,6 @@ def _select_top_items(tagged: list[TaggedArticle], limit: int = 10) -> list[Tagg
     selected: list[TaggedArticle] = []
     seen_clusters: set[str] = set()
     seen_titles: set[str] = set()
-    sector_counts: dict[str, int] = defaultdict(int)
-    topic_counts: dict[str, int] = defaultdict(int)
     cap_by_sector = {"거시·시장": 2, "디지털자산": 2, "기타": 1}
     sector_limit = 3
 
@@ -518,83 +523,51 @@ def _select_top_items(tagged: list[TaggedArticle], limit: int = 10) -> list[Tagg
         needles = ("비트코인 신고가", "암호화폐 랠리", "코인 시세", "뉴욕증시 상승 마감", "나스닥 상승 마감", "피자데이", "행사 개최")
         return any(n in text for n in needles)
 
-    global_count = 0
-    generic_move_count = 0
+    stories = SameStory(pool)
+    told: list[TaggedArticle] = []  # 이미 뽑힌 소식이라 건너뛴 이슈. 이것과 같은 소식도 같은 소식이다
 
-    for item in ranked:
-        if len(selected) >= limit:
-            break
-        sector = _primary_sector(item)
-        cluster_id = str(_field(item.article, "cluster_id") or "").strip()
+    def is_told(item: TaggedArticle) -> bool:
+        return once and any(stories.same(item, other) for other in (*selected, *told))
+
+    def is_taken(item: TaggedArticle) -> bool:
         title_key = norm_title(getattr(item.article, "title", None) or "")
-        if not title_key or title_key in seen_titles:
-            continue
-        if cluster_id and cluster_id in seen_clusters:
-            continue
-        if sector_counts[sector] >= cap_by_sector.get(sector, sector_limit):
-            continue
-        if is_global_topic(item) and global_count >= 2:
-            continue
-        if is_generic_market_move(item) and generic_move_count >= 2:
-            continue
-        selected.append(item)
-        seen_titles.add(title_key)
-        if cluster_id:
-            seen_clusters.add(cluster_id)
-        sector_counts[sector] += 1
-        top_topic = (item.topics or [""])[0]
-        if top_topic:
-            topic_counts[top_topic] += 1
-        if is_global_topic(item):
-            global_count += 1
-        if is_generic_market_move(item):
-            generic_move_count += 1
+        cluster_id = str(_field(item.article, "cluster_id") or "").strip()
+        return not title_key or title_key in seen_titles or bool(cluster_id) and cluster_id in seen_clusters
 
-    if len(selected) < limit:
-        def _has_remaining_non_capped_candidate() -> bool:
-            for cand in ranked:
-                cluster_id = str(_field(cand.article, "cluster_id") or "").strip()
-                title_key = norm_title(getattr(cand.article, "title", None) or "")
-                if not title_key or title_key in seen_titles:
-                    continue
-                if cluster_id and cluster_id in seen_clusters:
-                    continue
-                if _primary_sector(cand) not in {"거시·시장", "디지털자산"}:
-                    return True
-            return False
+    def fits_caps(item: TaggedArticle) -> bool:
+        sector = _primary_sector(item)
+        return not (
+            sum(_primary_sector(x) == sector for x in selected) >= cap_by_sector.get(sector, sector_limit)
+            or is_global_topic(item) and sum(map(is_global_topic, selected)) >= 2
+            or is_generic_market_move(item) and sum(map(is_generic_market_move, selected)) >= 2
+        )
 
+    def waits_for_others(item: TaggedArticle, repeats: bool) -> bool:
+        """거시·디지털자산은 다른 업권의 후보가 남아 있으면 상한을 넘지 않는다."""
+        capped = {"거시·시장", "디지털자산"}
+        return _primary_sector(item) in capped and any(
+            _primary_sector(x) not in capped and not is_taken(x) and (repeats or not is_told(x)) for x in ranked
+        )
+
+    def take(repeats: bool, may_take: Callable[[TaggedArticle], bool]) -> None:
         for item in ranked:
             if len(selected) >= limit:
-                break
-            sector = _primary_sector(item)
-            cluster_id = str(_field(item.article, "cluster_id") or "").strip()
-            title_key = norm_title(getattr(item.article, "title", None) or "")
-            if not title_key or title_key in seen_titles:
+                return
+            if is_taken(item) or not may_take(item):
                 continue
-            if cluster_id and cluster_id in seen_clusters:
-                continue
-            if sector in {"거시·시장", "디지털자산"} and _has_remaining_non_capped_candidate():
+            if not repeats and is_told(item):
+                told.append(item)
                 continue
             selected.append(item)
-            seen_titles.add(title_key)
-            if cluster_id:
+            seen_titles.add(norm_title(item.article.title or ""))
+            if cluster_id := str(_field(item.article, "cluster_id") or "").strip():
                 seen_clusters.add(cluster_id)
 
-    if len(selected) < limit:
-        for item in pool:
-            if len(selected) >= limit:
-                break
-            cluster_id = str(_field(item.article, "cluster_id") or "").strip()
-            title_key = norm_title(getattr(item.article, "title", None) or "")
-            if not title_key or title_key in seen_titles:
-                continue
-            if cluster_id and cluster_id in seen_clusters:
-                continue
-            selected.append(item)
-            seen_titles.add(title_key)
-            if cluster_id:
-                seen_clusters.add(cluster_id)
-
+    # 상한 안에서 → 상한을 풀고 → (그래도 모자라면) 같은 소식까지 넣어 같은 차례로 → 남은 것 아무거나
+    for repeats in (False, True):
+        take(repeats, fits_caps)
+        take(repeats, lambda item: not waits_for_others(item, repeats))
+    take(True, lambda item: True)
     return selected
 
 

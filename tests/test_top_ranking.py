@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import json
 from datetime import datetime, timedelta
+from pathlib import Path
 
 from src.pipeline.normalize import Article
 from src.pipeline.report import _select_top_items, top_report_items, visible_report_items
@@ -116,3 +118,89 @@ def test_only_low_value_items_still_fill_top_items():
         _mk(3, "은행권 사회공헌 캠페인 확대", sector="은행", topics=["업계동정·사회공헌"]),
     ]
     assert len(top_report_items(items, limit=10)) == 3
+
+
+# --- 같은 소식은 한 자리 (docs/plans/top-ten-worth-reading.md U1) ---------------
+
+
+def _related(item: TaggedArticle, *titles: str) -> TaggedArticle:
+    item.article.related_articles = [{"title": t, "link": f"https://example.com/r/{n}"} for n, t in enumerate(titles)]
+    return item
+
+
+OTHERS = ["보험사 후순위채 발행 잇따라", "카드론 잔액 석 달째 감소", "증권사 유동성 비율 규제 확대", "캐피탈채 스프레드 축소"]
+
+
+def test_the_same_news_split_into_two_issues_takes_one_place():
+    items = [
+        _related(_mk(1, "금감원, 디지털금융보안국 신설...금융권 해킹 총력 대응", sector="감독·제재", score=9.0),
+                 "금감원, 금융보안 전담국 신설…민생특사경 준비단도 출범"),
+        _mk(2, "금감원, 보안 전담국·민생특사경준비단 신설… 포용금융 조직도 마련", sector="감독·제재", score=8.9),
+        *(_mk(10 + n, t, sector=s) for n, (t, s) in enumerate(zip(OTHERS, ("보험", "여전", "IB·자본시장", "여전")))),
+    ]
+    titles = _titles(_select_top_items(items, limit=4))
+    assert items[0].article.title in titles
+    assert items[1].article.title not in titles  # 대표 제목끼리는 다르지만 묶인 기사 제목이 같은 소식이다
+    assert items[1].article.title in _titles(_select_top_items(items, limit=4, once=False))
+
+
+def test_different_news_on_one_topic_keeps_both_places():
+    pairs = [
+        ("불법사금융업자 탈세까지 잡는다…공정위·금융위·국세청·금감원 공조", "불법사금융 향하는 취약계층… 대출 거절부터 위기 포착"),
+        ("은행 부동산PF 신용공여 20% 한도 확정…2027년 1월부터 시행", "부동산 PF 수치 개선 착시…? 내년 저축은행 더 어려워질 이유"),
+        ("금감원, 저축은행 검사 착수", "금감원, 보험사 불완전판매 제재"),
+    ]
+    for one, other in pairs:
+        items = [_mk(1, one, sector="대부", score=9.0), _mk(2, other, sector="은행", score=8.9),
+                 *(_mk(10 + n, t, sector="보험") for n, t in enumerate(OTHERS))]
+        assert {one, other} <= set(_titles(_select_top_items(items, limit=3))), one
+
+
+def test_the_same_number_or_body_tells_the_same_news_in_other_words():
+    noise = [_mk(20 + n, t, sector="보험", score=1.5) for n, t in enumerate(OTHERS)]
+    one = _mk(1, "이창용 전 한은 총재, 지방 이전에 우려…\"한은, 금융 중심지에 있어야\"", sector="은행", score=9.0)
+    body = _mk(2, "지방 가도 걱정인 한국은행·금감원…이전비 2조원 어쩌나", sector="은행", score=8.9)
+    titles = _titles(_select_top_items([one, body, *noise], limit=3))
+    assert (one.article.title in titles) != (body.article.title in titles)
+    count = _mk(1, "해외 코인거래소 제동…FIU, 9곳 접속차단 요청", sector="은행", score=9.0)
+    again = _mk(2, "미신고 코인거래소 9곳 추가 적발…국내 이용자 접속 제한", sector="은행", score=8.9)
+    unlike = _mk(3, "저축은행 9곳 새 대표 선임", sector="은행", score=8.8)  # 수만 같고 다른 소식이다
+    titles = _titles(_select_top_items([count, again, unlike, *noise], limit=3))
+    assert (count.article.title in titles) != (again.article.title in titles)
+    assert unlike.article.title in titles
+
+
+def test_the_same_news_fills_the_list_only_when_nothing_else_is_left():
+    items = [_mk(n, f"금감원, 디지털금융보안국 신설 {n}보", sector="감독·제재", score=9.0 - n / 10) for n in range(1, 5)]
+    items.append(_mk(9, "카드론 잔액 석 달째 감소", sector="여전", score=5.0))
+    titles = _titles(_select_top_items(items, limit=10))
+    assert titles[:2] == ["금감원, 디지털금융보안국 신설 1보", "카드론 잔액 석 달째 감소"]
+    assert len(titles) == 5
+
+
+def test_an_issue_without_related_articles_or_title_does_not_stop_the_list():
+    odd = _mk(1, "", score=9.0)
+    odd.article.related_articles = None
+    plain = _related(_mk(2, "카드론 잔액 석 달째 감소"), None, "")
+    assert _titles(_select_top_items([odd, plain], limit=10)) == ["카드론 잔액 석 달째 감소"]
+
+
+def test_the_judged_places_are_mostly_told_apart_by_the_titles_alone():
+    """실제 Top 10 14일의 대표 제목만으로도 잘못 빼는 자리가 없다. 묶인 제목까지 본 값은 replay_top10이 잰다."""
+    from src.pipeline.continuity import SameStory
+
+    path = Path(__file__).parent / "fixtures" / "top10_wasted.json"
+    days = json.loads(path.read_text(encoding="utf-8"))["days"]
+    assert (sum(len(d["same"]) for d in days.values()), sum(len(d["notice"]) for d in days.values())) == (24, 7)
+    caught, wrong = 0, []
+    for day in days.values():
+        items, kept = [_mk(n, t) for n, t in enumerate(day["titles"], 1)], []
+        stories = SameStory(items)
+        for n, item in enumerate(items, 1):
+            if any(stories.same(item, other) for other in kept):
+                caught += str(n) in day["same"]
+                if str(n) not in day["same"]:
+                    wrong.append(item.article.title)
+            else:
+                kept.append(item)
+    assert caught >= 12 and not wrong

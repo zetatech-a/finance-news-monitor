@@ -33,6 +33,7 @@ Good: `exit=0`, golden `filter_precision` and `candidate_recall` at 1.0, and clu
 
 - **Compare before and after.** Run it on `main` first, then on your branch, and paste both lines in the PR. A changed number needs a reason.
 - Clustering changes: also run `python -m scripts.measure_clusters $(ls reports/_candidates/2026-12-{09,1?,20,21,22}_candidates.csv)` on both. It prints per day the visible issues, the articles in large clusters whose headline does not name the issue (`unsupported`), and the largest cluster. 14 days take about a minute.
+- Top 10 changes: `python -m scripts.replay_top10 --days 14` prints each stored day's Top 10 without and with the "one place per story" rule (`-` left, `+` came in, `N위와 0.36` is the closest earlier place). Read every `-`: it must be the same announcement, event, or decision as a place above it. `--end 2026-12-29 --sweep` counts the rule against the 14 judged days in `tests/fixtures/top10_wasted.json`: `규칙  잡음 19  잘못 뺌 1`. About a minute each; nothing is written.
 - Report page or email layout changes: run `python -m pytest -q tests/test_report_layout.py tests/test_report_templates.py`, then build the page below and look at it.
 - `python -m src.run_daily --dry_run` only prints the collection window. It proves nothing about articles. Never run `run_daily` without `--dry_run` here.
 
