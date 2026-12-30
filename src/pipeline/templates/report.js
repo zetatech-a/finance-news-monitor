@@ -316,6 +316,18 @@
     sortSel?.addEventListener("change", ()=>{ applySort(); applyFilter(); });
     themeBtn?.addEventListener("click", toggleTheme);
 
+    // 열 줄에서 고른 카드가 검색·필터에 가려져 있으면 모두 풀고 보여 준다.
+    document.querySelectorAll("[data-top-line] a").forEach(line => line.addEventListener("click", () => {
+      const card = document.getElementById(line.hash.slice(1));
+      if(!card || card.offsetParent) return;
+      if(search) search.value = "";
+      [topOnly, favOnly, newOnly].forEach(box => { if(box) box.checked = false; });
+      setActivePill("ALL");
+      setActiveTopicPill("ALL");
+      pendingRender = { recomputeMatch: true, recomputeSort: false, resetPagination: true };
+      runRender();
+    }));
+
     navElements.forEach(nav => nav.addEventListener("scroll", updateNavScrollHints, { passive: true }));
     window.addEventListener("resize", updateNavScrollHints);
   }

@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from datetime import datetime, timedelta
 
+from src.pipeline import quality
 from src.pipeline.normalize import Article
 from src.pipeline.quality import build_quality_metrics, write_quality_metrics
 from src.pipeline.report import render_html, top_report_items, visible_report_items
@@ -188,6 +189,8 @@ def test_build_quality_metrics_empty_inputs_produce_zeroed_sections():
         "sector_counts": {},
         "topic_counts": {},
         "no_topic_count": 0,
+        "same_story_pairs": 0,
+        "notice_count": 0,
         "items": [],
     }
     assert metrics["publishers"] == {
@@ -294,6 +297,8 @@ def test_report_helpers_empty_inputs_and_schema_stay_stable():
         "sector_counts",
         "topic_counts",
         "no_topic_count",
+        "same_story_pairs",
+        "notice_count",
         "items",
     }
 
@@ -324,3 +329,21 @@ def test_report_helpers_are_deterministic_and_match_html_visibility():
     cards, folded = html.split("<details class='folded'")
     assert "low misc hidden" not in cards  # 카드가 아니라 접은 목록에만 있다
     assert "low misc hidden" in folded
+
+
+def test_top10_counts_the_same_story_and_notices_and_survives_a_failure(monkeypatch):
+    one = _tagged(1, title="금감원, 저축은행 3곳 정리 계획 발표")
+    again = _tagged(2, title="금감원 저축은행 3곳 정리 계획 발표")
+    notice = _tagged(3, title="[사고] 2026 금융증권대상 시상식 개최")
+    items = [one, again, notice]
+
+    def top10() -> dict:
+        return build_quality_metrics(
+            report_date="2026-12-30", generated_at=None, counts={}, tagged_before_cluster=items,
+            tagged_final=items, top_items=items,
+        )["top10"]
+
+    assert (top10()["same_story_pairs"], top10()["notice_count"]) == (1, 1)
+    monkeypatch.setattr(quality, "SameStory", lambda items: 1 / 0)
+    broken = top10()
+    assert broken["count"] == 3 and broken["same_story_pairs"] is None and broken["notice_count"] is None

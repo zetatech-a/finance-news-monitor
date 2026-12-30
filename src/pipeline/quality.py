@@ -1,14 +1,19 @@
 from __future__ import annotations
 
 import json
+import logging
 import math
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+from src.pipeline.content_type import is_notice
+from src.pipeline.continuity import SameStory
 from src.pipeline.fields import field_value as _field, unwrap_article as _article
 from src.pipeline.tagger import TaggedArticle
+
+logger = logging.getLogger(__name__)
 
 MISC_SECTOR = "\uae30\ud0c0"
 
@@ -221,7 +226,22 @@ def _cluster_metrics(
     }
 
 
-def _top10_metrics(top_items: list[TaggedArticle]) -> dict[str, Any]:
+def _top10_repeats(top_items: list[TaggedArticle], day: list[TaggedArticle]) -> dict[str, int | None]:
+    """같은 소식으로 본 짝과 안내의 수. 재지 못하면 비워 두고 나머지 값은 남긴다."""
+    try:
+        stories = SameStory([*day, *top_items])
+        return {
+            "same_story_pairs": sum(
+                stories.same(one, other) for n, one in enumerate(top_items) for other in top_items[:n]
+            ),
+            "notice_count": sum(map(is_notice, top_items)),
+        }
+    except Exception as exc:
+        logger.warning("Top 10 repeats were not measured: %s", type(exc).__name__)
+        return {"same_story_pairs": None, "notice_count": None}
+
+
+def _top10_metrics(top_items: list[TaggedArticle], day: list[TaggedArticle]) -> dict[str, Any]:
     sector_counts: Counter[str] = Counter()
     topic_counts: Counter[str] = Counter()
     no_topic_count = 0
@@ -238,6 +258,7 @@ def _top10_metrics(top_items: list[TaggedArticle]) -> dict[str, Any]:
         "sector_counts": _sorted_counter(sector_counts),
         "topic_counts": _sorted_counter(topic_counts),
         "no_topic_count": no_topic_count,
+        **_top10_repeats(top_items, day),
         "items": [_sample(item) for item in top_items],
     }
 
@@ -295,7 +316,7 @@ def build_quality_metrics(
         "counts": _count_metrics(counts, before_cluster_items, final_items),
         "taxonomy": _taxonomy_metrics(final_items),
         "clusters": _cluster_metrics(final_items, mega_cluster_threshold),
-        "top10": _top10_metrics(top_items),
+        "top10": _top10_metrics(top_items, final_items),
         "publishers": _publisher_metrics(final_items),
     }
 

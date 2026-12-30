@@ -14,7 +14,7 @@ import pytest
 from src.config import KST
 from src.pipeline import report as report_module
 from src.pipeline.normalize import Article
-from src.pipeline.report import render_html, render_markdown
+from src.pipeline.report import render_html, render_markdown, top_report_items
 from src.pipeline.tagger import TaggedArticle
 
 BASE = datetime(2026, 8, 5, 9, 0, tzinfo=KST)
@@ -420,3 +420,29 @@ def test_folded_list_changes_nothing_else():
     assert with_hidden[:start] + with_hidden[end:] == render_html(BASE, shown, [])
     assert render_markdown(BASE, shown + hidden, []) == render_markdown(BASE, shown, [])
     assert _titles(report_module.visible_report_items(shown + hidden)) == _titles(shown)
+
+
+# --- 첫 화면의 열 줄 -------------------------------------------------------------
+
+
+def test_ten_lines_come_before_search_and_lead_to_their_cards():
+    items = [_tagged(n, sector=s) for n, s in enumerate(["대부", "은행", "저축은행", "보험"], 1)]
+    items[1].article.cluster_size = 12
+    items[2].article.previous_title = "어제 기사"
+    page = render_html(BASE, items, [])
+    lines = re.findall(r"<li data-top-line>.*?</li>", page)
+    top = top_report_items(items)
+
+    assert len(lines) == len(top) == 4
+    assert page.index("class='top-lines'") < page.index('class="report-controls"')
+    for rank, (line, item) in enumerate(zip(lines, top), 1):
+        assert f"href='#top-{rank}'" in line and f">{item.sectors[0]}<" in line
+        assert "&lt;b&gt;제목&lt;/b&gt; &amp;" in line and "<b>" not in line
+        card = page.split(f"id='top-{rank}'")[1].split("</article>")[0]
+        assert f"기사 {item.article.title.split()[1]} " in card
+        assert ("12건 보도" in line) == (item is items[1])
+        assert ("어제에 이어" in line) == (item is items[2])
+
+
+def test_a_day_without_issues_has_no_lines():
+    assert "class='top-lines'" not in render_html(BASE, [], [])

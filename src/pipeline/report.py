@@ -583,6 +583,26 @@ def _select_top_items(
     return selected
 
 
+def _top_lines_html(top_items: list[TaggedArticle]) -> str:
+    """첫 화면의 열 줄: 순위, 제목, 업권, 보도 수, 어제에 이어. 누르면 아래 카드로 간다."""
+    if not top_items:
+        return ""
+    lines = []
+    for rank, item in enumerate(top_items, 1):
+        title = item.article.title or ""
+        size = _cluster_size(item.article)
+        marks = [f"<span class='top-line__sector'>{_h(_primary_sector(item))}</span>"]
+        if size > 1:
+            marks.append(f"<span>{size}건 보도</span>")
+        if _previous_title(item.article):
+            marks.append("<span>어제에 이어</span>")
+        lines.append(
+            f"<li data-top-line><a href='#top-{rank}' title='{_h(title)}'><span class='top-line__rank'>{rank}</span>"
+            f"<span class='top-line__title'>{_h(title)}</span><span class='top-line__marks'>{''.join(marks)}</span></a></li>"
+        )
+    return f"<nav class='top-lines' aria-label='오늘의 Top 이슈 10'><ol>{''.join(lines)}</ol></nav>"
+
+
 def visible_report_items(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
     """Return the same article set that the HTML report renders in sector sections."""
     by_sector, ordered_sectors = _build_visible_sector_buckets(tagged)
@@ -794,7 +814,9 @@ def render_html(
             f"<button class='pill' type='button' aria-pressed='false' data-topic-pill data-topic='__NO_TOPIC__'><strong>주제 없음</strong><span class='count'>{no_topic_count}</span></button>"
         )
 
-    def card_html(item: TaggedArticle, is_top: bool) -> str:
+    def card_html(item: TaggedArticle, rank: int = 0) -> str:
+        """``rank``는 Top 10의 자리. 업권 자리의 카드는 0이다."""
+        is_top = rank > 0
         a = item.article
         sector = item.sectors[0] if item.sectors else "기타"
         topics = item.topics or []
@@ -891,7 +913,7 @@ def render_html(
         )
 
         return (
-            f"<article class='card' data-card "
+            f"<article class='card' data-card {f'id={chr(39)}top-{rank}{chr(39)} tabindex={chr(39)}-1{chr(39)} ' if rank else ''}"
             f"data-sector='{_h(sector)}' data-top={'1' if is_top else '0'} "
             f"data-hay='{_h(hay)}' data-topics='{_h(topic_joined)}' data-ts='{ts}' data-rel='{rel_val}' "
             f"data-cluster='{_h(str(cluster_id or ''))}' data-cluster-size='{cluster_size_int}' "
@@ -919,7 +941,7 @@ def render_html(
         )
 
     top_cards = (
-        "\n".join(card_html(it, True) for it in top_items)
+        "\n".join(card_html(it, rank) for rank, it in enumerate(top_items, 1))
         if top_items
         else "<div class='note'>해당 기간 Top 이슈가 없습니다.</div>"
     )
@@ -933,7 +955,7 @@ def render_html(
         )
         if not items:
             continue
-        cards = "\n".join(card_html(it, False) for it in items)
+        cards = "\n".join(card_html(it) for it in items)
         section_note = "고신뢰 기타 기사만 최대 10건 표시" if s == "기타" else "섹터 클릭/검색/정렬 가능"
         sector_sections.append(
             f"<section data-group id='sec-{_h(s)}'>"
@@ -983,6 +1005,7 @@ def render_html(
       </div>
     </header>
 
+    {_top_lines_html(top_items)}
     <section class="report-controls" aria-label="검색 및 필터">
       <div class="report-controls__primary">
         <div class="input" title="제목/요약/업권/주제에서 검색">
