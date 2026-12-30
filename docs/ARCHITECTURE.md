@@ -259,14 +259,15 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 ### 요약이 분류에 미치는 영향 (중요)
 
 10단계의 **추출요약은 `Article.description`을 덮어쓰고**, 그 값이 11단계 재태깅과
-12단계 Top 10은 **같은 소식에 한 자리**만 준다(`report.py::_select_top_items`, `continuity.py::SameStory`). 묶기가 갈라놓은
-같은 발표·사건을 대표 제목과 묶인 기사 제목의 유사도(0.24 이상)로 찾고, 표현이 다르면 대표 제목에 같은 수가 있는지나 같은
-기관과 다른 말 둘이 함께 있는지를 본다. 건너뛴 이슈와 같은 소식도 같은 소식이다. 다른 후보가 없을 때만 다시 넣고, 업권
-자리의 카드는 그대로 나온다. 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
-`python -m scripts.replay_top10`이 전후를 보인다.
-
 12단계 Top 10 랭킹(`report.py::_top_rank_score`, `content_type.py`, `source_quality.py`)의
 입력이 된다. 즉 추출요약 결과는 분류·순위를 바꾼다.
+
+12단계 Top 10은 **같은 소식에 한 자리**만 준다(`report.py::_select_top_items`, `continuity.py::SameStory`). 묶기가 갈라놓은
+같은 발표·사건을 대표 제목과 묶인 기사 제목의 유사도(0.24 이상, 그 소식만의 말이 함께 있으면 0.20 이상)로 찾고, 표현이 다르면 대표 제목에 같은 수가 있는지나 같은
+기관과 다른 말 둘이 함께 있는지를 본다. 건너뛴 이슈와 같은 소식도 같은 소식이다. 다른 후보가 없을 때만 다시 넣고, 업권
+자리의 카드는 그대로 나온다. 일정표와 시상·공모·행사 안내(`content_type.py::is_notice`)도 다른 후보가 있으면 넣지 않는다.
+보도 수는 5건이 넘어도 두 배마다 0.8점씩 늘고 3.0점에서 멈춘다(`report.py::_coverage_score`). 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
+`python -m scripts.replay_top10`이 전후를 보인다.
 
 반면 **Gemini 3줄은 표시 전용**이다. 13단계는 노출 대상과 Top 10이 확정된 뒤에 실행되고
 `description`이 아니라 `Article.summary_lines`만 채우므로, Gemini 사용 여부와 무관하게

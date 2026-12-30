@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from datetime import datetime
 
-from src.pipeline.content_type import classify_content_type
+from src.pipeline.content_type import classify_content_type, is_notice
 from src.pipeline.normalize import Article
 from src.pipeline.tagger import TaggedArticle
 
@@ -318,3 +318,29 @@ def test_loan_ad_true_actor_enforcement_contexts_still_classify():
     assert classify_content_type(_item("금융위, 불법 대출 광고 단속 강화")) in {"regulatory", "risk"}
     assert classify_content_type(_item("금감원, 불법 대출 광고 단속 강화")) in {"regulatory", "risk"}
     assert classify_content_type(_item("경찰, 대출 광고 사기 수사 착수", sector="대부")) in {"regulatory", "risk"}
+
+
+def test_notices_of_awards_contests_and_events_are_events_whatever_the_body_says():
+    for title in (
+        "[사고] 2026 아주경제 금융증권대상 시상식 개최",
+        "[알림] 이데일리 금융대상 후보작을 모집합니다",
+        "서금원, 금융사기 예방 숏폼 공모전 수상작 공개…251편 출품",
+        "금융위, 하반기 적극행정 공무원 8명 시상",
+    ):
+        item = _item(title, description="불법사금융 사기 피해를 막은 금감원 검사 사례")
+        assert classify_content_type(item) == "event", title
+        assert is_notice(item), title
+
+
+def test_a_schedule_is_a_notice_but_an_action_with_the_same_words_is_news():
+    for title in ("[다음주 한국은행 및 금융위·금감원 일정]", "이번주 국내 주요 금융일정(12.20~12.27)"):
+        assert is_notice(_item(title)), title
+    for title in (
+        "금융위, 대부업법 시행령 입법예고 일정 발표",
+        "이번 주 금감원 저축은행 제재 일정 공개",
+        "금감원, 금융대상 시상식 협찬 강요한 은행 제재",
+        "보이스피싱 피해자 대상 환급 시작",
+        "공모펀드 수수료 인하",
+        "계좌이동 사고 저축은행 늘었다",
+    ):
+        assert not is_notice(_item(title)), title

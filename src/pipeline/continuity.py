@@ -21,6 +21,8 @@ SAME_NEWS_THRESHOLD = 0.45
 # 묶인 기사 제목끼리 가장 비슷한 짝으로 견주므로 대표 제목 하나씩만 견주는 위 기준보다 낮다.
 # 실제 Top 10 14일로 고른 값이다: python -m scripts.replay_top10 --days 14 --sweep
 SAME_STORY_THRESHOLD = 0.24
+# 대표 제목 둘에 그 소식만의 말("조직개편")이 함께 있으면 이만큼만 비슷해도 같은 소식으로 본다.
+SAME_WORD_THRESHOLD = 0.2
 # 대표 제목에 같은 수("174곳")가 있으면 이만큼만 비슷해도 같은 소식으로 본다.
 SAME_NUMBER_THRESHOLD = 0.1
 
@@ -35,7 +37,7 @@ _BODIES = {
 # 어느 금융 기사에나 나와서 두 제목에 함께 있어도 같은 소식이라는 근거가 되지 않는 말
 _COMMON = (
     "금융", "은행", "저축은행", "대부업", "가상자산", "불법사금융", "당국", "정부", "감독", "규제", "제재", "관리", "대출", "투자",
-    "시장", "건전성", "부실", "위험", "우려", "강화", "추진", "확대", "대응", "내년", "올해", "이번", "다음", "주요", "일정",
+    "시장", "건전성", "부실", "위험", "우려", "강화", "추진", "확대", "대응", "내년", "올해", "이번", "다음", "주요", "일정", "상승", "하락",
 )
 
 
@@ -113,7 +115,8 @@ class SameStory:
     """그날의 이슈 둘이 같은 소식인지 본다. 조각의 무게는 그날의 제목 전체에서 잰다.
 
     대표 제목과 묶인 기사 제목을 함께 견줘 비슷하면 같은 소식이다. 표현이 달라 비슷하지 않아도
-    대표 제목 둘에 같은 수가 있거나, 같은 기관과 다른 말 둘이 함께 있으면 같은 소식으로 본다.
+    대표 제목 둘에 같은 수가 있거나, 같은 기관과 다른 말 둘이 함께 있으면 같은 소식으로 본다. 조금 덜
+    비슷할 때는 그 소식만의 말이 하나라도 함께 있어야 한다.
     """
 
     def __init__(self, items: list[TaggedArticle]) -> None:
@@ -126,7 +129,11 @@ class SameStory:
         if score >= SAME_STORY_THRESHOLD:
             return True
         bodies, numbers, words = (a & b for a, b in zip(self._named[id(one)], self._named[id(other)]))
-        return bool(numbers) and score >= SAME_NUMBER_THRESHOLD or bool(bodies) and len(words) >= 2
+        return (
+            bool(words) and score >= SAME_WORD_THRESHOLD
+            or bool(numbers) and score >= SAME_NUMBER_THRESHOLD
+            or bool(bodies) and len(words) >= 2
+        )
 
     def score(self, one: TaggedArticle, other: TaggedArticle) -> float:
         """두 이슈의 제목 가운데 가장 비슷한 짝의 유사도(0~1)."""
