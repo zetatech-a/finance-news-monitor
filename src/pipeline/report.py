@@ -10,9 +10,10 @@ import markdown
 from src.pipeline.continuity import SameStory
 from src.pipeline.fields import field_value as _field
 from src.pipeline.tagger import TaggedArticle
-from src.pipeline.content_type import classify_content_type
+from src.pipeline.content_type import classify_content_type, is_notice
 from src.pipeline.source_quality import source_quality_rank_adjustment
 
+import math
 import re
 import html as ihtml
 
@@ -401,6 +402,15 @@ def _has_material_policy_action(text: str) -> bool:
     return any(p in text for p in material_patterns)
 
 
+def _coverage_score(reports: int) -> float:
+    """보도 수의 점수. 5건까지는 한 건마다 0.28, 그 뒤로는 두 배가 될 때마다 0.8, 많아야 3.0이다.
+
+    관련도 1점이 1점이므로 아무리 많이 보도돼도 관련도가 3점 높은 소식을 넘지 못한다.
+    """
+    reports = max(reports, 1)
+    return min(min(reports, 5) * 0.28 + 0.8 * math.log2(max(reports, 5) / 5), 3.0)
+
+
 def _top_rank_score(item: TaggedArticle) -> float:
     sector = _primary_sector(item)
     topics = set(item.topics or [])
@@ -417,7 +427,7 @@ def _top_rank_score(item: TaggedArticle) -> float:
         score += relevance if relevance > 1.0 else relevance * 7.5
     cluster_size = _field(item.article, "cluster_size")
     if isinstance(cluster_size, int):
-        score += min(max(cluster_size, 1), 5) * 0.28
+        score += _coverage_score(cluster_size)
 
     sector_weights = {
         "대부": 2.1,
@@ -491,9 +501,9 @@ def _top_rank_score(item: TaggedArticle) -> float:
 def _select_top_items(
     tagged: list[TaggedArticle], limit: int = 10, *, once: bool = True
 ) -> list[TaggedArticle]:
-    """Top 자리를 고른다. 이미 뽑힌 이슈와 같은 소식은 다른 후보가 없을 때만 넣는다.
+    """Top 자리를 고른다. 이미 뽑힌 이슈와 같은 소식, 일정·시상·공모 안내는 다른 후보가 없을 때만 넣는다.
 
-    ``once=False``는 그 규칙이 없던 때의 결과다. 전후를 견주는 `scripts/replay_top10.py`만 쓴다.
+    ``once=False``는 두 규칙이 없던 때의 결과다(점수는 지금 것). 전후를 견주는 `scripts/replay_top10.py`만 쓴다.
     """
     pool = [it for it in tagged if _is_visible_in_main_report(it)]
     ranked = sorted(
@@ -526,6 +536,8 @@ def _select_top_items(
     stories = SameStory(pool)
     told: list[TaggedArticle] = []  # 이미 뽑힌 소식이라 건너뛴 이슈. 이것과 같은 소식도 같은 소식이다
 
+    notices = {id(item) for item in pool if once and is_notice(item)}
+
     def is_told(item: TaggedArticle) -> bool:
         return once and any(stories.same(item, other) for other in (*selected, *told))
 
@@ -546,7 +558,7 @@ def _select_top_items(
         """거시·디지털자산은 다른 업권의 후보가 남아 있으면 상한을 넘지 않는다."""
         capped = {"거시·시장", "디지털자산"}
         return _primary_sector(item) in capped and any(
-            _primary_sector(x) not in capped and not is_taken(x) and (repeats or not is_told(x)) for x in ranked
+            _primary_sector(x) not in capped and id(x) not in notices and not is_taken(x) and (repeats or not is_told(x)) for x in ranked
         )
 
     def take(repeats: bool, may_take: Callable[[TaggedArticle], bool]) -> None:
@@ -563,10 +575,10 @@ def _select_top_items(
             if cluster_id := str(_field(item.article, "cluster_id") or "").strip():
                 seen_clusters.add(cluster_id)
 
-    # 상한 안에서 → 상한을 풀고 → (그래도 모자라면) 같은 소식까지 넣어 같은 차례로 → 남은 것 아무거나
+    # 상한 안에서 → 상한을 풀고 → (그래도 모자라면) 같은 소식까지 넣어 같은 차례로 → 남은 것 아무거나(안내도)
     for repeats in (False, True):
-        take(repeats, fits_caps)
-        take(repeats, lambda item: not waits_for_others(item, repeats))
+        take(repeats, lambda item: id(item) not in notices and fits_caps(item))
+        take(repeats, lambda item: id(item) not in notices and not waits_for_others(item, repeats))
     take(True, lambda item: True)
     return selected
 

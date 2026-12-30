@@ -143,6 +143,11 @@ EXPLICIT_SCHEDULE_TITLE_TERMS = (
     "금융위원회 주간 일정", "금융감독원 주간 일정", "회의 일정", "브리핑 일정",
 )
 SCHEDULE_TITLE_PATTERN = re.compile(r"(오늘|이번\s*주|다음\s*주|주간|월간).{0,20}(일정|캘린더|회의 일정|브리핑 일정|설명회 일정)")
+# 언론사나 기관이 알리는 말: "[사고]"·"[알림]"과 시상·공모·행사 안내
+NOTICE_TITLE_PATTERN = re.compile(
+    r"^\s*\[(?:사고|알림|공지|안내|모집)\]|\[[^\]]*(?:대상|어워즈|어워드)\]"
+    r"|시상식|공모전|수상작|후보작|\d+\s*명\s*시상|(?:참가자|참가팀|수강생|응모작)\s*모집|(?:행사|세미나|설명회|포럼|컨퍼런스)\s*(?:개최|안내)"
+)
 OPINION_TERMS = ("칼럼", "사설", "기고", "기자수첩", "시론", "데스크", "전문가 진단")
 BRIEFING_TERMS = ("금융 브리핑", "오늘의 은행", "금융권 소식", "단신", "브리핑", "금융 레이더", "업계 소식")
 LOCAL_SOCIAL_TERMS = ("사회공헌", "기부", "후원", "봉사", "장학금", "지역사회", "취약계층")
@@ -187,6 +192,21 @@ def _is_explicit_schedule_title(title: str) -> bool:
     return _has_any(title, EXPLICIT_SCHEDULE_TITLE_TERMS) or SCHEDULE_TITLE_PATTERN.search(title) is not None
 
 
+def _acts_on_someone(title: str) -> bool:
+    """제재·검사·입법예고처럼 무엇을 했다는 제목. 안내의 모양이어도 소식이다."""
+    return _has_any(title, (*REGULATORY_ACTIONS, "입법예고", "규정변경예고"))
+
+
+def _is_notice_title(title: str) -> bool:
+    return NOTICE_TITLE_PATTERN.search(title) is not None and not _acts_on_someone(title)
+
+
+def is_notice(item: Any) -> bool:
+    """일정표이거나 시상·공모·행사 안내인가. 다른 소식이 있으면 Top 10에 넣지 않는다."""
+    title = _title_text(item)
+    return _is_notice_title(title) or classify_content_type(item) == "schedule" and not _acts_on_someone(title)
+
+
 def classify_content_type(item: Any) -> ContentType:
     """Classify a tagged finance-news item for Top 10 ranking adjustments."""
     article_text = _article_text(item)
@@ -195,6 +215,10 @@ def classify_content_type(item: Any) -> ContentType:
     text = _join_text([article_text, metadata_text])
     title = _title_text(item)
     topics = " ".join(_list_field(item, "topics"))
+
+    # 본문에 "사기 예방" 같은 말이 있어도 안내는 안내다.
+    if _is_notice_title(title):
+        return "event"
 
     # Format labels that are explicit in the title should win over weaker anchors.
     if _has_any(text, OPINION_TERMS):

@@ -4,8 +4,9 @@ import json
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from src.pipeline.continuity import SameStory
 from src.pipeline.normalize import Article
-from src.pipeline.report import _select_top_items, top_report_items, visible_report_items
+from src.pipeline.report import _coverage_score, _select_top_items, _top_rank_score, top_report_items, visible_report_items
 from src.pipeline.tagger import TaggedArticle
 
 
@@ -204,3 +205,40 @@ def test_the_judged_places_are_mostly_told_apart_by_the_titles_alone():
             else:
                 kept.append(item)
     assert caught >= 12 and not wrong
+
+
+def test_a_notice_takes_a_place_only_when_nothing_else_is_left():
+    news = [_mk(n, f"{name} 연체율 {n}.{n}% 공시", sector=sector, score=3.0) for n, (name, sector) in enumerate(
+        [("가나은행", "은행"), ("다라저축은행", "저축은행"), ("마바캐피탈", "여전")], 1
+    )]
+    notices = [
+        _mk(11, "[사고] 2026 금융증권대상 시상식 개최", sector="보험", score=25.0),
+        _mk(12, "[다음주 한국은행 및 금융위·금감원 일정]", sector="대부", score=25.0),
+    ]
+    assert set(_titles(_select_top_items(news + notices, limit=3))) == set(_titles(news))
+    assert set(_titles(_select_top_items(news + notices, limit=5))[3:]) == set(_titles(notices))
+
+
+def test_more_coverage_counts_beyond_five_reports_but_never_beats_relevance():
+    scores = [_coverage_score(n) for n in (0, 1, 5, 6, 15, 30, 80, 5000)]
+    assert scores[0] == scores[1] == 0.28 and abs(scores[2] - 1.4) < 1e-9
+    assert scores[1:7] == sorted(scores[1:7]) and scores[3] > scores[2]
+    assert scores[-1] == 3.0
+
+    wide = _mk(1, "은행 신용대출 상품 개편", score=20.0)
+    wide.article.cluster_size = 5000
+    relevant = _mk(2, "카드사 신용대출 상품 개편", score=23.0)
+    assert _top_rank_score(relevant) > _top_rank_score(wide)
+
+
+def test_a_little_less_alike_is_the_same_news_only_with_a_word_of_its_own(monkeypatch):
+    one = _mk(1, "4대 금융지주 내년 조직개편 키워드")
+    other = _mk(2, "금융권 조직개편 마무리")
+    apart = _mk(3, "금리 상승에 건전성 부담")
+    third = _mk(4, "연체율 상승에 건전성 관리")
+    monkeypatch.setattr(SameStory, "score", lambda self, a, b: 0.21)
+    stories = SameStory([one, other, apart, third])
+    assert stories.same(one, other)
+    assert not stories.same(apart, third)  # "상승" is in any financial headline
+    monkeypatch.setattr(SameStory, "score", lambda self, a, b: 0.19)
+    assert not stories.same(one, other)
