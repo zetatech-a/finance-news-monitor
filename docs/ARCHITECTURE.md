@@ -36,7 +36,7 @@ finance-news-monitor/
 │       ├── fulltext_fetch.py   # HTML fetch (charset_normalizer) + main-text extraction (BS4+lxml)
 │       ├── gemini_cache.py     # Gemini 3-line cache (versioned key, atomic write, separate file)
 │       ├── gemini_summary.py   # Gemini API 3-line Korean summary (optional, display-only)
-│       ├── continuity.py       # Marks issues already shown in the previous day's report (display only)
+│       ├── continuity.py       # Same news by headline: marks what the previous report had (display only), and one Top 10 place per story
 │       ├── issue_cluster.py    # Same-issue clustering across outlets (fingerprints + similarity)
 │       ├── normalize.py        # Article dataclass + raw dict → Article
 │       ├── quality.py          # Per-run quality metrics JSON (counts/taxonomy/clusters/top10)
@@ -259,6 +259,12 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 ### 요약이 분류에 미치는 영향 (중요)
 
 10단계의 **추출요약은 `Article.description`을 덮어쓰고**, 그 값이 11단계 재태깅과
+12단계 Top 10은 **같은 소식에 한 자리**만 준다(`report.py::_select_top_items`, `continuity.py::SameStory`). 묶기가 갈라놓은
+같은 발표·사건을 대표 제목과 묶인 기사 제목의 유사도(0.24 이상)로 찾고, 표현이 다르면 대표 제목에 같은 수가 있는지나 같은
+기관과 다른 말 둘이 함께 있는지를 본다. 건너뛴 이슈와 같은 소식도 같은 소식이다. 다른 후보가 없을 때만 다시 넣고, 업권
+자리의 카드는 그대로 나온다. 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
+`python -m scripts.replay_top10`이 전후를 보인다.
+
 12단계 Top 10 랭킹(`report.py::_top_rank_score`, `content_type.py`, `source_quality.py`)의
 입력이 된다. 즉 추출요약 결과는 분류·순위를 바꾼다.
 

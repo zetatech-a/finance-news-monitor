@@ -1,4 +1,8 @@
-"""어제 보고서에 이미 나온 소식인지 알아본다. 표시만 하고 이슈·순서·Top 10은 바꾸지 않는다."""
+"""제목으로 같은 소식인지 알아본다.
+
+- 어제 보고서에 이미 나온 소식(`mark_continued`): 표시만 하고 이슈·순서는 바꾸지 않는다.
+- 묶기가 갈라놓은 같은 소식(`SameStory`): Top 10이 한 자리만 주는 데 쓴다.
+"""
 from __future__ import annotations
 
 import logging
@@ -14,6 +18,25 @@ from src.pipeline.tagger import TaggedArticle
 logger = logging.getLogger(__name__)
 
 SAME_NEWS_THRESHOLD = 0.45
+# 묶인 기사 제목끼리 가장 비슷한 짝으로 견주므로 대표 제목 하나씩만 견주는 위 기준보다 낮다.
+# 실제 Top 10 14일로 고른 값이다: python -m scripts.replay_top10 --days 14 --sweep
+SAME_STORY_THRESHOLD = 0.24
+# 대표 제목에 같은 수("174곳")가 있으면 이만큼만 비슷해도 같은 소식으로 본다.
+SAME_NUMBER_THRESHOLD = 0.1
+
+_NUMBER = re.compile(r"\d[\d,.]*(?:조|억|만|천|곳|건|명|개|%|배)")
+# 제목에 나오는 이름 -> 하나로 부르는 이름
+_BODIES = {
+    "한국은행": "한은", "한은": "한은", "금융감독원": "금감원", "금감원": "금감원", "금융위원회": "금융위", "금융위": "금융위",
+    "금융정보분석원": "fiu", "fiu": "fiu", "예금보험공사": "예보", "예보": "예보", "국책은행": "국책은행", "국세청": "국세청",
+    "공정위": "공정위", "서금원": "서금원", "새도약기금": "새도약기금", "닥사": "닥사",
+    "신협": "신협", "농협": "농협", "새마을금고": "새마을금고",
+}
+# 어느 금융 기사에나 나와서 두 제목에 함께 있어도 같은 소식이라는 근거가 되지 않는 말
+_COMMON = (
+    "금융", "은행", "저축은행", "대부업", "가상자산", "불법사금융", "당국", "정부", "감독", "규제", "제재", "관리", "대출", "투자",
+    "시장", "건전성", "부실", "위험", "우려", "강화", "추진", "확대", "대응", "내년", "올해", "이번", "다음", "주요", "일정",
+)
 
 
 class _Titles(HTMLParser):
@@ -60,15 +83,67 @@ def _grams(title: str) -> set[str]:
     return {text[i : i + 2] for i in range(len(text) - 1)}
 
 
+def _weigh(titles: set[str]) -> tuple[dict[str, set[str]], dict[str, float], dict[str, float]]:
+    """제목마다 두 글자 조각, 조각마다 무게(흔할수록 가볍다), 제목마다 길이."""
+    grams = {title: _grams(title) for title in titles}
+    counts = Counter(gram for found in grams.values() for gram in found)
+    weight = {gram: (math.log((1 + len(grams)) / (1 + n)) + 1) ** 2 for gram, n in counts.items()}
+    norm = {title: math.sqrt(sum(weight[g] for g in found)) for title, found in grams.items()}
+    return grams, weight, norm
+
+
+def issue_titles(item: TaggedArticle) -> list[str]:
+    """이슈의 대표 제목과 묶인 기사 제목."""
+    related = item.article.related_articles if isinstance(item.article.related_articles, list) else []
+    found = [item.article.title, *(r.get("title") for r in related if isinstance(r, dict))]
+    return list(dict.fromkeys(title for t in found if (title := " ".join(str(t or "").split()))))
+
+
+def _named(title: str) -> tuple[set[str], set[str], set[str]]:
+    """제목에 나온 기관, 수, 그 밖의 말(앞 두세 글자)."""
+    text = title.lower().replace(",", "")
+    bodies = {name for word, name in _BODIES.items() if word in text}
+    for word in _BODIES:
+        text = text.replace(word, " ")
+    words = {w[:2] if len(w) <= 3 else w[:3] for w in re.findall(r"[가-힣]{2,}", text) if not w.startswith(_COMMON)}
+    return bodies, set(_NUMBER.findall(text)), words
+
+
+class SameStory:
+    """그날의 이슈 둘이 같은 소식인지 본다. 조각의 무게는 그날의 제목 전체에서 잰다.
+
+    대표 제목과 묶인 기사 제목을 함께 견줘 비슷하면 같은 소식이다. 표현이 달라 비슷하지 않아도
+    대표 제목 둘에 같은 수가 있거나, 같은 기관과 다른 말 둘이 함께 있으면 같은 소식으로 본다.
+    """
+
+    def __init__(self, items: list[TaggedArticle]) -> None:
+        self._titles = {id(item): issue_titles(item) for item in items}
+        self._grams, self._weight, self._norm = _weigh({t for found in self._titles.values() for t in found})
+        self._named = {id(item): _named(found[0]) if (found := self._titles[id(item)]) else (set(), set(), set()) for item in items}
+
+    def same(self, one: TaggedArticle, other: TaggedArticle) -> bool:
+        score = self.score(one, other)
+        if score >= SAME_STORY_THRESHOLD:
+            return True
+        bodies, numbers, words = (a & b for a, b in zip(self._named[id(one)], self._named[id(other)]))
+        return bool(numbers) and score >= SAME_NUMBER_THRESHOLD or bool(bodies) and len(words) >= 2
+
+    def score(self, one: TaggedArticle, other: TaggedArticle) -> float:
+        """두 이슈의 제목 가운데 가장 비슷한 짝의 유사도(0~1)."""
+        return max((self._score(a, b) for a in self._titles[id(one)] for b in self._titles[id(other)]), default=0.0)
+
+    def _score(self, a: str, b: str) -> float:
+        size = self._norm[a] * self._norm[b]
+        # 정렬해서 더해야 실행마다 끝자리가 같다(집합의 순서는 실행마다 다르다).
+        return sum(sorted(self._weight[g] for g in self._grams[a] & self._grams[b])) / size if size else 0.0
+
+
 def same_news(titles: list[str], earlier: list[str], threshold: float = SAME_NEWS_THRESHOLD) -> dict[str, tuple[str, float]]:
     """제목마다 가장 비슷한 어제 제목과 유사도. 기준보다 낮으면 없다.
 
     두 글자 조각의 가중 코사인 유사도다. 이틀치 제목에 흔한 조각일수록 가볍다.
     """
-    grams = {title: _grams(title) for title in {*titles, *earlier}}
-    counts = Counter(gram for found in grams.values() for gram in found)
-    weight = {gram: (math.log((1 + len(grams)) / (1 + n)) + 1) ** 2 for gram, n in counts.items()}
-    norm = {title: math.sqrt(sum(weight[g] for g in found)) for title, found in grams.items()}
+    grams, weight, norm = _weigh({*titles, *earlier})
     having: dict[str, list[str]] = {}
     for title in earlier:
         for gram in grams[title]:
