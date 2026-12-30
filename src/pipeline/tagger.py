@@ -718,6 +718,44 @@ def _has_explicit_loan_business_anchor(text: str) -> bool:
     return has_benefit_debt_anchor and has_loan_business_context
 
 
+# 본문의 대부업 낱말 하나로 첫 업권을 '대부'로 정하지 않는다: 부서장 인사("불법사금융·보이스피싱 등"),
+# 주요 일정표("대부업 실태조사 결과")가 대부업 소식을 밀어낸다. 판정 자료와 신호마다의 수:
+# tests/fixtures/loan_sector_judged.json, `python -m scripts.replay_sectors` (docs/plans/sector-by-subject.md U1).
+_LOAN_SUBJECT_TITLE = re.compile(
+    r"(?:불법|미등록)\s?대부|대부(?:업|협회|금융|업체|계|중개|채권|\s?['‘“\"]|\s?이자)|[가-힣]대부(?![가-힣])|대부[·,]|사금융|(?<![회공])(?<![사공]모)사채|고리대금"
+    r"|추심|최고\s?금리|서민\s?금융|서민\s?대출|사람 살리는 금융|햇살론|도약기금|채무\s?조정|빚\s?독촉|(?:살인|연체)\s?이자|채권\s?매각"
+    r"|내구제|민생\s?침해|소비자\s?피해|상품권|(?:중복|이중)\s?담보|대출채권|가맹본부"
+)
+_LOAN_MENTION = re.compile(
+    r"대부업|대부중개|불법\s?대부|미등록\s?대부|사금융|(?<![회공])(?<![사공]모)사채|고리대금|내구제|추심|대부채권|도약기금|장기연체채권"
+)
+_LISTED_WORD = r"(?:불법\s?)?(?:사금융|대부업체?|대부|추심|사채)|새도약기금"
+_LISTED_MENTION = re.compile(
+    rf"[·ㆍ‧,，]\s?(?:{_LISTED_WORD})(?=\s?(?:[·ㆍ‧,，(]|등|이나|과|와|및))|(?:{_LISTED_WORD})(?=\s?(?:[·ㆍ‧,，]\s?\S|이나|및)|[과와]\s)"
+)
+_ROUNDUP_TITLE = re.compile(
+    r"일정|브리핑|메모\]|^\[?\s?(?:다음\s?주|이번\s?주|금주|내주)|주간|\[n위크|금융\s?소식|오늘의|달라지는|결산"
+)
+_REGULATOR_TITLE = re.compile(r"금감원|금융감독원|금융위|금융당국|이찬진|이억원|금융정책")
+# 공유재산 대부계약과 달리 이자나 등록을 다투는 대부계약
+_MONEY_LENDING = re.compile(r"대부업법|불법\s?사금융|미등록\s?대부|초고금리|반사회적\s?대부")
+
+
+def _mentions_loan_in_passing(title_text: str, desc_text: str) -> bool:
+    """대부업 낱말은 있지만 그것을 다루는 기사가 아닌가.
+
+    제목이 대부업을 부르면 아니다. 제목에 없으면, 본문에서 나열("불법사금융·보이스피싱 등") 밖에
+    한 번 이하로 나오거나, 제목이 일정·모음 기사거나 감독기관 소식일 때 스친 것으로 본다.
+    """
+    if _LOAN_SUBJECT_TITLE.search(title_text):
+        return False
+    if _ROUNDUP_TITLE.search(title_text) or _REGULATOR_TITLE.search(title_text):
+        return True
+    listed = [m.span() for m in _LISTED_MENTION.finditer(desc_text)]
+    alone = [m for m in _LOAN_MENTION.finditer(desc_text) if not any(a <= m.start() < b for a, b in listed)]
+    return len(alone) <= 1
+
+
 @dataclass(frozen=True)
 class _AdjustmentWeights:
     """섹터 점수 보정 가중치.
@@ -791,6 +829,9 @@ def _apply_score_adjustments(
     desc_text: str,
     scores: dict[str, int],
     weights: _AdjustmentWeights,
+    *,
+    by_subject: bool = True,
+    loan_in_passing: bool = False,
 ) -> dict[str, float]:
     adjusted: dict[str, float] = {k: float(v) for k, v in scores.items()}
     configured = set(adjusted)
@@ -810,7 +851,7 @@ def _apply_score_adjustments(
     has_explicit_bank_title = _has_explicit_bank_brand(title_text)
     has_bank_subject_title = has_bank_title and (has_explicit_bank_title or not (has_market_title and _has_bank_quote_source_signal(title_text)))
     has_loan_business_anchor = _has_explicit_loan_business_anchor(combined)
-    has_non_financial_lease = _has_non_financial_loan_lease_context(combined)
+    has_non_financial_lease = _has_non_financial_loan_lease_context(combined) and not (by_subject and _MONEY_LENDING.search(combined))
 
     if "은행" in configured:
         if has_bank_subject_title:
@@ -857,7 +898,9 @@ def _apply_score_adjustments(
         elif not has_regulator:
             adjusted["감독·제재"] -= weights.supervision_no_regulator_penalty
 
-    if "대부" in configured and has_loan_business_anchor and not has_non_financial_lease:
+    if loan_in_passing:
+        adjusted.pop("대부", None)
+    elif "대부" in configured and has_loan_business_anchor and not has_non_financial_lease:
         adjusted["대부"] += weights.loan_business_boost
         for sector in ("입법·정책", "감독·제재", "은행", "거시·시장"):
             if sector in configured:
@@ -870,16 +913,18 @@ def _apply_sector_adjustments(
     title_text: str,
     desc_text: str,
     sector_scores: dict[str, int],
+    **subject: bool,
 ) -> dict[str, float]:
-    return _apply_score_adjustments(title_text, desc_text, sector_scores, _SECTOR_ADJUSTMENT_WEIGHTS)
+    return _apply_score_adjustments(title_text, desc_text, sector_scores, _SECTOR_ADJUSTMENT_WEIGHTS, **subject)
 
 
 def _apply_title_biases(
     title_text: str,
     desc_text: str,
     title_scores: dict[str, int],
+    **subject: bool,
 ) -> dict[str, float]:
-    return _apply_score_adjustments(title_text, desc_text, title_scores, _TITLE_BIAS_WEIGHTS)
+    return _apply_score_adjustments(title_text, desc_text, title_scores, _TITLE_BIAS_WEIGHTS, **subject)
 
 
 def _score_sector(title_text: str, desc_text: str, rules: dict[str, list[str]]) -> tuple[int, int, list[str]]:
@@ -1182,7 +1227,10 @@ def tag_articles(
     articles: list[Article],
     sector_queries: dict[str, list[str]],
     topic_queries: dict[str, list[str]] | None = None,
+    *,
+    by_subject: bool = True,
 ) -> list[TaggedArticle]:
+    """``by_subject=False``는 대부업 낱말이 하나라도 있으면 '대부'로 두던 앞 규칙이다(전후 비교용)."""
     topic_queries = topic_queries or {}
 
     # 규칙 빌드는 기사와 무관하므로 루프 밖에서 1회만 수행한다.
@@ -1225,8 +1273,12 @@ def tag_articles(
             sector_title_scores[sector] = title_score
             sector_hits[sector] = hits
 
-        adjusted_scores = _apply_sector_adjustments(title_text, desc_text, sector_scores)
-        adjusted_title_scores = _apply_title_biases(title_text, desc_text, sector_title_scores)
+        subject = {
+            "by_subject": by_subject,
+            "loan_in_passing": by_subject and _mentions_loan_in_passing(title_text, desc_text),
+        }
+        adjusted_scores = _apply_sector_adjustments(title_text, desc_text, sector_scores, **subject)
+        adjusted_title_scores = _apply_title_biases(title_text, desc_text, sector_title_scores, **subject)
         for sector, score in adjusted_scores.items():
             title_score = adjusted_title_scores.get(sector, 0.0)
             if (title_score, score) > (best_title_score, best_score):

@@ -40,7 +40,7 @@ def make_article(row: dict[str, Any]) -> Article:
     )
 
 
-def replay(rows: list[dict[str, Any]], *, recorded: bool = False) -> tuple[list[TaggedArticle], list[TaggedArticle]]:
+def replay(rows: list[dict[str, Any]], *, recorded: bool = False, by_subject: bool = True) -> tuple[list[TaggedArticle], list[TaggedArticle]]:
     articles = []
     for row in rows:
         article = make_article(row)
@@ -59,7 +59,7 @@ def replay(rows: list[dict[str, Any]], *, recorded: bool = False) -> tuple[list[
         if keep:
             articles.append(article)
     taxonomy = yaml.safe_load(Path("queries.yml").read_text(encoding="utf-8"))
-    tagged = tag_articles(articles, taxonomy["sectors"], taxonomy["topics"])
+    tagged = tag_articles(articles, taxonomy["sectors"], taxonomy["topics"], by_subject=by_subject)
     return tagged, cluster_tagged_articles(tagged)
 
 

@@ -221,6 +221,11 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
                           Writes reports/_candidates/*.csv and
                           reports/_metrics/*_relevance_filter_metrics.json
  8. tag_articles()        [pipeline/tagger.py] best-match sector + multi-label topics
+                          A loan-business word in the snippet alone does not make the first sector
+                          `대부` (`_mentions_loan_in_passing`): the headline must name lending, or the
+                          snippet must name it twice outside a list ("불법사금융·보이스피싱 등") and
+                          the headline must not be a schedule, a roundup, or a regulator's own news.
+                          `python -m scripts.replay_sectors` shows each stored day before and after
  9. cluster_tagged_articles()  [pipeline/issue_cluster.py] same-issue clustering across
                           outlets (fingerprints, entity/number overlap, title similarity);
                           only cluster representatives continue; related articles attached
@@ -544,6 +549,8 @@ Safe matching is centralized in `src/pipeline/text_matcher.py`:
   aliases `cp`↔기업어음, `킥스`↔k-ics.
 - `tagger.py` additionally guards `대부`/`여전` (token mode) and `리스`
   (excludes `리스크`). Do not simplify these — they prevent significant noise.
+  `대부계약` means a lease of public property unless the text also speaks of `대부업법`,
+  `불법사금융`, or an unlawful rate; `회사채`/`공모사채`/`사모사채` are not `사채`.
 
 ---
 
