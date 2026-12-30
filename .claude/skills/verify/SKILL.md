@@ -60,7 +60,7 @@ EOF
 echo "$D/report.html"
 ```
 
-Good: the numbers add up, so no issue is missing from the page. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself. Cards marked 「어제에 이어」 name yesterday's headline, and 「새 소식만」 hides them.
+Good: the numbers add up, so no issue is missing from the page. All ten Top 10 lines are on the first screen (1200×900 and 390×844), and each one leads to its card, also after a search hid it. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself. Cards marked 「어제에 이어」 name yesterday's headline, and 「새 소식만」 hides them.
 
 ## Collect from a fake news API
 

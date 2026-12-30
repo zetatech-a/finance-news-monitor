@@ -266,7 +266,8 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 같은 발표·사건을 대표 제목과 묶인 기사 제목의 유사도(0.24 이상, 그 소식만의 말이 함께 있으면 0.20 이상)로 찾고, 표현이 다르면 대표 제목에 같은 수가 있는지나 같은
 기관과 다른 말 둘이 함께 있는지를 본다. 건너뛴 이슈와 같은 소식도 같은 소식이다. 다른 후보가 없을 때만 다시 넣고, 업권
 자리의 카드는 그대로 나온다. 일정표와 시상·공모·행사 안내(`content_type.py::is_notice`)도 다른 후보가 있으면 넣지 않는다.
-보도 수는 5건이 넘어도 두 배마다 0.8점씩 늘고 3.0점에서 멈춘다(`report.py::_coverage_score`). 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
+보고서 맨 위에는 열 자리가 한 줄씩 나오고(`report.py::_top_lines_html`) 누르면 카드로 간다. 매일 지표의 `top10.same_story_pairs`와
+`top10.notice_count`가 남은 같은 소식과 안내를 센다(`null`이면 재지 못한 날). 보도 수는 5건이 넘어도 두 배마다 0.8점씩 늘고 3.0점에서 멈춘다(`report.py::_coverage_score`). 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
 `python -m scripts.replay_top10`이 전후를 보인다.
 
 반면 **Gemini 3줄은 표시 전용**이다. 13단계는 노출 대상과 Top 10이 확정된 뒤에 실행되고
