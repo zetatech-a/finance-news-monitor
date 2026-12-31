@@ -9,6 +9,7 @@ import logging
 import math
 import re
 from collections import Counter
+from collections.abc import Callable
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -143,6 +144,22 @@ class SameStory:
         size = self._norm[a] * self._norm[b]
         # 정렬해서 더해야 실행마다 끝자리가 같다(집합의 순서는 실행마다 다르다).
         return sum(sorted(self._weight[g] for g in self._grams[a] & self._grams[b])) / size if size else 0.0
+
+
+def gather(items: list[TaggedArticle], same: Callable[[TaggedArticle, TaggedArticle], bool]) -> list[tuple[TaggedArticle, list[TaggedArticle]]]:
+    """한 업권의 카드를 소식마다 하나로 모은다. (카드, 그 카드에 접을 이슈) 목록이고 빠지는 이슈는 없다.
+
+    보도가 가장 많은 이슈가 카드가 되고, 나머지는 먼저 정해진 카드하고만 견준다. 접힌 이슈끼리 이어
+    가면 조금씩 다른 소식이 한 카드로 번진다.
+    """
+    cards: list[tuple[TaggedArticle, list[TaggedArticle]]] = []
+    for item in sorted(items, key=lambda i: -(i.article.cluster_size or 1)):
+        home = next((folded for card, folded in cards if same(item, card)), None)
+        if home is None:
+            cards.append((item, []))
+        else:
+            home.append(item)
+    return cards
 
 
 def same_news(titles: list[str], earlier: list[str], threshold: float = SAME_NEWS_THRESHOLD) -> dict[str, tuple[str, float]]:
