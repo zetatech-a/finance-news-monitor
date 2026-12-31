@@ -4,7 +4,7 @@
     python -m scripts.replay_stories --judged tune     # 판정해 둔 날로 되풀이 카드와 잘못 모은 것을 센다
     python -m scripts.replay_stories --judged check    # 규칙을 맞추는 데 쓰지 않은 날
 
-앞의 카드는 묶기가 끝난 이슈 그대로다. 모을 때는 접힌 이슈끼리가 아니라 카드하고만 견준다(`continuity.gather`).
+앞의 카드는 묶기가 끝난 이슈 그대로다. 모으는 규칙은 `continuity.gather`에 있다.
 되풀이 카드와 잘못 모은 것의 뜻은 docs/plans/one-card-per-story.md에 있다. 네트워크를 쓰지 않고 `reports/`에
 쓰지 않는다. 후보는 90일 뒤 지워지므로 판정한 날도 그때까지만 셀 수 있다.
 """
@@ -41,7 +41,7 @@ def replay_day(path: Path) -> Day:
     for item in shown:
         by_sector.setdefault(_primary_sector(item), []).append(item)
     return Day(path.name[:10], {
-        sector: [(card.article.title, [i.article.title for i in folded]) for card, folded in gather(items, stories.same)]
+        sector: [(card.article.title, [i.article.title for i in folded]) for card, folded in gather(items, stories)]
         for sector, items in by_sector.items()
     })
 
@@ -128,7 +128,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="저장된 후보로 업권 자리의 같은 소식을 모아 전후를 보인다(읽기만 한다).")
     parser.add_argument("--days", type=int, default=5)
     parser.add_argument("--end", help="마지막 날 YYYY-MM-DD (기본: 후보가 있는 마지막 날)")
-    parser.add_argument("--judged", choices=("tune", "check"), help="판정해 둔 날로 센다: 규칙을 맞춘 날 / 쓰지 않은 날")
+    parser.add_argument("--judged", choices=("tune", "check", "spare"), help="판정해 둔 날로 센다: 맞춘 날 / 쓰지 않은 날 / 접힌 제목이 모자랄 때 더하는 날")
     args = parser.parse_args(argv)
     paths = sorted(CANDIDATES.glob("*_candidates.csv"))
     judged = json.loads(JUDGED.read_text(encoding="utf-8")) if args.judged else {}
