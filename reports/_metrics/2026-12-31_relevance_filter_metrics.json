@@ -1,0 +1,96 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 2,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 52,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 5,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+  "candidate_hybrid_gray_keep_domain": 80,
+  "candidate_hybrid_gray_rule_drop": 167,
+  "candidate_hybrid_gray_rule_keep": 80,
+  "candidate_hybrid_keep_overseas_global_reference": 41,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 11,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 703,
+  "candidate_hybrid_model_drop": 76,
+  "candidate_hybrid_model_keep": 168,
+  "candidate_hybrid_model_keep_with_domain_anchor": 168,
+  "candidate_hybrid_negative_drop": 7,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 703,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2026-12-31",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 2,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 52,
+    "candidate_hybrid_drop_low_value_overseas_market_noise": 5,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 7,
+    "candidate_hybrid_drop_negative_signal": 7,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 5,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 167,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 80,
+    "candidate_hybrid_keep_overseas_global_reference": 41,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 11,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 703,
+    "candidate_hybrid_keep_strong_finance_anchor_neg_cap": 3,
+    "candidate_hybrid_model_drop_prob_le_threshold": 76,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 168
+  },
+  "dropped_count": 322,
+  "input_count": 1328,
+  "kept_count": 1006,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 1328,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 38,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[데스크칼럼] 2026년 은행은 이자로 벌고 증권사는 장세를 탔다..고객에...",
+      "url": "https://kpenews.com/View.aspx?No=4381097"
+    },
+    {
+      "title": "[사설] 소비부진 심각…소득세 '찔끔감면' 효과있겠나",
+      "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010012010"
+    },
+    {
+      "title": "[신년사] 김기문 중소기업중앙회장",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908558"
+    },
+    {
+      "title": "중기중앙회 \"2027년은 '균형 있는 성장'의 해\"···6대 과제 제시",
+      "url": "https://dgmbc.com/NewsArticle/881462"
+    },
+    {
+      "title": "공제회·농협·KIC \"회원 자산은 정부 쌈짓돈 아니다\"…전북 이전 반대",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899605"
+    },
+    {
+      "title": "법엔 '서울 본점'인데 지방행?…6개 기관 노조 광화문 집결",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309700"
+    },
+    {
+      "title": "곶감 피해 임가에 최대 1억 원 융자…밀폐·제습형 건조설비 지원 확대",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73261"
+    },
+    {
+      "title": "[경상매일신문 선정 2026년 경북 10대 뉴스] 굵직한 국책사업 잇단 진전...",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=635567"
+    },
+    {
+      "title": "[단독] 휴일수당 상납 의혹 군산산림조합…검찰은 여전히 \"수사 중\"",
+      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899990"
+    },
+    {
+      "title": "산림청, 이상기후로 피해 입은 곶감 임가 지원 강화",
+      "url": "https://www.imwood.co.kr/news/articleView.html?idxno=42829"
+    }
+  ]
+}
