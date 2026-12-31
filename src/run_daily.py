@@ -27,7 +27,7 @@ from src.pipeline.report import (
 from src.pipeline.tagger import keyword_trends, tag_articles
 from src.pipeline.continuity import mark_continued
 from src.pipeline.issue_cluster import cluster_tagged_articles
-from src.pipeline.quality import build_quality_metrics, write_quality_metrics
+from src.pipeline.quality import build_quality_metrics, cluster_support, write_quality_metrics
 
 # ✅ 금융 관련성(스코어링/모델) 필터
 from src.pipeline.relevance_filter import filter_relevance
@@ -897,6 +897,7 @@ def write_quality(
     tagged_before_cluster_items: list,
     tagged: list,
     top_items: list,
+    large_cluster_support: dict[str, int] | None = None,
 ) -> None:
     """품질 메트릭 JSON 기록 — 실패해도 리포트 생성은 계속한다."""
     quality_metrics_path = (
@@ -910,6 +911,7 @@ def write_quality(
             tagged_before_cluster=tagged_before_cluster_items,
             tagged_final=tagged,
             top_items=top_items,
+            large_cluster_support=large_cluster_support,
         )
         write_quality_metrics(quality_metrics, quality_metrics_path)
         logger.info("Quality metrics saved: %s", quality_metrics_path)
@@ -955,6 +957,7 @@ def run_pipeline(args: argparse.Namespace, start: datetime, end: datetime) -> No
         articles, sector_queries, topic_queries
     )
     counts["tagged_before_cluster"] = len(tagged_before_cluster_items)
+    support = cluster_support(tagged_before_cluster_items)  # 대표의 요약이 바뀌기 전에 잰다
 
     body_cache = summarize_representatives(tagged)
 
@@ -978,7 +981,7 @@ def run_pipeline(args: argparse.Namespace, start: datetime, end: datetime) -> No
         cache_path=REPORT_DIR / "_cache" / GEMINI_CACHE_PATH_NAME,
     )
 
-    write_quality(end, counts, tagged_before_cluster_items, tagged, top_items)
+    write_quality(end, counts, tagged_before_cluster_items, tagged, top_items, support)
     write_outputs(end, tagged, candidates_csv)
 
 
