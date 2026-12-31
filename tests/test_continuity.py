@@ -188,4 +188,4 @@ def test_the_judged_cards_hold_titles_and_numbers_only():
     assert "사람 라벨이 아니다" in judged["note"]
     assert all(set(r) == {"date", "sector", "title", "story"} for r in judged["cards"])
     assert all(r["story"] == "애매" or isinstance(r["story"], int) for r in judged["cards"])
-    assert not {*judged["tune"]} & {*judged["check"], *judged["spare"]}
+    assert not {*judged["tune"]} & {*judged["check"]}

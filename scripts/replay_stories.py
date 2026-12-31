@@ -128,7 +128,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="저장된 후보로 업권 자리의 같은 소식을 모아 전후를 보인다(읽기만 한다).")
     parser.add_argument("--days", type=int, default=5)
     parser.add_argument("--end", help="마지막 날 YYYY-MM-DD (기본: 후보가 있는 마지막 날)")
-    parser.add_argument("--judged", choices=("tune", "check", "spare"), help="판정해 둔 날로 센다: 맞춘 날 / 쓰지 않은 날 / 접힌 제목이 모자랄 때 더하는 날")
+    parser.add_argument("--judged", choices=("tune", "check"), help="판정해 둔 날로 센다: 맞춘 날 / 쓰지 않은 날")
     args = parser.parse_args(argv)
     paths = sorted(CANDIDATES.glob("*_candidates.csv"))
     judged = json.loads(JUDGED.read_text(encoding="utf-8")) if args.judged else {}
