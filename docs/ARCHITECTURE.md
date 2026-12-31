@@ -256,7 +256,9 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
                           taxonomy.title_silent_counts: 업권마다 대표·묶인 제목에 그 업권의 말이 없는 이슈 수
                           (SECTOR_TITLE_WORDS가 있는 7개 업권. 모두 틀린 것은 아니다)
                           clusters.large_cluster_support: 20건 이상 묶음의 기사 수(in_large)와 제목이 이슈를 부르지
-                          않는 수(unsupported). 묶은 직후 cluster_support()가 재고 50건을 넘으면 로그에 경고한다
+                          않는 수(unsupported). 묶은 직후 cluster_support()가 재고 50건을 넘으면 로그에 경고한다.
+                          unsupported는 제목의 말이 다르다는 뜻이지 다른 소식이 섞였다는 뜻이 아니다. 12-24와
+                          12-25의 그런 묶음은 제목을 읽어 보니 거의 한 소식씩이었다
                           clusters.related_folded_on_cards / related_without_card: 카드에서 접힌 묶인 기사,
                           카드가 없어 제목이 나오지 않는 묶인 기사. 어느 값이든 재지 못한 날은 null이다
 15. keyword_trends() + mark_continued() + render_markdown() + render_html() + write_report() + write_index()
@@ -283,6 +285,12 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 보고서 맨 위에는 열 자리가 한 줄씩 나오고(`report.py::_top_lines_html`) 누르면 카드로 간다. 매일 지표의 `top10.same_story_pairs`와
 `top10.notice_count`가 남은 같은 소식과 안내를 센다(`null`이면 재지 못한 날). 보도 수는 5건이 넘어도 두 배마다 0.8점씩 늘고 3.0점에서 멈춘다(`report.py::_coverage_score`). 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
 `python -m scripts.replay_top10`이 전후를 보인다.
+
+업권 자리의 **같은 소식을 카드 하나로** 모으는 규칙은 `continuity.py::gather`와 `SameStory.same_card`에 있다. **아직 보고서에는 쓰지
+않고** `python -m scripts.replay_stories`로만 본다. Top 10의 규칙보다 엄격하다: 여러 회사의 단신 모음과 연재의 다른 회차는
+모으지 않고, 서로 다른 은행의 소식이나 캠페인·감사장처럼 사람마다 있는 일은 유사도 0.35, 한 은행과 은행권 전체의 소식은 0.25를 넘어야
+한다. 보도가 많은 이슈가 카드가 되고 접힌 이슈는 빠지지 않는다. 기준은 판정한 카드(`tests/fixtures/same_story_cards.json`,
+에이전트 판정)로 골랐다. 잘못 모은 것은 적지만 Top 10의 규칙보다 되풀이를 덜 모아 아직 고치는 중이다(계획 one-card-per-story U1). `--judged tune`은 맞춘 날, `--judged check`는 맞추는 데 쓰지 않은 날의 값이다.
 
 반면 **Gemini 3줄은 표시 전용**이다. 13단계는 노출 대상과 Top 10이 확정된 뒤에 실행되고
 `description`이 아니라 `Article.summary_lines`만 채우므로, Gemini 사용 여부와 무관하게
