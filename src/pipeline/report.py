@@ -7,15 +7,18 @@ from typing import Any, Callable
 
 import markdown
 
-from src.pipeline.continuity import SameStory
+from src.pipeline.continuity import SameStory, similar
 from src.pipeline.fields import field_value as _field
 from src.pipeline.tagger import TaggedArticle
 from src.pipeline.content_type import classify_content_type, is_notice
 from src.pipeline.source_quality import source_quality_rank_adjustment
 
+import logging
 import math
 import re
 import html as ihtml
+
+logger = logging.getLogger(__name__)
 
 
 def md_escape(text: str) -> str:
@@ -751,6 +754,31 @@ def _previous_title(article: Any) -> str:
     return str(_field(article, "previous_title") or "").strip()
 
 
+def _similar_issues(items: list[TaggedArticle]) -> dict[int, list[TaggedArticle]]:
+    """카드마다 제목이 비슷한 다른 카드. 찾다가 실패하면 이 줄만 빠지고 보고서는 그대로 나간다."""
+    try:
+        return similar(items, SameStory(items))
+    except Exception as exc:
+        logger.warning("Similar issues skipped: %s", type(exc).__name__)
+        return {}
+
+
+def _similar_html(items: list[TaggedArticle], card_ids: dict[int, str]) -> str:
+    """카드 아래의 접은 줄. 제목이 비슷할 뿐이므로 같은 소식이라고 부르지 않는다."""
+    if not items:
+        return ""
+    rows = "".join(
+        f"<li><a href='#{card_ids[id(item)]}' data-to-card>{_h(item.article.title or '')}</a>"
+        f" <span class='count'>{_h(_primary_sector(item))}</span></li>"
+        for item in items
+    )
+    return (
+        f"<details class='similar'><summary>비슷한 소식 {len(items)}건</summary>"
+        "<div class='note'>제목이 비슷한 카드입니다. 다른 사건일 수 있습니다.</div>"
+        f"<ul class='related' aria-label='비슷한 소식'>{rows}</ul></details>"
+    )
+
+
 def _folded_html(items: list[TaggedArticle]) -> str:
     """업권을 정하지 못해 카드가 없는 이슈의 접은 목록. 한 줄에 제목·언론사·기사 수."""
     if not items:
@@ -851,6 +879,10 @@ def render_html(
     mentions = lending_mentions(tagged)
     on_card = {id(item) for item in visible_items}
     card_ids = {id(item): f"mention-{n}" for n, item in enumerate(mentions, 1) if id(item) in on_card}
+    near = _similar_issues(visible_items)
+    for n, item in enumerate(visible_items, 1):
+        if id(item) in near:  # 비슷한 소식은 서로 잇는다. 줄이 있는 카드가 곧 다른 카드가 가리키는 카드다
+            card_ids.setdefault(id(item), f"card-{n}")
 
     def card_html(item: TaggedArticle, rank: int = 0) -> str:
         """``rank``는 Top 10의 자리. 업권 자리의 카드는 0이다."""
@@ -976,6 +1008,7 @@ def render_html(
             f"  <div class='meta-row meta-row--topics'>{topic_badges}</div>"
             f"  {summary_panel}"
             f"  {related_html}"
+            f"  {_similar_html(near.get(id(item), []), card_ids)}"
             # margin-top:auto로 카드 하단에 붙는 영역 — 카드 높이가 달라도 링크 줄이 정렬된다.
             f"  <div class='actions card__actions'>{''.join(btns)}</div>"
             f"</article>"

@@ -410,6 +410,11 @@ section[data-group] + section[data-group]{ margin-top:26px; }
 .related-more{ margin:6px 0 0; }
 .related-more summary{ cursor:pointer; padding:4px 0; color:var(--text-secondary); font-size:12px; }
 .related a:hover{ color:var(--accent-hover); text-decoration:underline; }
+/* 제목이 비슷한 다른 카드로 가는 줄 — 접어서 둔다 */
+.similar{ margin:8px 0 0; }
+.similar summary{ cursor:pointer; padding:4px 0; color:var(--text-secondary); font-size:12px; }
+.similar .note{ margin:2px 0 0; }
+.similar .related{ margin-top:4px; }
 /* 업권을 정하지 못한 이슈 — 카드 대신 한 줄씩, 접어서 둔다 */
 .folded{ margin:18px 0; padding:12px 14px; border:1px solid var(--border); border-radius:var(--radius-card); background:var(--surface); }
 .folded summary{ cursor:pointer; font-weight:700; color:var(--text-primary); }
