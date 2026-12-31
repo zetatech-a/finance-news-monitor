@@ -140,13 +140,6 @@ def test_an_issue_like_one_folded_title_only_is_not_drawn_in(monkeypatch):
     monkeypatch.setattr(SameStory, "same_card", lambda _, a, b: frozenset((a.article.title, b.article.title)) in alike)
     found = [(c.article.title, [i.article.title for i in f]) for c, f in gather(items, SameStory(items))]
     assert found == [("가", ["나", "다"]), ("라", [])]
-    alike.clear()
-    alike.update({frozenset("가나"), frozenset("다라"), frozenset("나다")})  # 따로 모인 두 카드: 짝 넷 가운데 하나만 같으면 그대로
-    assert [c.article.title for c, _ in gather(items, SameStory(items))] == ["가", "다"]
-    alike.add(frozenset("나라"))  # 짝 넷 가운데 둘이면 합친다
-    assert [(c.article.title, len(f)) for c, f in gather(items, SameStory(items))] == [("가", 3)]
-    alike.clear()
-    alike.update({frozenset("가나"), frozenset("가다"), frozenset("나라")})
     alike.add(frozenset("다라"))  # 접힌 이슈 둘과 같으면 그 카드에 접는다
     assert [c.article.title for c, _ in gather(items, SameStory(items))] == ["가"]
 

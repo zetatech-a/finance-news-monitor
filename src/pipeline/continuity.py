@@ -43,18 +43,13 @@ _COMMON = (
 
 # 아래는 업권 자리의 카드를 모을 때만 쓰는 기준이다(`SameStory.same_card`, `gather`). 카드를 접으면 그 제목이 눈에
 # 덜 띄므로 잘못 모으지 않는 쪽으로 맞췄다. 값은 판정한 카드로 골랐다: python -m scripts.replay_stories --judged tune
-SAME_CARD_THRESHOLD = 0.18
+SAME_CARD_THRESHOLD = 0.2
 # 다른 말 둘, 또는 같은 기관과 말 하나가 함께 있을 때
 CARD_WORDS_THRESHOLD = 0.14
-# 대표 제목에 같은 수가 있을 때
-CARD_NUMBER_THRESHOLD = 0.06
 # 한 은행의 소식과 은행권 전체의 소식은 말이 겹쳐도 다른 일이 많다("신한은행 충당금" ↔ "은행 3곳 중 1곳 충당금")
 ONE_BANK_THRESHOLD = 0.25
 # 서로 다른 은행의 소식이거나, 사람·지점마다 따로 있는 일일 때
 OTHER_PARTY_THRESHOLD = 0.35
-
-# 먼저 따로 모인 두 카드는 이슈 짝 가운데 이만큼이 같은 소식이면 하나로 합친다.
-SAME_PAIRS_TO_JOIN = 0.3
 
 # 여러 회사의 소식을 한 기사에 모은 단신은 어느 카드와도 같은 소식이 아니다.
 _DIGEST = re.compile(r"^\s*\[[^\]]*(?:동향|소식|이모저모|풍향계|NOW|오늘의|브리핑)[^\]]*\]")
@@ -179,7 +174,7 @@ class SameStory:
         return (
             score >= SAME_CARD_THRESHOLD
             or (len(words) >= 2 or bool(bodies and words)) and score >= CARD_WORDS_THRESHOLD
-            or bool(numbers) and score >= CARD_NUMBER_THRESHOLD
+            or bool(numbers) and score >= SAME_NUMBER_THRESHOLD
             or len(bodies) >= 2 and score >= SAME_NUMBER_THRESHOLD
             or len(words) >= 3
         )
@@ -199,7 +194,7 @@ def gather(items: list[TaggedArticle], stories: SameStory) -> list[tuple[TaggedA
 
     보도가 많은 이슈부터 보아 먼저 온 것이 카드가 된다. 카드와 같은 소식이거나, 이미 접힌 이슈 둘 이상과
     같으면서 그것이 접힌 이슈의 절반 이상이면 그 카드에 접는다. 접힌 이슈 하나와만 같을 때 접으면 조금씩
-    다른 소식이 한 카드로 번진다. 끝으로, 말이 달라 따로 모인 두 카드도 짝의 여럿이 같은 소식이면 합친다.
+    다른 소식이 한 카드로 번진다.
     """
     cards: list[tuple[TaggedArticle, list[TaggedArticle]]] = []
     for item in sorted(items, key=lambda i: -(i.article.cluster_size or 1)):
@@ -210,18 +205,7 @@ def gather(items: list[TaggedArticle], stories: SameStory) -> list[tuple[TaggedA
                 break
         else:
             cards.append((item, []))
-
-    joined: list[tuple[TaggedArticle, list[TaggedArticle]]] = []
-    for card, folded in cards:
-        for first, others in joined:
-            pairs = [(a, b) for a in (first, *others) for b in (card, *folded)]
-            alike = sum(stories.same_card(a, b) for a, b in pairs)
-            if alike >= 2 and alike >= SAME_PAIRS_TO_JOIN * len(pairs):
-                others.extend((card, *folded))
-                break
-        else:
-            joined.append((card, folded))
-    return joined
+    return cards
 
 
 def same_news(titles: list[str], earlier: list[str], threshold: float = SAME_NEWS_THRESHOLD) -> dict[str, tuple[str, float]]:
