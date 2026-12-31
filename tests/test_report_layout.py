@@ -446,3 +446,41 @@ def test_ten_lines_come_before_search_and_lead_to_their_cards():
 
 def test_a_day_without_issues_has_no_lines():
     assert "class='top-lines'" not in render_html(BASE, [], [])
+
+
+# --- 대부업을 언급한 기사 (docs/plans/sector-by-subject.md U2) ---
+
+
+def _mention(idx: int, sector: str, *, size: int = 1) -> TaggedArticle:
+    item = _unsorted(idx, size) if sector == "기타" else _tagged(idx, sector=sector)
+    item.article.cluster_size = size
+    item.article.mentions_lending = True
+    return item
+
+
+def test_mentions_close_the_lending_section_and_lead_to_cards_or_originals():
+    lending = _mention(1, "대부")
+    items = [lending, _mention(2, "은행", size=7), _mention(3, "기타"), _tagged(4, sector="보험")]
+    page = render_html(BASE, items, [])
+    section = page.split("id='sec-대부'")[1].split("</section>")[0]
+    listed = section.split("id='lendingMentions'")[1]
+    bank, unsorted = re.findall(r"<li>.*?</li>", listed)
+
+    assert "본문에서 대부업을 언급한 기사 2건" in listed and " open" not in listed.split(">")[0]
+    assert "href='#mention-1' data-to-card" in bank and ">은행<" in bank and "https://n.news.naver.com/2" in bank
+    assert "#mention" not in unsorted and "업권 미정" in unsorted and "https://n.news.naver.com/3" in unsorted
+    assert "&lt;b&gt;제목&lt;/b&gt;" in bank and "<b>" not in listed
+    assert page.count("id='mention-1'") == 1
+    assert page.split("id='mention-1'")[1].split("</article>")[0].count("기사 2 ")
+    ids = re.findall(r"\bid=['\"]([^'\"]+)['\"]", page)
+    assert len(ids) == len(set(ids))
+
+
+def test_mentions_are_shown_also_on_a_day_without_lending_cards():
+    page = render_html(BASE, [_mention(2, "은행")], [])
+    assert "id='sec-대부'" not in page and page.count("id='lendingMentions'") == 1
+
+
+def test_a_day_without_mentions_has_no_list_and_mail_text_never_has_one():
+    assert "id='lendingMentions'" not in render_html(BASE, [_tagged(1), _tagged(2, sector="은행")], [])
+    assert render_markdown(BASE, [_mention(2, "은행")], []) == render_markdown(BASE, [_tagged(2, sector="은행")], [])

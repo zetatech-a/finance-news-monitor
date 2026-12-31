@@ -293,6 +293,9 @@ SECTOR_ORDER: tuple[str, ...] = (
 )
 
 
+LENDING_SECTOR = "대부"
+
+
 def _primary_sector(item: TaggedArticle) -> str:
     return item.sectors[0] if item.sectors else "기타"
 
@@ -628,6 +631,14 @@ def folded_report_items(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
     )
 
 
+def lending_mentions(tagged: list[TaggedArticle]) -> list[TaggedArticle]:
+    """대부업을 말하지만 대부 업권에 놓이지 않은 이슈. 보도가 많은 것부터."""
+    return sorted(
+        (item for item in tagged if item.article.mentions_lending and _primary_sector(item) != LENDING_SECTOR),
+        key=lambda x: (-_cluster_size(x.article), -_ts_dt(getattr(x.article, "pub_date", None))),
+    )
+
+
 def top_report_items(
     tagged: list[TaggedArticle], limit: int = 10
 ) -> list[TaggedArticle]:
@@ -769,6 +780,29 @@ def _folded_html(items: list[TaggedArticle]) -> str:
     )
 
 
+def _mentions_html(items: list[TaggedArticle], card_ids: dict[int, str]) -> str:
+    """대부 업권 자리 끝의 접은 목록. 카드가 있는 이슈는 그 카드로, 없는 이슈는 원문으로 간다."""
+    if not items:
+        return ""
+    rows: list[str] = []
+    for item in items:
+        title, link, card = _h(item.article.title or ""), _h(_primary_link(item.article)), card_ids.get(id(item))
+        original = f"href='{link}' target='_blank' rel='noopener noreferrer'"
+        if card:
+            label = f"<a href='#{card}' data-to-card>{title}</a>"
+        else:
+            label = f"<a {original}>{title}</a>" if link else title
+        sector = _primary_sector(item) if card else "업권 미정"
+        source = f" <a class='count' {original} aria-label='원문: {title}'>원문</a>" if card and link else ""
+        rows.append(f"<li>{label} <span class='count'>{_h(sector)}</span>{source}</li>")
+    return (
+        "<details class='folded' id='lendingMentions'>"
+        f"<summary>본문에서 대부업을 언급한 기사 {len(items)}건</summary>"
+        "<div class='note'>대부업을 다루는 기사로 보지 않아 다른 자리에 놓은 이슈입니다. 제목을 누르면 놓인 카드로 가고, 카드가 없으면 원문이 열립니다.</div>"
+        "<ul class='folded__list'>" + "".join(rows) + "</ul></details>"
+    )
+
+
 def render_html(
     report_date: datetime,
     tagged: list[TaggedArticle],
@@ -813,6 +847,10 @@ def render_html(
         topic_pills.append(
             f"<button class='pill' type='button' aria-pressed='false' data-topic-pill data-topic='__NO_TOPIC__'><strong>주제 없음</strong><span class='count'>{no_topic_count}</span></button>"
         )
+
+    mentions = lending_mentions(tagged)
+    on_card = {id(item) for item in visible_items}
+    card_ids = {id(item): f"mention-{n}" for n, item in enumerate(mentions, 1) if id(item) in on_card}
 
     def card_html(item: TaggedArticle, rank: int = 0) -> str:
         """``rank``는 Top 10의 자리. 업권 자리의 카드는 0이다."""
@@ -912,8 +950,11 @@ def render_html(
             else ""
         )
 
+        anchor = f"top-{rank}" if rank else card_ids.get(id(item))
+        anchor_html = f"id='{anchor}' tabindex='-1' " if anchor else ""
+
         return (
-            f"<article class='card' data-card {f'id={chr(39)}top-{rank}{chr(39)} tabindex={chr(39)}-1{chr(39)} ' if rank else ''}"
+            f"<article class='card' data-card {anchor_html}"
             f"data-sector='{_h(sector)}' data-top={'1' if is_top else '0'} "
             f"data-hay='{_h(hay)}' data-topics='{_h(topic_joined)}' data-ts='{ts}' data-rel='{rel_val}' "
             f"data-cluster='{_h(str(cluster_id or ''))}' data-cluster-size='{cluster_size_int}' "
@@ -965,8 +1006,11 @@ def render_html(
             f"  </div>"
             f"  <div class='grid'>{cards}</div>"
             f"  <div class='load-more-wrap'><button class='btn' type='button' data-load-more data-offset='20'>더보기</button></div>"
+            f"{_mentions_html(mentions, card_ids) if s == LENDING_SECTOR else ''}"
             f"</section>"
         )
+    if mentions and not by_sector.get(LENDING_SECTOR):  # 대부 카드가 없는 날에도 언급한 기사는 보인다
+        sector_sections.insert(0, _mentions_html(mentions, card_ids))
 
     if keyword_trends:
         chips = []

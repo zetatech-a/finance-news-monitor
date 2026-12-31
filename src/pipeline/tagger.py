@@ -756,6 +756,12 @@ def _mentions_loan_in_passing(title_text: str, desc_text: str) -> bool:
     return len(alone) <= 1
 
 
+def mentions_lending(title: str, summary: str) -> bool:
+    """대부업을 한 번이라도 말하는가. 다루는지는 `_mentions_loan_in_passing`이 본다."""
+    text = _normalize_text(f"{title} {summary}".lower())
+    return _has_explicit_loan_business_anchor(text) or bool(_LOAN_MENTION.search(text))
+
+
 @dataclass(frozen=True)
 class _AdjustmentWeights:
     """섹터 점수 보정 가중치.
@@ -1247,6 +1253,8 @@ def tag_articles(
     for article in articles:
         title_text = _normalize_text((article.title or "").lower())
         desc_text = _normalize_text((article.description or "").lower())
+        if article.mentions_lending is None:
+            article.mentions_lending = mentions_lending(article.title or "", article.description or "")
         query_text = _normalize_text((getattr(article, "query", "") or "").lower())
         body_sources = [
             desc_text,

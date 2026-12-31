@@ -92,3 +92,16 @@ def test_the_measure_counts_both_ways(monkeypatch, tmp_path, capsys):
     assert "앞 규칙: 대부 2건 가운데 틀림 1 (50%), 진짜 대부 2건 가운데 대부가 아닌 것 1 (50%)" in out
     assert "지금 규칙: 대부 2건 가운데 틀림 0 (0%), 진짜 대부 2건 가운데 대부가 아닌 것 0 (0%)" in out
     assert replay_sectors.judge([]) == 1
+
+
+def test_a_mention_is_kept_after_the_extractive_summary_replaces_the_text():
+    article = Article(title="금감원, 부서장 22명 승진", description="불법사금융·보이스피싱 등 민생금융범죄를 수사한다.",
+                      link="https://example.com/1", originallink=None, naver_link=None, pub_date=datetime(2026, 12, 30, 9), query="시험")
+    other = Article(title="코스피 상승 마감", description="외국인이 샀다. 회사채 금리도 내렸다.", link="https://example.com/2",
+                    originallink=None, naver_link=None, pub_date=datetime(2026, 12, 30, 9), query="시험")
+    assert article.mentions_lending is None
+    tag_articles([article, other], TAXONOMY["sectors"], TAXONOMY["topics"])
+    assert (article.mentions_lending, other.mentions_lending) == (True, False)
+    article.description, other.description = "부서장 22명이 승진했다.", "대부업체 주가도 올랐다."
+    tag_articles([article, other], TAXONOMY["sectors"], TAXONOMY["topics"])
+    assert (article.mentions_lending, other.mentions_lending) == (True, False)
