@@ -255,6 +255,9 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 14. build_quality_metrics()  [pipeline/quality.py] → reports/_metrics/*_quality_metrics.json
 15. keyword_trends() + mark_continued() + render_markdown() + render_html() + write_report() + write_index()
                           HTML만: 카드가 없는 이슈(업권 미정)를 folded_report_items()가 접은 목록으로 모두 싣는다
+                          HTML만: 대부 자리 끝에 "본문에서 대부업을 언급한 기사 N건"이 접혀 있다(lending_mentions()).
+                          첫 태깅(8단계)이 수집 때의 요약으로 Article.mentions_lending을 정하고 재태깅은 바꾸지 않는다.
+                          대표 기사의 제목·요약만 본다. 카드가 있으면 그 카드로, 없으면 원문으로 간다
                           mark_continued() [pipeline/continuity.py]: 전날 reports/<날짜>.html에 실제로 나온 제목과
                           비슷하면(두 글자 조각의 가중 코사인 유사도 0.45 이상) Article.previous_title을 채운다.
                           HTML에 "어제에 이어"와 전날 제목, 「새 소식만」이 나온다. 표시만 하고 순위·Top 10은

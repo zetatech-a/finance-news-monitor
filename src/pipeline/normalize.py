@@ -54,6 +54,9 @@ class Article:
     duplicate_sources: list[dict[str, str]] = field(default_factory=list)
     # continuity가 채운다: 같은 소식으로 본 전날 보고서의 제목. 표시 전용이고 비어 있으면 새 소식이다.
     previous_title: str = ""
+    # 첫 태깅이 수집 때의 요약으로 정한다: 대부업을 말하는 기사인가. None은 아직 정하지 않음.
+    # 추출요약이 description을 덮어쓴 뒤의 재태깅은 이 값을 바꾸지 않는다. 표시 전용이다.
+    mentions_lending: bool | None = None
 
 
 def normalize(raw_items: list[dict]) -> list[Article]:

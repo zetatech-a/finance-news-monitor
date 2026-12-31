@@ -23,6 +23,7 @@
     el, continued: "continued" in el.dataset, hay: (el.dataset.hay || "").toLowerCase(), topics: (el.dataset.topics || "").split("|").filter(Boolean)
   }));
   let foldedOpenedBySearch = false;
+  const lendingMentions = document.getElementById("lendingMentions");
   const PAGE_SIZE = 20;
   const SEARCH_DEBOUNCE_MS = 150;
 
@@ -220,6 +221,9 @@
       const showGroup = matchedCount > 0;
       if((g.el.style.display !== "none") !== showGroup) g.el.style.display = showGroup ? "" : "none";
     });
+    // 언급한 기사는 제자리의 카드나 접은 목록에서 이미 찾아진다. 좁혀 볼 때는 이 목록을 치운다.
+    if(lendingMentions) lendingMentions.hidden = !!(search?.value || "").trim() || activeTopic !== "ALL"
+      || (activeSector !== "ALL" && activeSector !== "대부") || [topOnly, favOnly, newOnly].some(box => box && box.checked);
     const foldedMatched = applyFolded(totalMatched);
     if (emptyState) emptyState.style.display = (totalMatched > 0 || foldedMatched > 0) ? "none" : "";
     if (resultCount){
@@ -316,8 +320,8 @@
     sortSel?.addEventListener("change", ()=>{ applySort(); applyFilter(); });
     themeBtn?.addEventListener("click", toggleTheme);
 
-    // 열 줄에서 고른 카드가 검색·필터에 가려져 있으면 모두 풀고 보여 준다.
-    document.querySelectorAll("[data-top-line] a").forEach(line => line.addEventListener("click", () => {
+    // 열 줄이나 언급한 기사 목록에서 고른 카드가 검색·필터·더보기에 가려져 있으면 모두 풀고 보여 준다.
+    document.querySelectorAll("[data-top-line] a, [data-to-card]").forEach(line => line.addEventListener("click", () => {
       const card = document.getElementById(line.hash.slice(1));
       if(!card || card.offsetParent) return;
       if(search) search.value = "";
@@ -325,6 +329,10 @@
       setActivePill("ALL");
       setActiveTopicPill("ALL");
       pendingRender = { recomputeMatch: true, recomputeSort: false, resetPagination: true };
+      runRender();
+      const meta = cardMetas.find(m => m.el === card);
+      if(card.offsetParent || !meta || !meta.group) return;
+      meta.group.visibleLimit = Math.ceil((meta.group.orderedCards.indexOf(meta) + 1) / PAGE_SIZE) * PAGE_SIZE;
       runRender();
     }));
 
