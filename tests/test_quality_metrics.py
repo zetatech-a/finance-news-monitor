@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from datetime import datetime, timedelta
 
+from src import run_daily
 from src.pipeline import quality
 from src.pipeline.normalize import Article
 from src.pipeline.quality import build_quality_metrics, write_quality_metrics
@@ -170,6 +171,7 @@ def test_build_quality_metrics_empty_inputs_produce_zeroed_sections():
     }
     assert metrics["taxonomy"] == {
         "sector_counts": {},
+        "title_silent_counts": dict.fromkeys(sorted(quality.SECTOR_TITLE_WORDS), 0),
         "topic_counts": {},
         "no_topic_count": 0,
         "no_topic_ratio": 0.0,
@@ -183,6 +185,9 @@ def test_build_quality_metrics_empty_inputs_produce_zeroed_sections():
         "mega_cluster_threshold": 50,
         "mega_cluster_count": 0,
         "mega_cluster_samples": [],
+        "large_cluster_support": None,
+        "related_folded_on_cards": 0,
+        "related_without_card": 0,
     }
     assert metrics["top10"] == {
         "count": 0,
@@ -347,3 +352,61 @@ def test_top10_counts_the_same_story_and_notices_and_survives_a_failure(monkeypa
     monkeypatch.setattr(quality, "SameStory", lambda items: 1 / 0)
     broken = top10()
     assert broken["count"] == 3 and broken["same_story_pairs"] is None and broken["notice_count"] is None
+
+
+def _daily(items: list[TaggedArticle]) -> dict:
+    return build_quality_metrics(report_date="2026-12-31", generated_at=None, counts={}, tagged_before_cluster=items, tagged_final=items)
+
+
+def test_issues_whose_titles_never_name_the_sector_are_counted_per_sector(monkeypatch):
+    related = _tagged(3, title="연말 인사 마무리", sectors=["은행"])
+    related.article.related_articles = [{"title": "하나은행 연말 인사", "link": "https://example.com/r"}]
+    items = [
+        _tagged(1, title="공공기관 174곳 이전", sectors=["은행"]),
+        _tagged(2, title="시중은행 예금금리 인상", sectors=["은행"]),
+        related,
+        _tagged(4, title="다음 주 경제지표", sectors=["거시·시장"]),
+    ]
+    counts = _daily(items)["taxonomy"]["title_silent_counts"]
+    assert counts["은행"] == 1 and counts["여전"] == 0 and "거시·시장" not in counts
+
+    monkeypatch.setattr(quality, "issue_titles", lambda item: 1 / 0)
+    broken = _daily(items)
+    assert broken["taxonomy"]["title_silent_counts"] is None and broken["taxonomy"]["sector_counts"]["은행"] == 3
+
+
+def test_related_articles_a_reader_does_not_see_are_counted_by_cause(monkeypatch):
+    card, hidden = _tagged(1, sectors=["은행"]), _tagged(2, sectors=["기타"], score=0)
+    card.article.related_articles = [{"title": f"r{n}", "link": f"https://example.com/r{n}"} for n in range(8)]
+    hidden.article.related_articles = [{"title": "h", "link": "https://example.com/h"}] * 2
+    clusters = _daily([card, hidden])["clusters"]
+    assert (clusters["related_folded_on_cards"], clusters["related_without_card"]) == (3, 2)
+
+    monkeypatch.setattr(quality, "visible_report_items", lambda items: 1 / 0)
+    broken = _daily([card, hidden])["clusters"]
+    assert broken["related_folded_on_cards"] is None and broken["cluster_count"] == 2
+
+
+def _large_cluster(named: int, unnamed: int) -> list[TaggedArticle]:
+    items = [_tagged(n, title=f"코스피 급락 마감 {n}") for n in range(named)]
+    items += [_tagged(1000 + n, title=f"신제품 출시 {n}") for n in range(unnamed)]
+    for item in items:
+        item.article.cluster_id = "one"
+    return items
+
+
+def test_large_cluster_support_warns_above_the_daily_limit_and_never_raises(monkeypatch, caplog):
+    monkeypatch.setattr(quality, "unsupported_in_large_clusters", lambda groups: (len(groups[0]) - 60, len(groups[0])))
+    assert quality.cluster_support(_large_cluster(60, 50)) == {"unsupported": 50, "in_large": 110}
+    assert not caplog.records
+    assert quality.cluster_support(_large_cluster(60, 51)) == {"unsupported": 51, "in_large": 111}
+    assert "51 of 111" in caplog.text
+    monkeypatch.setattr(quality, "unsupported_in_large_clusters", lambda groups: 1 / 0)
+    assert quality.cluster_support(_large_cluster(1, 1)) is None
+
+
+def test_a_failed_measurement_does_not_stop_the_run(monkeypatch, tmp_path):
+    monkeypatch.setattr(run_daily, "REPORT_DIR", tmp_path)
+    monkeypatch.setattr(run_daily, "build_quality_metrics", lambda **_: 1 / 0)
+    run_daily.write_quality(datetime(2026, 12, 31), {}, [], [], [], None)
+    assert not list(tmp_path.rglob("*.json"))

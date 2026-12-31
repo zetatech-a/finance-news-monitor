@@ -105,3 +105,20 @@ def test_a_mention_is_kept_after_the_extractive_summary_replaces_the_text():
     article.description, other.description = "부서장 22명이 승진했다.", "대부업체 주가도 올랐다."
     tag_articles([article, other], TAXONOMY["sectors"], TAXONOMY["topics"])
     assert (article.mentions_lending, other.mentions_lending) == (True, False)
+
+
+def test_silent_titles_are_estimated_from_the_judged_sample(monkeypatch, tmp_path, capsys):
+    judged = tmp_path / "judged.json"
+    judged.write_text(json.dumps({"issues": [
+        {"date": "d", "sector": "은행", "title": "가", "about": "아님"}, {"date": "d", "sector": "은행", "title": "나", "about": "애매"}]}), encoding="utf-8")
+    monkeypatch.setattr(replay_sectors, "SILENT_JUDGED", judged)
+    rows = [("d", "은행", "가", True), ("d", "은행", "나", True), ("d", "은행", "은행 다", False), ("d", "은행", "은행 라", False)]
+    assert replay_sectors.show_silent(rows) == 0
+    out = capsys.readouterr().out
+    assert "은행\t4\t2\t50%\t1/1/0\t25.0% (50.0%)" in out and "여전\t0\t0\t0%\t0/0/0\t판정 없음" in out
+
+
+def test_the_silent_sample_holds_titles_and_verdicts_only():
+    issues = json.loads(replay_sectors.SILENT_JUDGED.read_text(encoding="utf-8"))["issues"]
+    assert len(issues) == 153 and {r["about"] for r in issues} == {"맞음", "아님", "애매"}
+    assert all(set(r) == {"date", "sector", "title", "about"} for r in issues)

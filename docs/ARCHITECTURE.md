@@ -253,6 +253,12 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
                           cache miss만 마이크로배치(기본 50건/요청)로 묶어 보낸다.
                           article.summary_lines만 채우고 description은 건드리지 않는다.
 14. build_quality_metrics()  [pipeline/quality.py] → reports/_metrics/*_quality_metrics.json
+                          taxonomy.title_silent_counts: 업권마다 대표·묶인 제목에 그 업권의 말이 없는 이슈 수
+                          (SECTOR_TITLE_WORDS가 있는 7개 업권. 모두 틀린 것은 아니다)
+                          clusters.large_cluster_support: 20건 이상 묶음의 기사 수(in_large)와 제목이 이슈를 부르지
+                          않는 수(unsupported). 묶은 직후 cluster_support()가 재고 50건을 넘으면 로그에 경고한다
+                          clusters.related_folded_on_cards / related_without_card: 카드에서 접힌 묶인 기사,
+                          카드가 없어 제목이 나오지 않는 묶인 기사. 어느 값이든 재지 못한 날은 null이다
 15. keyword_trends() + mark_continued() + render_markdown() + render_html() + write_report() + write_index()
                           HTML만: 카드가 없는 이슈(업권 미정)를 folded_report_items()가 접은 목록으로 모두 싣는다
                           HTML만: 대부 자리 끝에 "본문에서 대부업을 언급한 기사 N건"이 접혀 있다(lending_mentions()).

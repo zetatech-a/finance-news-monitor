@@ -3,19 +3,39 @@ from __future__ import annotations
 import json
 import logging
 import math
+import re
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
 from src.pipeline.content_type import is_notice
-from src.pipeline.continuity import SameStory
+from src.pipeline.continuity import SameStory, issue_titles
 from src.pipeline.fields import field_value as _field, unwrap_article as _article
+from src.pipeline.issue_cluster import unsupported_in_large_clusters
+from src.pipeline.report import RELATED_OPEN_LIMIT, visible_report_items
 from src.pipeline.tagger import TaggedArticle
 
 logger = logging.getLogger(__name__)
 
 MISC_SECTOR = "\uae30\ud0c0"
+
+# 업권마다 제목이 그 업권을 부르는 말. 대표 제목과 묶인 기사 제목 어디에도 없으면 "제목에 업권의 말이 없는 이슈"다.
+# 그런 이슈가 모두 틀린 것은 아니다. 판정한 표본: `python -m scripts.replay_sectors --silent` (docs/plans/sector-by-subject.md U3)
+SECTOR_TITLE_WORDS = {
+    "대부": re.compile(r"대부|사금융|사채|추심|최고\s?금리|서민\s?금융|도약기금|채무\s?조정|햇살론"),
+    "은행": re.compile(r"은행|銀|뱅크|행장|인뱅|산은|기은|수은|(?:신한|하나|우리|kb|bnk|jb|im|nh농협)금융|금융지주|주담대|예대"),
+    "저축은행": re.compile(r"저축\s?(?:은행|銀)|2금융|sbi|상상인"),
+    "상호금융": re.compile(r"상호금융|신협|농협|수협|축협|금고|산림조합|조합장|조합원|단위조합|nh"),
+    "여전": re.compile(r"카드|캐피탈|여전|여신|리스|할부|렌탈|신기사|가맹점|간편결제"),
+    "보험": re.compile(r"보험|생명|손보|생보|화재|실손|킥스|k-ics|설계사"),
+    "디지털자산": re.compile(
+        r"코인|가상\s?자산|가상화폐|암호화폐|디지털\s?자산|비트|이더|btc|eth|xrp|리플|솔라나|스테이블|토큰|sto|거래소|업비트|두나무|빗썸|바이낸스"
+        r"|블록체인|테더|클래리티|크립토|온체인|웹3|usdt|usdc|채굴|서클|코빗|지갑|디파이|스트래티지|세일러|닥사|고팍스"
+    ),
+}
+# 큰 묶음에서 제목이 그 이슈를 부르지 않는 기사가 하루에 이보다 많으면 실행 로그에 경고한다 (docs/plans/split-mixed-issues.md U4).
+UNSUPPORTED_WARNING = 50
 
 COUNT_KEYS = (
     "raw_items",
@@ -176,6 +196,54 @@ def _cluster_sample_sort_key(item: TaggedArticle | Any) -> tuple[int, str, str]:
     )
 
 
+def is_title_silent(item: TaggedArticle) -> bool:
+    """대표·묶인 기사의 제목 어디에도 첫 업권의 말이 없는가. 낱말을 정하지 않은 업권은 재지 않는다."""
+    words = SECTOR_TITLE_WORDS.get(_primary_sector(item))
+    return bool(words) and not any(words.search(title.lower()) for title in issue_titles(item))
+
+
+def _title_silent_counts(tagged: list[TaggedArticle]) -> dict[str, int] | None:
+    """업권마다 제목에 업권의 말이 없는 이슈 수. 재지 못하면 None이고 나머지 지표는 남는다."""
+    try:
+        silent = Counter(_primary_sector(item) for item in tagged if is_title_silent(item))
+        return {sector: silent[sector] for sector in sorted(SECTOR_TITLE_WORDS)}
+    except Exception as exc:
+        logger.warning("Title-silent sectors were not measured: %s", type(exc).__name__)
+        return None
+
+
+def cluster_support(tagged_before_cluster: list[TaggedArticle]) -> dict[str, int] | None:
+    """큰 묶음의 기사 수와, 그 가운데 제목이 묶음의 이슈를 부르지 않는 기사 수.
+
+    대표 기사의 요약이 바뀌기 전, 묶은 직후에 부른다. `scripts.measure_clusters`와 같은 함수로 센다.
+    """
+    try:
+        groups: dict[str, list[TaggedArticle]] = {}
+        for item in tagged_before_cluster:
+            groups.setdefault(str(_field(item.article, "cluster_id")), []).append(item)
+        unsupported, members = unsupported_in_large_clusters(list(groups.values()))
+    except Exception as exc:
+        logger.warning("Large clusters were not measured: %s", type(exc).__name__)
+        return None
+    if unsupported > UNSUPPORTED_WARNING:
+        logger.warning("Large clusters hold %d of %d articles whose headline does not name the issue", unsupported, members)
+    return {"unsupported": unsupported, "in_large": members}
+
+
+def _unnamed_related(tagged: list[TaggedArticle]) -> dict[str, int | None]:
+    """보고서에서 바로 보이지 않는 묶인 기사: 카드에서 접힌 것과, 카드가 없어 제목이 나오지 않는 것."""
+    try:
+        shown = {id(item) for item in visible_report_items(tagged)}
+        related = [(id(item) in shown, len(item.article.related_articles or [])) for item in tagged]
+        return {
+            "related_folded_on_cards": sum(max(0, n - RELATED_OPEN_LIMIT) for card, n in related if card),
+            "related_without_card": sum(n for card, n in related if not card),
+        }
+    except Exception as exc:
+        logger.warning("Unnamed related articles were not measured: %s", type(exc).__name__)
+        return {"related_folded_on_cards": None, "related_without_card": None}
+
+
 def _taxonomy_metrics(tagged: list[TaggedArticle]) -> dict[str, Any]:
     sector_counts: Counter[str] = Counter()
     topic_counts: Counter[str] = Counter()
@@ -196,6 +264,7 @@ def _taxonomy_metrics(tagged: list[TaggedArticle]) -> dict[str, Any]:
     ]
     return {
         "sector_counts": _sorted_counter(sector_counts),
+        "title_silent_counts": _title_silent_counts(tagged),
         "topic_counts": _sorted_counter(topic_counts),
         "no_topic_count": no_topic_count,
         "no_topic_ratio": round(no_topic_count / total, 4) if total else 0.0,
@@ -204,7 +273,7 @@ def _taxonomy_metrics(tagged: list[TaggedArticle]) -> dict[str, Any]:
 
 
 def _cluster_metrics(
-    tagged: list[TaggedArticle], mega_cluster_threshold: int
+    tagged: list[TaggedArticle], mega_cluster_threshold: int, support: dict[str, int] | None
 ) -> dict[str, Any]:
     sizes = [int(_cluster_size(_article(item), default=1) or 1) for item in tagged]
     mega_items = [
@@ -223,6 +292,8 @@ def _cluster_metrics(
             _sample(item)
             for item in sorted(mega_items, key=_cluster_sample_sort_key)[:10]
         ],
+        "large_cluster_support": support,
+        **_unnamed_related(tagged),
     }
 
 
@@ -305,6 +376,7 @@ def build_quality_metrics(
     tagged_final: list[TaggedArticle],
     top_items: list[TaggedArticle] | None = None,
     mega_cluster_threshold: int = 50,
+    large_cluster_support: dict[str, int] | None = None,
 ) -> dict[str, Any]:
     final_items = list(tagged_final)
     before_cluster_items = list(tagged_before_cluster)
@@ -315,7 +387,7 @@ def build_quality_metrics(
         "generated_at": generated_at.isoformat() if generated_at else None,
         "counts": _count_metrics(counts, before_cluster_items, final_items),
         "taxonomy": _taxonomy_metrics(final_items),
-        "clusters": _cluster_metrics(final_items, mega_cluster_threshold),
+        "clusters": _cluster_metrics(final_items, mega_cluster_threshold, large_cluster_support),
         "top10": _top10_metrics(top_items, final_items),
         "publishers": _publisher_metrics(final_items),
     }

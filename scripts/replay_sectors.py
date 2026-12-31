@@ -3,6 +3,7 @@
     python -m scripts.replay_sectors --days 14
     python -m scripts.replay_sectors --days 14 --end 2026-12-30 --judged   # 판정해 둔 이슈로 신호마다의 수와 전후 비율
     python -m scripts.replay_sectors --reports --days 5                    # 실제 보고서(reports/*.html)의 대부 카드에 같은 규칙
+    python -m scripts.replay_sectors --silent --days 15 --end 2026-12-31   # 업권마다 제목에 업권의 말이 없는 이슈와 틀린 비율의 어림
 
 앞 규칙은 본문에 대부업 낱말이 하나라도 있으면 '대부'로 두던 것이다(`tag_articles(by_subject=False)`).
 네트워크를 쓰지 않고 `reports/`에 쓰지 않는다. 후보는 90일 뒤 지워지므로 판정 자료(2026-12-17~30)는 그때까지만 셀 수 있다.
@@ -23,6 +24,7 @@ import yaml
 
 from scripts.evaluate_loan_news import load_rows, make_article
 from src.pipeline.issue_cluster import cluster_tagged_articles
+from src.pipeline.quality import SECTOR_TITLE_WORDS, is_title_silent
 from src.pipeline.report import _primary_sector, folded_report_items, visible_report_items
 from src.pipeline.tagger import (
     _LISTED_MENTION,
@@ -39,6 +41,7 @@ from src.pipeline.tagger import (
 REPORTS = Path("reports")
 CANDIDATES = REPORTS / "_candidates"
 JUDGED = Path("tests/fixtures/loan_sector_judged.json")
+SILENT_JUDGED = Path("tests/fixtures/sector_silent_judged.json")
 LOAN = "대부"
 _CARD = re.compile(r"<article class='card'.*?data-sector='([^']*)'.*?data-hay='([^']*)'.*?data-title>([^<]*)</a>", re.S)
 
@@ -72,7 +75,7 @@ def _issues(tagged: list[TaggedArticle]) -> tuple[list[Issue], int]:
     return found, len(links - kept)
 
 
-def replay_day(path: Path) -> Day:
+def _kept_articles(path: Path) -> list:
     articles = []
     for row in load_rows(path):
         if not int(row["keep"]):
@@ -81,6 +84,33 @@ def replay_day(path: Path) -> Day:
         article.relevance_score = int(row["score"])
         article.relevance_prob = float(row["prob"]) if row.get("prob") not in (None, "") else None
         articles.append(article)
+    return articles
+
+
+def silent_day(path: Path) -> list[tuple[str, str, str, bool]]:
+    """그날 카드로 나온 이슈마다 (날짜, 첫 업권, 대표 제목, 제목에 업권의 말이 없는가)."""
+    taxonomy = yaml.safe_load(Path("queries.yml").read_text(encoding="utf-8"))
+    issues = cluster_tagged_articles(tag_articles(_kept_articles(path), taxonomy["sectors"], taxonomy["topics"]))
+    return [(path.name[:10], _primary_sector(i), i.article.title, is_title_silent(i)) for i in visible_report_items(issues)]
+
+
+def show_silent(rows: list[tuple[str, str, str, bool]]) -> int:
+    """제목에 업권의 말이 없는 이슈에서만 틀린 것을 찾아 업권 전체로 넓힌 어림이다. 제목이 업권을 부르는데 틀린 것은 세지 않는다."""
+    about = {(r["date"], r["sector"], r["title"]): r["about"] for r in json.loads(SILENT_JUDGED.read_text(encoding="utf-8"))["issues"]}
+    print("업권\t이슈\t말 없음\t비율\t판정(아님/애매/맞음)\t틀린 비율 어림 (애매도 틀렸다면)")
+    for sector in SECTOR_TITLE_WORDS:
+        cards = [r for r in rows if r[1] == sector]
+        silent = [r for r in cards if r[3]]
+        share = len(silent) / max(1, len(cards))
+        seen = [about[r[:3]] for r in silent if r[:3] in about]
+        wrong, unsure = seen.count("아님"), seen.count("애매")
+        guess = f"{wrong / len(seen) * share:.1%} ({(wrong + unsure) / len(seen) * share:.1%})" if seen else "판정 없음"
+        print(f"{sector}\t{len(cards)}\t{len(silent)}\t{share:.0%}\t{wrong}/{unsure}/{seen.count('맞음')}\t{guess}")
+    return 0
+
+
+def replay_day(path: Path) -> Day:
+    articles = _kept_articles(path)
     taxonomy = yaml.safe_load(Path("queries.yml").read_text(encoding="utf-8"))
     after = tag_articles(articles, taxonomy["sectors"], taxonomy["topics"])
     # 두 규칙은 대부업 말이 있는 기사에서만 다르다. 나머지는 다시 태깅하지 않는다.
@@ -159,6 +189,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--end", help="마지막 날 YYYY-MM-DD (기본: 후보가 있는 마지막 날)")
     parser.add_argument("--judged", action="store_true", help="판정해 둔 이슈로 신호마다의 수와 전후 비율")
     parser.add_argument("--reports", action="store_true", help="후보 대신 실제 보고서 HTML의 대부 카드를 본다")
+    parser.add_argument("--silent", action="store_true", help="업권마다 제목에 업권의 말이 없는 이슈와, 판정한 표본으로 어림한 틀린 비율")
     args = parser.parse_args(argv)
 
     def last(paths) -> list[Path]:
@@ -167,6 +198,8 @@ def main(argv: list[str] | None = None) -> int:
         return read_reports(last(p for p in REPORTS.glob("20*.html")))
     paths = last(CANDIDATES.glob("*_candidates.csv"))
     with ProcessPoolExecutor(min(4, os.cpu_count() or 1)) as pool:
+        if args.silent:
+            return show_silent([row for day in pool.map(silent_day, paths) for row in day])
         days = list(pool.map(replay_day, paths))
     if args.judged:
         return judge(days)
