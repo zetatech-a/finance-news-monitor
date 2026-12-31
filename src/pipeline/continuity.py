@@ -2,6 +2,7 @@
 
 - 어제 보고서에 이미 나온 소식(`mark_continued`): 표시만 하고 이슈·순서는 바꾸지 않는다.
 - 묶기가 갈라놓은 같은 소식(`SameStory`): Top 10이 한 자리만 주는 데 쓴다.
+- 업권 자리의 같은 소식을 카드 하나로(`gather`): 아직 보고서에는 쓰지 않고 `scripts/replay_stories.py`가 보인다.
 """
 from __future__ import annotations
 
@@ -39,6 +40,23 @@ _COMMON = (
     "금융", "은행", "저축은행", "대부업", "가상자산", "불법사금융", "당국", "정부", "감독", "규제", "제재", "관리", "대출", "투자",
     "시장", "건전성", "부실", "위험", "우려", "강화", "추진", "확대", "대응", "내년", "올해", "이번", "다음", "주요", "일정", "상승", "하락",
 )
+
+# 아래는 업권 자리의 카드를 모을 때만 쓰는 기준이다(`SameStory.same_card`, `gather`). 카드를 접으면 그 제목이 눈에
+# 덜 띄므로 잘못 모으지 않는 쪽으로 맞췄다. 값은 판정한 카드로 골랐다: python -m scripts.replay_stories --judged tune
+SAME_CARD_THRESHOLD = 0.2
+# 다른 말 둘, 또는 같은 기관과 말 하나가 함께 있을 때
+CARD_WORDS_THRESHOLD = 0.14
+# 한 은행의 소식과 은행권 전체의 소식은 말이 겹쳐도 다른 일이 많다("신한은행 충당금" ↔ "은행 3곳 중 1곳 충당금")
+ONE_BANK_THRESHOLD = 0.25
+# 서로 다른 은행의 소식이거나, 사람·지점마다 따로 있는 일일 때
+OTHER_PARTY_THRESHOLD = 0.35
+
+# 여러 회사의 소식을 한 기사에 모은 단신은 어느 카드와도 같은 소식이 아니다.
+_DIGEST = re.compile(r"^\s*\[[^\]]*(?:동향|소식|이모저모|풍향계|NOW|오늘의|브리핑)[^\]]*\]")
+_INSTALMENT = re.compile(r"^\s*\[([^\]]*?)\s*([①-⑳])")  # 연재의 회차
+_EACH_ONE = re.compile(r"캠페인|동참|사람 살리|감사장|표창|이벤트|협약|MOU")
+_BANK = re.compile(r"(신한|국민|하나|우리|농협|기업|산업|수협|제일|씨티|카카오|케이|토스|광주|전북|제주|부산|경남|수출입|아이엠)\s?(?:은행|뱅크)")
+_IDIOM = {"뿌리", "뽑는"}
 
 
 class _Titles(HTMLParser):
@@ -135,6 +153,32 @@ class SameStory:
             or bool(bodies) and len(words) >= 2
         )
 
+    def same_card(self, one: TaggedArticle, other: TaggedArticle) -> bool:
+        """업권 자리에서 카드 하나로 모을 만큼 같은 소식인가. `same`보다 엄격하다."""
+        if not self._titles[id(one)] or not self._titles[id(other)]:
+            return False
+        a, b = self._titles[id(one)][0], self._titles[id(other)][0]
+        part, other_part = _INSTALMENT.search(a), _INSTALMENT.search(b)
+        if _DIGEST.search(a) or _DIGEST.search(b):
+            return False
+        if part and other_part and part[1] == other_part[1] and part[2] != other_part[2]:
+            return False
+        score = self.score(one, other)
+        banks, other_banks = set(_BANK.findall(a)), set(_BANK.findall(b))
+        if _EACH_ONE.search(a) or _EACH_ONE.search(b) or (banks and other_banks and not banks & other_banks):
+            return score >= OTHER_PARTY_THRESHOLD
+        if bool(banks) != bool(other_banks) and score < ONE_BANK_THRESHOLD:
+            return False
+        bodies, numbers, words = (x & y for x, y in zip(self._named[id(one)], self._named[id(other)]))
+        words = words - _IDIOM
+        return (
+            score >= SAME_CARD_THRESHOLD
+            or (len(words) >= 2 or bool(bodies and words)) and score >= CARD_WORDS_THRESHOLD
+            or bool(numbers) and score >= SAME_NUMBER_THRESHOLD
+            or len(bodies) >= 2 and score >= SAME_NUMBER_THRESHOLD
+            or len(words) >= 3
+        )
+
     def score(self, one: TaggedArticle, other: TaggedArticle) -> float:
         """두 이슈의 제목 가운데 가장 비슷한 짝의 유사도(0~1)."""
         return max((self._score(a, b) for a in self._titles[id(one)] for b in self._titles[id(other)]), default=0.0)
@@ -143,6 +187,25 @@ class SameStory:
         size = self._norm[a] * self._norm[b]
         # 정렬해서 더해야 실행마다 끝자리가 같다(집합의 순서는 실행마다 다르다).
         return sum(sorted(self._weight[g] for g in self._grams[a] & self._grams[b])) / size if size else 0.0
+
+
+def gather(items: list[TaggedArticle], stories: SameStory) -> list[tuple[TaggedArticle, list[TaggedArticle]]]:
+    """한 업권의 카드를 소식마다 하나로 모은다. (카드, 그 카드에 접을 이슈) 목록이고 빠지는 이슈는 없다.
+
+    보도가 많은 이슈부터 보아 먼저 온 것이 카드가 된다. 카드와 같은 소식이거나, 이미 접힌 이슈 둘 이상과
+    같으면서 그것이 접힌 이슈의 절반 이상이면 그 카드에 접는다. 접힌 이슈 하나와만 같을 때 접으면 조금씩
+    다른 소식이 한 카드로 번진다.
+    """
+    cards: list[tuple[TaggedArticle, list[TaggedArticle]]] = []
+    for item in sorted(items, key=lambda i: -(i.article.cluster_size or 1)):
+        for card, folded in cards:
+            alike = sum(stories.same_card(item, other) for other in folded)
+            if stories.same_card(item, card) or alike >= 2 and alike * 2 >= len(folded):
+                folded.append(item)
+                break
+        else:
+            cards.append((item, []))
+    return cards
 
 
 def same_news(titles: list[str], earlier: list[str], threshold: float = SAME_NEWS_THRESHOLD) -> dict[str, tuple[str, float]]:
