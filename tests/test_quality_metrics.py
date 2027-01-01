@@ -296,6 +296,7 @@ def test_report_helpers_empty_inputs_and_schema_stay_stable():
         "clusters",
         "top10",
         "publishers",
+        "press_names",
     }
     assert set(metrics["top10"].keys()) == {
         "count",

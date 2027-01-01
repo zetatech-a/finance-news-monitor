@@ -286,6 +286,11 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 `top10.notice_count`가 남은 같은 소식과 안내를 센다(`null`이면 재지 못한 날). 보도 수는 5건이 넘어도 두 배마다 0.8점씩 늘고 3.0점에서 멈춘다(`report.py::_coverage_score`). 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
 `python -m scripts.replay_top10`이 전후를 보인다.
 
+카드, 관련 기사, 접은 목록, `.md`에는 **언론사 이름**이 나온다(`pipeline/press_names.py`). 네이버 API가 언론사를 주지 않으므로 원문 주소의 도메인을 이름표
+`press_names.tsv`(도메인, 이름, 확인한 자리)로 바꾼다. 표에 없으면 도메인을 그대로 보이고, 네이버 주소뿐이면 비운다. 윗도메인의 이름은 `www.`·`m.`·`news.`·`view.`에만
+물려준다. 그릴 때만 바꾸므로 `Article.press`, `publisher_name`, 묶기, 매체 점수는 이름을 받지 않는다. 매일 지표의 `press_names`가 이름이 나온 카드(`named`), 도메인만 나온 카드,
+빈 카드, 접은 이슈, 표에 없는 도메인 10개(`unknown_domains`)를 센다. 이름은 확인한 자리가 있을 때만 더한다.
+
 카드에는 **비슷한 소식**이 접혀 있다(`continuity.py::similar`, `report.py::_similar_html`). 제목이 비슷한 다른 카드(업권을 가리지 않는다)를 가장 비슷한 것부터 5개까지 잇고, 누르면
 그 카드로 간다. 카드를 옮기거나 접거나 빼지 않는다. 읽어 본 짝 120개 가운데 17개는 다른 사건이었으므로(에이전트 판정, 큰 소식이 없던 날은 40개 가운데 9개) 화면에서 같은 소식이라고 부르지
 않는다. 찾다가 실패하면 이 줄만 빠진다.
