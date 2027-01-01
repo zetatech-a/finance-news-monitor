@@ -2,7 +2,8 @@
 
 - 어제 보고서에 이미 나온 소식(`mark_continued`): 표시만 하고 이슈·순서는 바꾸지 않는다.
 - 묶기가 갈라놓은 같은 소식(`SameStory`): Top 10이 한 자리만 주는 데 쓴다.
-- 업권 자리의 같은 소식을 카드 하나로(`gather`): 아직 보고서에는 쓰지 않고 `scripts/replay_stories.py`가 보인다.
+- 제목이 비슷한 카드끼리 서로 잇기(`similar`): 카드에 「비슷한 소식」으로 보인다. 카드를 옮기거나 접지 않는다.
+- 업권 자리의 같은 소식을 카드 하나로(`gather`): 새 날에서 자주 틀려 보고서에는 쓰지 않는다. `scripts/replay_stories.py`가 보인다.
 """
 from __future__ import annotations
 
@@ -10,6 +11,7 @@ import logging
 import math
 import re
 from collections import Counter
+from collections.abc import Sequence
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -189,16 +191,19 @@ class SameStory:
         return sum(sorted(self._weight[g] for g in self._grams[a] & self._grams[b])) / size if size else 0.0
 
 
-def gather(items: list[TaggedArticle], stories: SameStory) -> list[tuple[TaggedArticle, list[TaggedArticle]]]:
+def gather(
+    items: list[TaggedArticle], stories: SameStory, top: Sequence[TaggedArticle] = ()
+) -> list[tuple[TaggedArticle, list[TaggedArticle]]]:
     """한 업권의 카드를 소식마다 하나로 모은다. (카드, 그 카드에 접을 이슈) 목록이고 빠지는 이슈는 없다.
 
-    보도가 많은 이슈부터 보아 먼저 온 것이 카드가 된다. 카드와 같은 소식이거나, 이미 접힌 이슈 둘 이상과
+    Top 10에 든 이슈(``top``)는 모두 그 순서대로 카드로 남고, 나머지는 보도가 많은 이슈부터 보아 먼저 온 것이 카드가 된다. 카드와 같은 소식이거나, 이미 접힌 이슈 둘 이상과
     같으면서 그것이 접힌 이슈의 절반 이상이면 그 카드에 접는다. 접힌 이슈 하나와만 같을 때 접으면 조금씩
     다른 소식이 한 카드로 번진다.
     """
     cards: list[tuple[TaggedArticle, list[TaggedArticle]]] = []
-    for item in sorted(items, key=lambda i: -(i.article.cluster_size or 1)):
-        for card, folded in cards:
+    rank = {id(item): n for n, item in enumerate(top)}
+    for item in sorted(items, key=lambda i: (rank.get(id(i), len(rank)), -(i.article.cluster_size or 1))):
+        for card, folded in cards if id(item) not in rank else ():
             alike = sum(stories.same_card(item, other) for other in folded)
             if stories.same_card(item, card) or alike >= 2 and alike * 2 >= len(folded):
                 folded.append(item)
@@ -206,6 +211,18 @@ def gather(items: list[TaggedArticle], stories: SameStory) -> list[tuple[TaggedA
         else:
             cards.append((item, []))
     return cards
+
+
+def similar(items: list[TaggedArticle], stories: SameStory, limit: int = 5) -> dict[int, list[TaggedArticle]]:
+    """이슈(``id``)마다 제목이 비슷한 다른 이슈. 가장 비슷한 것부터 ``limit``개까지다."""
+    found: dict[int, list[tuple[float, TaggedArticle]]] = {}
+    for n, one in enumerate(items):
+        for other in items[n + 1 :]:
+            if stories.same_card(one, other):
+                score = stories.score(one, other)
+                found.setdefault(id(one), []).append((score, other))
+                found.setdefault(id(other), []).append((score, one))
+    return {key: [item for _, item in sorted(near, key=lambda x: -x[0])[:limit]] for key, near in found.items()}
 
 
 def same_news(titles: list[str], earlier: list[str], threshold: float = SAME_NEWS_THRESHOLD) -> dict[str, tuple[str, float]]:

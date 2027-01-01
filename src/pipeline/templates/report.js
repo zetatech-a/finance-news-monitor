@@ -320,7 +320,7 @@
     sortSel?.addEventListener("change", ()=>{ applySort(); applyFilter(); });
     themeBtn?.addEventListener("click", toggleTheme);
 
-    // 열 줄이나 언급한 기사 목록에서 고른 카드가 검색·필터·더보기에 가려져 있으면 모두 풀고 보여 준다.
+    // 열 줄, 언급한 기사 목록, 비슷한 소식에서 고른 카드가 검색·필터·더보기에 가려져 있으면 모두 풀고 보여 준다.
     document.querySelectorAll("[data-top-line] a, [data-to-card]").forEach(line => line.addEventListener("click", () => {
       const card = document.getElementById(line.hash.slice(1));
       if(!card || card.offsetParent) return;

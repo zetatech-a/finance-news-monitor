@@ -286,11 +286,15 @@ The full pipeline runs in `src/run_daily.py::main()` in this order:
 `top10.notice_count`가 남은 같은 소식과 안내를 센다(`null`이면 재지 못한 날). 보도 수는 5건이 넘어도 두 배마다 0.8점씩 늘고 3.0점에서 멈춘다(`report.py::_coverage_score`). 기준은 판정해 둔 14일(`tests/fixtures/top10_wasted.json`)로 골랐고
 `python -m scripts.replay_top10`이 전후를 보인다.
 
-업권 자리의 **같은 소식을 카드 하나로** 모으는 규칙은 `continuity.py::gather`와 `SameStory.same_card`에 있다. **아직 보고서에는 쓰지
+카드에는 **비슷한 소식**이 접혀 있다(`continuity.py::similar`, `report.py::_similar_html`). 제목이 비슷한 다른 카드(업권을 가리지 않는다)를 가장 비슷한 것부터 5개까지 잇고, 누르면
+그 카드로 간다. 카드를 옮기거나 접거나 빼지 않는다. 읽어 본 짝 120개 가운데 17개는 다른 사건이었으므로(에이전트 판정, 큰 소식이 없던 날은 40개 가운데 9개) 화면에서 같은 소식이라고 부르지
+않는다. 찾다가 실패하면 이 줄만 빠진다.
+
+업권 자리의 **같은 소식을 카드 하나로** 모으는 규칙은 `continuity.py::gather`와 `SameStory.same_card`에 있다. **보고서에는 쓰지
 않고** `python -m scripts.replay_stories`로만 본다. Top 10의 규칙보다 엄격하다: 여러 회사의 단신 모음과 연재의 다른 회차는
 모으지 않고, 서로 다른 은행의 소식이나 캠페인·감사장처럼 사람마다 있는 일은 유사도 0.35, 한 은행과 은행권 전체의 소식은 0.25를 넘어야
-한다. 보도가 많은 이슈가 카드가 되고 접힌 이슈는 빠지지 않는다. 기준은 판정한 카드(`tests/fixtures/same_story_cards.json`,
-에이전트 판정)로 골랐다. **대부 자리에서만 믿을 수 있다**: 판정한 날 전체에서 잘못 모은 것이 대부는 0/60, 은행은 새로 잰 5일에 4/25다(계획 one-card-per-story U1). `--judged tune`은 맞춘 날, `--judged check`는 맞추는 데 쓰지 않은 날의 값이다.
+한다. Top 10에 든 이슈, 그다음 보도가 많은 이슈가 카드가 되고 접힌 이슈는 빠지지 않는다. 기준은 판정한 카드(`tests/fixtures/same_story_cards.json`,
+에이전트 판정)로 골랐다. **접을 만큼 믿을 수 없다**: 잘못 모은 것이 은행은 새로 잰 5일에 4/25, 대부는 새로 잰 16일에 5/43이다(계획 one-card-per-story U1, loan-stories-one-card U1). 대부에서 틀린 것은 모두 사람이나 기관마다 다른 캠페인 참여와 대부중개사이트 기사였다. `--judged tune`은 맞춘 날, `check`와 `loan`은 맞추는 데 쓰지 않은 날의 값이다.
 
 반면 **Gemini 3줄은 표시 전용**이다. 13단계는 노출 대상과 Top 10이 확정된 뒤에 실행되고
 `description`이 아니라 `Article.summary_lines`만 채우므로, Gemini 사용 여부와 무관하게

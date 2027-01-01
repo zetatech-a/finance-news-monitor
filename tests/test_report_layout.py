@@ -13,6 +13,7 @@ import pytest
 
 from src.config import KST
 from src.pipeline import report as report_module
+from src.pipeline.continuity import report_titles
 from src.pipeline.normalize import Article
 from src.pipeline.report import render_html, render_markdown, top_report_items
 from src.pipeline.tagger import TaggedArticle
@@ -484,3 +485,42 @@ def test_mentions_are_shown_also_on_a_day_without_lending_cards():
 def test_a_day_without_mentions_has_no_list_and_mail_text_never_has_one():
     assert "id='lendingMentions'" not in render_html(BASE, [_tagged(1), _tagged(2, sector="은행")], [])
     assert render_markdown(BASE, [_mention(2, "은행")], []) == render_markdown(BASE, [_tagged(2, sector="은행")], [])
+
+
+# --- 비슷한 소식 -----------------------------------------------------------------
+
+
+def _alike(count: int) -> list[TaggedArticle]:
+    items = [_tagged(n, sector="대부" if n % 2 else "은행") for n in range(1, count + 1)]
+    for n, item in enumerate(items, 1):
+        item.article.title = f"파주경찰서, 연 3만6500% 이자 받은 불법 사금융 일당 검거 {'가나다라마바사아'[n - 1]}"
+    return items
+
+
+def _similar_blocks(page: str) -> list[str]:
+    return re.findall(r"<details class='similar'>.*?</details>", page, re.S)
+
+
+def test_similar_issues_link_to_cards_of_any_sector():
+    page = render_html(BASE, _alike(8), [])
+    blocks = _similar_blocks(page)
+    assert len(blocks) == 16 and all(b.count("<li>") == 5 for b in blocks)  # 업권 카드 8장과 Top 사본 8장
+    assert "비슷한 소식 5건" in blocks[0] and any("<span class='count'>은행" in b and "<span class='count'>대부" in b for b in blocks)
+    assert not any("같은 소식" in b for b in blocks) and "다른 사건일 수 있습니다" in blocks[0]
+    ids = re.findall(r"<article class='card' data-card id='([^']+)'", page)
+    assert len(ids) == len(set(ids)) and set(re.findall(r"href='#(card-\d+)'", page)) <= set(ids)
+
+
+def test_similar_issues_move_and_hide_no_card_and_may_fail(monkeypatch, caplog):
+    items = [*_alike(4), _tagged(9, sector="보험")]
+    cards = lambda page: re.findall(r"data-sector='([^']+)' data-top=(\d).*?data-title>([^<]+)<", page, re.S)  # noqa: E731
+    linked = render_html(BASE, items, [])
+    monkeypatch.setattr(report_module, "similar", lambda *_: 1 / 0)
+    plain = render_html(BASE, items, [])
+    assert _similar_blocks(linked) and not _similar_blocks(plain)
+    assert cards(linked) == cards(plain) and "Similar issues skipped: ZeroDivisionError" in caplog.text
+
+
+def test_similar_titles_are_not_read_as_titles_of_the_day():
+    items = _alike(3)
+    assert sorted(report_titles(render_html(BASE, items, []))) == sorted(i.article.title for i in items)

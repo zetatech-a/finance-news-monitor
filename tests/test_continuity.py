@@ -12,7 +12,7 @@ from scripts import replay_stories
 from src import run_daily
 from src.config import KST
 from src.pipeline import continuity
-from src.pipeline.continuity import SameStory, gather, mark_continued, report_titles, same_news
+from src.pipeline.continuity import SameStory, gather, mark_continued, report_titles, same_news, similar
 from src.pipeline.normalize import Article
 from src.pipeline.report import render_html, top_report_items, visible_report_items
 from src.pipeline.tagger import TaggedArticle
@@ -154,6 +154,7 @@ def test_the_replay_shows_gathered_titles_without_network_or_files(tmp_path, mon
     monkeypatch.setattr(replay_stories, "load_rows", lambda _: [])
     monkeypatch.setattr(replay_stories, "replay", lambda *_, **__: ([], items))
     monkeypatch.setattr(replay_stories, "ProcessPoolExecutor", InThisProcess)
+    monkeypatch.setattr(replay_stories, "top_report_items", lambda _: [])  # 셋뿐이면 모두 Top 10이라 접지 않는다
     monkeypatch.setattr(socket, "socket", lambda *_, **__: pytest.fail("network"))
     monkeypatch.chdir(tmp_path)
     before = sorted(tmp_path.rglob("*"))
@@ -188,4 +189,26 @@ def test_the_judged_cards_hold_titles_and_numbers_only():
     assert "사람 라벨이 아니다" in judged["note"]
     assert all(set(r) == {"date", "sector", "title", "story"} for r in judged["cards"])
     assert all(r["story"] == "애매" or isinstance(r["story"], int) for r in judged["cards"])
-    assert not {*judged["tune"]} & {*judged["check"]}
+    assert len({*judged["tune"], *judged["check"], *judged["loan"]}) == sum(len(judged[k]) for k in ("tune", "check", "loan"))
+
+
+def test_top_issues_stay_cards_and_come_first(monkeypatch):
+    items = [issue(t, n) for n, t in enumerate("가나다", 1)]
+    items[0].article.cluster_size = 9
+    monkeypatch.setattr(SameStory, "same_card", lambda *_: True)
+    found = gather(items, SameStory(items), [items[2], items[1]])
+    assert [(c.article.title, [i.article.title for i in f]) for c, f in found] == [("다", ["가"]), ("나", [])]
+
+
+def test_similar_issues_are_listed_both_ways_from_the_most_alike(monkeypatch):
+    items = [issue(t, n) for n, t in enumerate("가나다라", 1)]
+    alike = {frozenset("가나"): 0.3, frozenset("가다"): 0.9}
+    key = lambda a, b: frozenset((a.article.title, b.article.title))  # noqa: E731
+    monkeypatch.setattr(SameStory, "same_card", lambda _, a, b: key(a, b) in alike)
+    monkeypatch.setattr(SameStory, "score", lambda _, a, b: alike[key(a, b)])
+    names = lambda limit: {  # noqa: E731
+        item.article.title: [i.article.title for i in near[id(item)]]
+        for near in [similar(items, SameStory(items), limit)] for item in items if id(item) in near
+    }
+    assert names(5) == {"가": ["다", "나"], "나": ["가"], "다": ["가"]}
+    assert names(1)["가"] == ["다"]

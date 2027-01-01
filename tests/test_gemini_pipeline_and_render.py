@@ -1272,7 +1272,7 @@ def test_html_falls_back_for_unusable_articles(tmp_path):
     _apply(items, tmp_path, _summarizer(_gate({0: "title_body_mismatch"})), body_cache)
 
     cards = _cards(_render(items))
-    unusable_cards = [c for c in cards if "대부업 감독 규정 개정 0" in c]
+    unusable_cards = [c for c in cards if "data-title>대부업 감독 규정 개정 0" in c]
     assert unusable_cards
     for card in unusable_cards:
         assert "summary-panel--ai" not in card

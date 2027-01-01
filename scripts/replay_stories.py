@@ -3,6 +3,7 @@
     python -m scripts.replay_stories --days 5
     python -m scripts.replay_stories --judged tune     # 판정해 둔 날로 되풀이 카드와 잘못 모은 것을 센다
     python -m scripts.replay_stories --judged check    # 규칙을 맞추는 데 쓰지 않은 날
+    python -m scripts.replay_stories --judged loan     # 대부만 새로 판정한 12-01~16
 
 앞의 카드는 묶기가 끝난 이슈 그대로다. 모으는 규칙은 `continuity.gather`에 있다.
 되풀이 카드와 잘못 모은 것의 뜻은 docs/plans/one-card-per-story.md에 있다. 네트워크를 쓰지 않고 `reports/`에
@@ -19,7 +20,7 @@ from pathlib import Path
 
 from scripts.evaluate_loan_news import load_rows, replay
 from src.pipeline.continuity import SameStory, gather
-from src.pipeline.report import _primary_sector, visible_report_items
+from src.pipeline.report import _primary_sector, top_report_items, visible_report_items
 
 CANDIDATES = Path("reports/_candidates")
 JUDGED = Path("tests/fixtures/same_story_cards.json")
@@ -36,12 +37,12 @@ class Day:
 def replay_day(path: Path) -> Day:
     _, issues = replay(load_rows(path), recorded=True)
     shown = visible_report_items(issues)
-    stories = SameStory(shown)
+    stories, top = SameStory(shown), top_report_items(issues)
     by_sector: dict[str, list] = {}
     for item in shown:
         by_sector.setdefault(_primary_sector(item), []).append(item)
     return Day(path.name[:10], {
-        sector: [(card.article.title, [i.article.title for i in folded]) for card, folded in gather(items, stories)]
+        sector: [(card.article.title, [i.article.title for i in folded]) for card, folded in gather(items, stories, top)]
         for sector, items in by_sector.items()
     })
 
@@ -128,7 +129,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="저장된 후보로 업권 자리의 같은 소식을 모아 전후를 보인다(읽기만 한다).")
     parser.add_argument("--days", type=int, default=5)
     parser.add_argument("--end", help="마지막 날 YYYY-MM-DD (기본: 후보가 있는 마지막 날)")
-    parser.add_argument("--judged", choices=("tune", "check"), help="판정해 둔 날로 센다: 맞춘 날 / 쓰지 않은 날")
+    parser.add_argument("--judged", choices=("tune", "check", "loan"), help="판정해 둔 날로 센다: 맞춘 날 / 쓰지 않은 날 / 대부만 판정한 날")
     args = parser.parse_args(argv)
     paths = sorted(CANDIDATES.glob("*_candidates.csv"))
     judged = json.loads(JUDGED.read_text(encoding="utf-8")) if args.judged else {}
