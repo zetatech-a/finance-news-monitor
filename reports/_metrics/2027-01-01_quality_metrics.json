@@ -1,0 +1,284 @@
+{
+  "clusters": {
+    "cluster_count": 491,
+    "cluster_size_max": 71,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 3,
+    "large_cluster_support": {
+      "in_large": 0,
+      "unsupported": 0
+    },
+    "mega_cluster_count": 1,
+    "mega_cluster_samples": [
+      {
+        "cluster_size": 71,
+        "relevance_prob": 0.8159709760700565,
+        "relevance_score": 22,
+        "sector": "여전",
+        "title": "이동철 여신협회장 \"AI·스테이블코인 시대 대비…여전업 규제 개선\"[신...",
+        "url": "https://n.news.naver.com/mnews/article/003/0014417096?sid=101"
+      }
+    ],
+    "mega_cluster_threshold": 50,
+    "related_folded_on_cards": 131,
+    "related_without_card": 10
+  },
+  "counts": {
+    "deduped_articles": 1156,
+    "displayed_articles": 383,
+    "final_tagged_representatives": 491,
+    "normalized_articles": 1781,
+    "raw_items": 1781,
+    "relevance_filtered_articles": 749,
+    "rule_filtered_articles": 1125,
+    "tagged_before_cluster": 749
+  },
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:14:28.233588+09:00",
+  "publishers": {
+    "missing_publisher_count": 491,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 175,
+    "no_topic_ratio": 0.3564,
+    "no_topic_samples": [
+      {
+        "cluster_size": 2,
+        "relevance_prob": 0.7636554937582753,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "올해 한국 경제 4% 안팎 성장 전망…내수 회복·대외 변수 관건",
+        "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000102030"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6063213379597441,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "새해 경제 성장 청신호…AI 인프라 활성화 기대",
+        "url": "https://www.koit.co.kr/news/articleView.html?idxno=210651"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6135089934038951,
+        "relevance_score": 12,
+        "sector": "상호금융",
+        "title": "주거는 실수요자 중심으로, 자산은 국내 투자로···새해 달라지는 금...",
+        "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=426135"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5395545288498295,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "하나금융지주 채용·연봉·복지… 함영주 회장과 3분기 역대 최대",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089580"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7983462105123266,
+        "relevance_score": 5,
+        "sector": "저축은행",
+        "title": "새해 달라지는 금융제도...포용금융 확대·디지털 금융 고도화",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726805"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5973161609940973,
+        "relevance_score": 9,
+        "sector": "여전",
+        "title": "\"추워도 떠난다\"…카드사 '겨울 해외여행객 잡기' 진화",
+        "url": "https://theviewers.co.kr/View.aspx?No=4382032"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8969652588131715,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "서울 집값 하락 전환했지만…주택 공급 확대 ‘숙제’",
+        "url": "https://n.news.naver.com/mnews/article/011/0004698639?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5046570109248134,
+        "relevance_score": 8,
+        "sector": "은행",
+        "title": "장관 취임 100일 이소영 \"새해엔 소상공인 위해 불태울 것\"[한판승부]",
+        "url": "https://n.news.naver.com/mnews/article/079/0004225868?sid=100"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.4589346040971509,
+        "relevance_score": 10,
+        "sector": "은행",
+        "title": "[은행 실속 한눈에] 인터넷은행 3사, 새해 생활금융 혜택·소상공인 지원",
+        "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100416"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8479694221776237,
+        "relevance_score": 9,
+        "sector": "기타",
+        "title": "[뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해",
+        "url": "https://n.news.naver.com/mnews/article/001/0016530951?sid=101"
+      }
+    ],
+    "sector_counts": {
+      "IB·자본시장": 3,
+      "감독·제재": 3,
+      "거시·시장": 117,
+      "기타": 118,
+      "대부": 8,
+      "디지털자산": 90,
+      "보험": 18,
+      "상호금융": 19,
+      "여전": 13,
+      "은행": 69,
+      "입법·정책": 19,
+      "자산운용·연기금": 2,
+      "저축은행": 7,
+      "증권(브로커리지/리테일)": 3,
+      "핀테크·플랫폼": 2
+    },
+    "title_silent_counts": {
+      "대부": 3,
+      "디지털자산": 9,
+      "보험": 2,
+      "상호금융": 9,
+      "여전": 0,
+      "은행": 20,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "가계대출·부채": 20,
+      "감독·제재": 5,
+      "건전성·자본규제": 16,
+      "규제·가계부채": 6,
+      "금리·수수료·최고금리": 102,
+      "기업금융·익스포저": 7,
+      "디지털자산": 89,
+      "물가·경기지표": 1,
+      "부동산·PF": 8,
+      "불법사금융·불법추심·보이스피싱": 9,
+      "사고·사기·횡령": 4,
+      "상품·영업·예금금리": 27,
+      "서민금융·대환·채무조정": 26,
+      "소비자보호·민원·불완전판매": 2,
+      "업계동정·사회공헌": 11,
+      "연체·부실": 14,
+      "자금시장·유동성": 6,
+      "정책·제도개선": 2,
+      "증시·시장시황": 32,
+      "칼럼·오피니언": 11,
+      "해외·글로벌": 51,
+      "환율·외환": 24
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 14,
+        "relevance_prob": 0.6438021387358015,
+        "relevance_score": 28,
+        "sector": "은행",
+        "title": "IBK기업은행·산업은행, 금융취약계층 지원에 118억원 기부…정책서민금...",
+        "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752103"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6409452212606701,
+        "relevance_score": 31,
+        "sector": "은행",
+        "title": "[2027 포워드] 금융(상) 은행 밖에서 성장동력 찾는 4대 금융지주",
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319008"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8478560152960136,
+        "relevance_score": 26,
+        "sector": "디지털자산",
+        "title": "“금융권 국민 신뢰 회복…디지털자산 새 먹거리”",
+        "url": "https://n.news.naver.com/mnews/article/016/0002743864?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7529869165073612,
+        "relevance_score": 23,
+        "sector": "입법·정책",
+        "title": "‘지방 이전 면제’ 금감원·국책 은행, 청렴도 성적표는 더 떨어져",
+        "url": "https://n.news.naver.com/mnews/article/366/0001215066?sid=101"
+      },
+      {
+        "cluster_size": 6,
+        "relevance_prob": 0.8427421129414713,
+        "relevance_score": 24,
+        "sector": "디지털자산",
+        "title": "빗썸, 테더로 비트코인 산다…내달 6일 'USDT 마켓' 오픈",
+        "url": "https://n.news.naver.com/mnews/article/003/0014416499?sid=101"
+      },
+      {
+        "cluster_size": 71,
+        "relevance_prob": 0.8159709760700565,
+        "relevance_score": 22,
+        "sector": "여전",
+        "title": "이동철 여신협회장 \"AI·스테이블코인 시대 대비…여전업 규제 개선\"[신...",
+        "url": "https://n.news.naver.com/mnews/article/003/0014417096?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7497722969583009,
+        "relevance_score": 23,
+        "sector": "상호금융",
+        "title": "[금융 빅블러 ②] 1·2금융 경계 허무는 디지털 시대",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004126"
+      },
+      {
+        "cluster_size": 7,
+        "relevance_prob": 0.8292676925393644,
+        "relevance_score": 22,
+        "sector": "저축은행",
+        "title": "[신년사] 오화경 저축은행중앙회장 \"자산 규모별 차등 규제 추진… 서민...",
+        "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734431"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6843029558899638,
+        "relevance_score": 21,
+        "sector": "은행",
+        "title": "[2027 금융 무엇이 바뀌나] 非은행권 'PF 한도' 신설·중금리 인정 폭 확...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519480"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8691407649005203,
+        "relevance_score": 22,
+        "sector": "거시·시장",
+        "title": "비트코인 2026년 성적표는 '43%' 하락, 사상 첫 2년 연속 내리막 딛고 새...",
+        "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455698"
+      }
+    ],
+    "no_topic_count": 4,
+    "notice_count": 0,
+    "same_story_pairs": 0,
+    "sector_counts": {
+      "거시·시장": 1,
+      "디지털자산": 2,
+      "상호금융": 1,
+      "여전": 1,
+      "은행": 3,
+      "입법·정책": 1,
+      "저축은행": 1
+    },
+    "topic_counts": {
+      "금리·수수료·최고금리": 1,
+      "디지털자산": 3,
+      "부동산·PF": 2,
+      "서민금융·대환·채무조정": 1,
+      "업계동정·사회공헌": 1,
+      "연체·부실": 2,
+      "해외·글로벌": 1
+    }
+  }
+}
