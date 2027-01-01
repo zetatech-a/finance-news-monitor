@@ -41,7 +41,7 @@ Good: `exit=0`, golden `filter_precision` and `candidate_recall` at 1.0, and clu
 
 ## See the report page of a real collection day
 
-Reaches: `render_html`, its CSS and JavaScript. No AI summaries, and press names are missing because the stored day does not hold them.
+Reaches: `render_html`, its CSS and JavaScript. No AI summaries. Press names come from the domain of each article (`press_names.tsv`).
 
 ```bash
 D=$(mktemp -d); CSV=$(ls reports/_candidates/*_candidates.csv | tail -1)
@@ -62,7 +62,7 @@ EOF
 echo "$D/report.html"
 ```
 
-Good: the numbers add up, so no issue is missing from the page. All ten Top 10 lines are on the first screen (1200×900 and 390×844), and each one leads to its card, also after a search hid it. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself. At the end of the 대부 section, 「본문에서 대부업을 언급한 기사 N건」 lists the issues placed elsewhere: a title with a sector leads to its card, also behind 「더보기」. Under a card, 「비슷한 소식 N건」 unfolds up to five cards with a similar title, each with its sector; a click leads to that card, also behind a filter or 「더보기」. Cards marked 「어제에 이어」 name yesterday's headline, and 「새 소식만」 hides them.
+Good: the numbers add up, so no issue is missing from the page. All ten Top 10 lines are on the first screen (1200×900 and 390×844), and each one leads to its card, also after a search hid it. Open the file in a browser, unfold 「업권을 정하지 못한 이슈」, and search for a word that is only in that list: it opens by itself. At the end of the 대부 section, 「본문에서 대부업을 언급한 기사 N건」 lists the issues placed elsewhere: a title with a sector leads to its card, also behind 「더보기」. Each card names its press next to the time (`연합뉴스`), or shows the domain when the table does not have it; both can be searched. Under a card, 「비슷한 소식 N건」 unfolds up to five cards with a similar title, each with its sector; a click leads to that card, also behind a filter or 「더보기」. Cards marked 「어제에 이어」 name yesterday's headline, and 「새 소식만」 hides them.
 
 ## Collect from a fake news API
 

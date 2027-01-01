@@ -213,8 +213,7 @@ TEXT_SELECTORS = (
     ".summary-panel__title",
     ".summary-panel--ai .summary-panel__list li",
     ".meta-row__time",
-    # `.meta-row__press`는 제외한다 — 파이프라인이 Article에 press를 채우지 않아
-    # 실제 리포트에 렌더되지 않는 방어적 경로다(dict 소비자용).
+    ".meta-row__press",
     ".summary-panel__status",
     ".input__icon",
     ".badge--sector",

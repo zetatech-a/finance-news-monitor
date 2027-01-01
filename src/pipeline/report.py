@@ -9,6 +9,7 @@ import markdown
 
 from src.pipeline.continuity import SameStory, similar
 from src.pipeline.fields import field_value as _field
+from src.pipeline.press_names import press_text, source_domain
 from src.pipeline.tagger import TaggedArticle
 from src.pipeline.content_type import classify_content_type, is_notice
 from src.pipeline.source_quality import source_quality_rank_adjustment
@@ -75,6 +76,11 @@ def _get_press(article: Any) -> str:
         if v:
             return str(v).strip()
     return ""
+
+
+def _shown_press(article: Any) -> str:
+    """화면에 적는 언론사. 기사에 이름이 없으면 원문 도메인의 이름, 표에 없으면 도메인이다."""
+    return press_text(_get_press(article) or source_domain(article))
 
 
 def _link_naver(article: Any) -> str:
@@ -194,7 +200,8 @@ def md_summary_block(article: Any, default_limit: int) -> list[str]:
     중첩은 **4칸** 들여쓴다. Python-Markdown(write_report의 마크다운→HTML fallback 경로)은
     2칸 들여쓰기를 중첩으로 보지 않고 형제 항목으로 펴버려서 어느 기사의 요약인지 사라진다.
     """
-    prefix = f"- {md_link(article.title or '', _primary_link(article))} — "
+    press = _shown_press(article)
+    prefix = f"- {md_link(article.title or '', _primary_link(article))}{f' · {md_escape(press)}' if press else ''} — "
 
     state = summary_state(article)
     if state == SUMMARY_STATE_AI:
@@ -729,7 +736,7 @@ def _related_html(related_articles: list[Any], primary_link: str) -> str:
         link = str(related.get("link") or "").strip()
         if not title or (link and link in seen_links):
             continue
-        press = str(related.get("press") or "").strip()
+        press = press_text(str(related.get("press") or ""))
         # 같은 제목 보도가 흔하므로 출처 라벨로 링크를 구분해준다
         press_html = f" <span class='count'>{_h(press)}</span>" if press else ""
         label = _h(_truncate(title, 70))
@@ -786,12 +793,12 @@ def _folded_html(items: list[TaggedArticle]) -> str:
     rows: list[str] = []
     for item in items:
         a = item.article
-        title, press, link, size = a.title or "", _get_press(a), _primary_link(a), _cluster_size(a)
+        title, press, link, size = a.title or "", _shown_press(a), _primary_link(a), _cluster_size(a)
         label = _h(title)
         if link:
             label = f"<a href='{_h(link)}' target='_blank' rel='noopener noreferrer'>{label}</a>"
         meta = " · ".join(part for part in (press, f"기사 {size}건" if size > 1 else "") if part)
-        hay = " ".join([title, press, *(item.topics or [])])
+        hay = " ".join([title, press, source_domain(a), *(item.topics or [])])
         before = _previous_title(a)
         # 전날 제목을 읽는 쪽(continuity)은 줄의 첫 <span> 앞까지만 제목으로 본다.
         mark = f" <span class='count continued' title='어제: {_h(before)}'>어제에 이어</span>" if before else ""
@@ -898,7 +905,7 @@ def render_html(
         summary = display_summary_text(a) if not ai_lines else (a.description or "")
         pub = _fmt_dt(getattr(a, "pub_date", None))
         ts = _ts_dt(getattr(a, "pub_date", None))
-        press = _get_press(a)
+        press = _shown_press(a)
 
         naver = _link_naver(a)
         orig = _link_original(a)
@@ -932,6 +939,7 @@ def render_html(
                 " ".join(ai_lines),
                 sector,
                 press,
+                source_domain(a),
                 " ".join(topics),
             ]
         ).strip()

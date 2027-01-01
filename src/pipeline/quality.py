@@ -13,6 +13,7 @@ from src.pipeline.content_type import is_notice
 from src.pipeline.continuity import SameStory, issue_titles
 from src.pipeline.fields import field_value as _field, unwrap_article as _article
 from src.pipeline.issue_cluster import unsupported_in_large_clusters
+from src.pipeline.press_names import name_of, source_domain
 from src.pipeline.report import RELATED_OPEN_LIMIT, visible_report_items
 from src.pipeline.tagger import TaggedArticle
 
@@ -351,6 +352,26 @@ def _publisher_metrics(tagged: list[TaggedArticle]) -> dict[str, Any]:
     }
 
 
+def _press_name_metrics(tagged: list[TaggedArticle]) -> dict[str, Any] | None:
+    """보고서에 언론사 이름이 나온 이슈, 도메인만 나온 이슈, 비어 있는 이슈의 수. 접은 이슈는 따로 센다."""
+    try:
+        shown = {id(item) for item in visible_report_items(tagged)}
+        counts = {place: dict.fromkeys(("named", "domain_only", "empty"), 0) for place in ("cards", "folded")}
+        unknown: Counter[str] = Counter()
+        for item in tagged:
+            domain = source_domain(item.article)
+            kind = "named" if _publisher(_article(item)) or name_of(domain) else "domain_only" if domain else "empty"
+            counts["cards" if id(item) in shown else "folded"][kind] += 1
+            if kind == "domain_only":
+                unknown[domain] += 1
+        # 표에 더할 것을 고르는 데 쓴다. 많은 순서를 지키려고 목록으로 남긴다.
+        top = sorted(unknown.items(), key=lambda pair: (-pair[1], pair[0]))[:10]
+        return {**counts, "unknown_domains": [{"domain": d, "issues": n} for d, n in top]}
+    except Exception as exc:
+        logger.warning("Press names were not measured: %s", type(exc).__name__)
+        return None
+
+
 def _count_metrics(
     counts: dict[str, int],
     tagged_before_cluster: list[TaggedArticle],
@@ -390,6 +411,7 @@ def build_quality_metrics(
         "clusters": _cluster_metrics(final_items, mega_cluster_threshold, large_cluster_support),
         "top10": _top10_metrics(top_items, final_items),
         "publishers": _publisher_metrics(final_items),
+        "press_names": _press_name_metrics(final_items),
     }
 
 
