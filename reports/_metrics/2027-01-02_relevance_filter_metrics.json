@@ -1,0 +1,94 @@
+{
+  "candidate_drop_prob": 0.35,
+  "candidate_gray_keep_min_score": 6,
+  "candidate_hybrid_drop_corporate_macro_noise": 1,
+  "candidate_hybrid_drop_generic_market_or_ipo_noise": 17,
+  "candidate_hybrid_drop_low_value_overseas_market_noise": 0,
+  "candidate_hybrid_gray_drop_generic_anchor_only": 3,
+  "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+  "candidate_hybrid_gray_keep_domain": 12,
+  "candidate_hybrid_gray_rule_drop": 41,
+  "candidate_hybrid_gray_rule_keep": 12,
+  "candidate_hybrid_keep_overseas_global_reference": 7,
+  "candidate_hybrid_keep_overseas_korean_market_impact": 1,
+  "candidate_hybrid_keep_strong_domain_rule_anchor": 91,
+  "candidate_hybrid_model_drop": 18,
+  "candidate_hybrid_model_keep": 28,
+  "candidate_hybrid_model_keep_with_domain_anchor": 28,
+  "candidate_hybrid_negative_drop": 2,
+  "candidate_hybrid_no_model_drop": 0,
+  "candidate_hybrid_no_model_keep_domain": 0,
+  "candidate_hybrid_strong_rule_keep": 91,
+  "candidate_keep_prob": 0.65,
+  "candidate_no_model_keep_min_score": 5,
+  "candidate_strong_rule_keep_score": 8,
+  "date": "2027-01-02",
+  "decision_reason_counts": {
+    "candidate_hybrid_drop_corporate_macro_noise": 1,
+    "candidate_hybrid_drop_generic_market_or_ipo_noise": 17,
+    "candidate_hybrid_drop_model_keep_without_domain_anchor": 2,
+    "candidate_hybrid_drop_negative_signal": 2,
+    "candidate_hybrid_gray_drop_generic_anchor_only": 3,
+    "candidate_hybrid_gray_drop_no_domain_anchor": 1,
+    "candidate_hybrid_gray_drop_score_lt_threshold": 41,
+    "candidate_hybrid_gray_keep_domain_score_ge_threshold": 12,
+    "candidate_hybrid_keep_overseas_global_reference": 7,
+    "candidate_hybrid_keep_overseas_korean_market_impact": 1,
+    "candidate_hybrid_keep_strong_domain_rule_anchor": 91,
+    "candidate_hybrid_model_drop_prob_le_threshold": 18,
+    "candidate_hybrid_model_keep_prob_ge_threshold_with_domain_anchor": 28
+  },
+  "dropped_count": 85,
+  "input_count": 224,
+  "kept_count": 139,
+  "min_prob": 0.55,
+  "min_score": 4,
+  "model_path": "/home/runner/work/finance-news-monitor/finance-news-monitor/models/relevance_candidate.joblib",
+  "model_policy": "candidate_hybrid",
+  "model_prob_available_count": 224,
+  "model_prob_missing_count": 0,
+  "model_used": true,
+  "suspect_boundary_drop_count": 18,
+  "suspect_boundary_drop_samples": [
+    {
+      "title": "[금융CEO 맞수②] 상업·한일은행 후예… 하나 강성묵 vs 우리 정진완",
+      "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734045"
+    },
+    {
+      "title": "대출자는 허리 휘는데 은행은 '성과급 잔치'...이자로 48조 번 은행들, ...",
+      "url": "https://www.jibs.co.kr/news/articles/articlesDetail/69384?feed=na"
+    },
+    {
+      "title": "2027 신년사로 본 대통령의 경제…성장 넘어 \"민생 역전\"",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=319076"
+    },
+    {
+      "title": "돈 벌어서 이자도 못 갚는 中企 속출…1100조 자영업자 대출 ‘뇌관’[...",
+      "url": "https://biz.heraldcorp.com/article/10985740?ref=naver"
+    },
+    {
+      "title": "[신년사]오중기 더불어민주당 경북도당위원장",
+      "url": "https://www.ekn.kr/web/view.php?key=20270101021060062"
+    },
+    {
+      "title": "문경시민 4000여 명, 영강생활체육공원서 새해 첫 일출 맞아",
+      "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096260"
+    },
+    {
+      "title": "문경의 첫 일출, 4천 시민의 희망을 품다",
+      "url": "https://view.asiae.co.kr/article/2027010115584133048"
+    },
+    {
+      "title": "소나무 베어 낸 자리에 무엇을 심을까 당진 숲 지키는 김주백 조합장",
+      "url": "https://www.idjnews.kr/news/articleView.html?idxno=305119"
+    },
+    {
+      "title": "2027년 오중기 더불어민주당 경북도당 위원장 신년사",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=752149"
+    },
+    {
+      "title": "[신년사] 이병래 손보협회장 \"실손·자동차보험 손질해 수익구조 개선\"",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92647"
+    }
+  ]
+}

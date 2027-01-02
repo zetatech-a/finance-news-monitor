@@ -1,0 +1,318 @@
+{
+  "clusters": {
+    "cluster_count": 124,
+    "cluster_size_max": 4,
+    "cluster_size_p50": 1,
+    "cluster_size_p95": 2,
+    "large_cluster_support": {
+      "in_large": 0,
+      "unsupported": 0
+    },
+    "mega_cluster_count": 0,
+    "mega_cluster_samples": [],
+    "mega_cluster_threshold": 50,
+    "related_folded_on_cards": 0,
+    "related_without_card": 2
+  },
+  "counts": {
+    "deduped_articles": 227,
+    "displayed_articles": 95,
+    "final_tagged_representatives": 124,
+    "normalized_articles": 362,
+    "raw_items": 362,
+    "relevance_filtered_articles": 139,
+    "rule_filtered_articles": 224,
+    "tagged_before_cluster": 139
+  },
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:05:38.690090+09:00",
+  "press_names": {
+    "cards": {
+      "domain_only": 21,
+      "empty": 0,
+      "named": 74
+    },
+    "folded": {
+      "domain_only": 6,
+      "empty": 0,
+      "named": 23
+    },
+    "unknown_domains": [
+      {
+        "domain": "boannews.com",
+        "issues": 2
+      },
+      {
+        "domain": "jnilbo.com",
+        "issues": 2
+      },
+      {
+        "domain": "kor.theasian.asia",
+        "issues": 2
+      },
+      {
+        "domain": "bizhankook.com",
+        "issues": 1
+      },
+      {
+        "domain": "bntnews.co.kr",
+        "issues": 1
+      },
+      {
+        "domain": "cnbnews.com",
+        "issues": 1
+      },
+      {
+        "domain": "ebn.co.kr",
+        "issues": 1
+      },
+      {
+        "domain": "economist.co.kr",
+        "issues": 1
+      },
+      {
+        "domain": "eroun.net",
+        "issues": 1
+      },
+      {
+        "domain": "getnews.co.kr",
+        "issues": 1
+      }
+    ]
+  },
+  "publishers": {
+    "missing_publisher_count": 124,
+    "publisher_counts": {}
+  },
+  "taxonomy": {
+    "no_topic_count": 43,
+    "no_topic_ratio": 0.3468,
+    "no_topic_samples": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8845712808811548,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "바이낸스 신규 토큰 시장 확대…우리기술투자·한화투자증권에 시선",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519900"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6729890454281781,
+        "relevance_score": 6,
+        "sector": "기타",
+        "title": "[캄보디아 스캠④·끝] 범죄자는 잡았다, 그런데...",
+        "url": "http://kor.theasian.asia/archives/428496"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6678990938079651,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "비트코인 하락에 거래소 관련주 '촉각'… 우리기술투자·한화투자증권 ...",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519899"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6510853127717915,
+        "relevance_score": 11,
+        "sector": "대부",
+        "title": "외국인 319명 명의 도용해 대포유심 개통…판매점주 실형",
+        "url": "https://n.news.naver.com/mnews/article/003/0014419910?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8332652577853338,
+        "relevance_score": 4,
+        "sector": "디지털자산",
+        "title": "20조 빅딜 불발…네이버·두나무의 잃어버린 13개월",
+        "url": "https://n.news.naver.com/mnews/article/374/0000552479?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.727042164996434,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "디지털 성범죄 피의자 절반 가까이 10대…'장난'아닌 '중범죄'",
+        "url": "https://n.news.naver.com/mnews/article/001/0016531986?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.5698077125753837,
+        "relevance_score": 8,
+        "sector": "기타",
+        "title": "밈코인 발행 넘어 무기한선물 거래 플랫폼으로…28% 뛴 펌프닷펀[코인현...",
+        "url": "https://n.news.naver.com/mnews/article/421/0009377255?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6709375277439802,
+        "relevance_score": 10,
+        "sector": "기타",
+        "title": "[금융, 안전지대는 없다] ⑤보안센터 세운 KB금융, 핵심망 밖이 뚫렸다",
+        "url": "https://theviewers.co.kr/View.aspx?No=4381372"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7365546146179406,
+        "relevance_score": 11,
+        "sector": "기타",
+        "title": "새해에 다시 열린 대출 창구…고금리 부담은 여전",
+        "url": "http://www.segyebiz.com/newsView/20270101508670?OutUrl=naver"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.667162464814377,
+        "relevance_score": 10,
+        "sector": "은행",
+        "title": "[AI와 휴먼 공존시대-증권㊤] 풀린 규제만큼 무거워진 책임…AI·보안·지...",
+        "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331814"
+      }
+    ],
+    "sector_counts": {
+      "거시·시장": 39,
+      "기타": 34,
+      "대부": 4,
+      "디지털자산": 26,
+      "보험": 1,
+      "상호금융": 3,
+      "여전": 1,
+      "은행": 12,
+      "입법·정책": 4
+    },
+    "title_silent_counts": {
+      "대부": 1,
+      "디지털자산": 2,
+      "보험": 0,
+      "상호금융": 0,
+      "여전": 0,
+      "은행": 2,
+      "저축은행": 0
+    },
+    "topic_counts": {
+      "가계대출·부채": 6,
+      "감독·제재": 3,
+      "금리·수수료·최고금리": 34,
+      "기업금융·익스포저": 2,
+      "디지털자산": 25,
+      "부동산·PF": 1,
+      "불법사금융·불법추심·보이스피싱": 2,
+      "사고·사기·횡령": 1,
+      "상품·영업·예금금리": 6,
+      "서민금융·대환·채무조정": 3,
+      "소비자보호·민원·불완전판매": 1,
+      "연체·부실": 2,
+      "정책·제도개선": 1,
+      "증시·시장시황": 10,
+      "평판·사회이슈": 1,
+      "해외·글로벌": 17,
+      "환율·외환": 11
+    }
+  },
+  "top10": {
+    "count": 10,
+    "items": [
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.9068295216000781,
+        "relevance_score": 30,
+        "sector": "디지털자산",
+        "title": "[두나무 투자 쇼크] 네이버 결합 막힌 두나무…송치형·김형년·투자자...",
+        "url": "https://dealsite.co.kr/articles/175678"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8635920311362743,
+        "relevance_score": 29,
+        "sector": "디지털자산",
+        "title": "가상자산사업자 인증도 은행ㆍ증권사처럼⋯올해부터 금보원이 ISMS 심사",
+        "url": "https://www.etoday.co.kr/news/view/2667326"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.8453074061653787,
+        "relevance_score": 27,
+        "sector": "거시·시장",
+        "title": "2027 금융시장 전망… 코스피 전망 4300~9200·환율 전망·금리 전망",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089684"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7493427280915872,
+        "relevance_score": 24,
+        "sector": "거시·시장",
+        "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서...",
+        "url": "https://n.news.naver.com/mnews/article/030/0003502864?sid=104"
+      },
+      {
+        "cluster_size": 4,
+        "relevance_prob": 0.8305861753857782,
+        "relevance_score": 20,
+        "sector": "대부",
+        "title": "경찰, 빗썸 ‘코인 불법 대여’ 의혹 수사…관계자 피의자 조사",
+        "url": "https://n.news.naver.com/mnews/article/081/0003714101?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.79772223641673,
+        "relevance_score": 19,
+        "sector": "입법·정책",
+        "title": "\"무관심이 더 무섭다\"…네이버, 반등 키워드는 'AI팩토리'[종목현미경]",
+        "url": "https://n.news.naver.com/mnews/article/421/0009377154?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.7102104934315171,
+        "relevance_score": 13,
+        "sector": "입법·정책",
+        "title": "[2027년 달라지는 금융] 햇살론 이자 절반 환급…저신용자에 연 4.5% 긴급...",
+        "url": "https://n.news.naver.com/mnews/article/123/0002397297?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6510853127717915,
+        "relevance_score": 11,
+        "sector": "대부",
+        "title": "외국인 319명 명의 도용해 대포유심 개통…판매점주 실형",
+        "url": "https://n.news.naver.com/mnews/article/003/0014419910?sid=102"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.837012580464688,
+        "relevance_score": 12,
+        "sector": "기타",
+        "title": "“새해 복 많이 받으세요” 모르는 번호에 걸린 링크, 무심코 눌렀다간...",
+        "url": "https://n.news.naver.com/mnews/article/016/0002744203?sid=101"
+      },
+      {
+        "cluster_size": 1,
+        "relevance_prob": 0.6596381842090893,
+        "relevance_score": 15,
+        "sector": "은행",
+        "title": "부동산 잠자던 뭉칫돈, 모험자본으로...자본시장 '생산적 금융' 대전환",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2035174"
+      }
+    ],
+    "no_topic_count": 2,
+    "notice_count": 0,
+    "same_story_pairs": 0,
+    "sector_counts": {
+      "거시·시장": 2,
+      "기타": 1,
+      "대부": 2,
+      "디지털자산": 2,
+      "은행": 1,
+      "입법·정책": 2
+    },
+    "topic_counts": {
+      "감독·제재": 1,
+      "금리·수수료·최고금리": 2,
+      "기업금융·익스포저": 1,
+      "디지털자산": 4,
+      "서민금융·대환·채무조정": 1,
+      "증시·시장시황": 1,
+      "해외·글로벌": 2,
+      "환율·외환": 1
+    }
+  }
+}
